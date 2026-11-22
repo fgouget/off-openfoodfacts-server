@@ -65329,6 +65329,9 @@ wikidata:en: Q20638126
 
 < en: tomato
 en: san marzano tomatoes, san marzano tomato
+de: Tomaten San Marzano
+fr: Tomate San Marzano, tomate San Marzano de l'Agro Sarnese-Nocerino AOP
+it: Pomodoro San Marzano, Pomodoro San Marzano DOP, Pomodoro San Marzano dell'Agro Sarnese-Nocerino DOP
 
 < en: tomato
 en: organic tomato
