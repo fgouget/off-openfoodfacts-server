@@ -2262,13 +2262,13 @@ bg: D-пантотенат калций, калциев d пантотенат
 cs: D-pantothenát vápenatý
 de: Calcium-D-pantothenat
 el: D-παντοθενικό ασβέστιο
-es: D-pantotenato cálcico
+es: D-pantotenato cálcico, D-pantotenato de calcio
 et: kaltsium-D-pantotenaat
 fi: D-pantotenaatti kalsium
 fr: D-pantothénate de calcium, D- calcium pantothénate
 hr: kalcijev D-pantotenat
 hu: kalcium-D-pantotenát
-it: D-pantotenato calcio
+it: D-pantotenato calcio, calcio D-pantotenato
 ja: D-パントテン酸カルシウム
 lt: kalcio D-pantotenatas
 lv: kalcija D-pantotenāts
