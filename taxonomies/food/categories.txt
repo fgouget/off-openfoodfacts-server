@@ -77,7 +77,7 @@ stopwords:de: und, mit, von
 # only 1 ingredient tag is allowed (use "en:olive-oil" and not "en:Olive oil")
 # expected_ingredients:en: en:olive-oil
 
-# add following tag to ignore "Energy value in kJ does not correspond to the value calculated from the other nutrients error
+# add following tag to ignore "Energy value in kJ does not correspond to the value calculated from the other nutrients" error
 # only for categories having nutrients that are not displayed in the nutrition table and contributing to the energy
 # for example, lemon juices containing organic acid, it is forbidden to display organic acid in nutrition tables but
 # organic acid contributes to the total energy calculation. Only option is yes for this tag

@@ -1395,7 +1395,7 @@ tr: meyve koruyucu
 uk: консервант для фруктів
 vi: chất bảo quản trái cây
 zh: 水果防腐剂
-# ingredient/fr:conservateur-du-fruit has 124 produits in french @2019-05-02
+# ingredient/fr:conservateur-du-fruit has 124 products in french @2019-05-02
 # usage:fr: Conservateur du fruit : Sorbate de potassium
 
 < en: preservative
