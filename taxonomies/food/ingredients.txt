@@ -200,6 +200,7 @@ stopwords:pt: de, da, do, das, dos, com, e, ou, em, do qual, dos quais, contém,
 stopwords:ro: conține, cu, de, din, în proporții variabile, minim, minimum, produs, produsul, poate conține, și, sau
 stopwords:sk: obsahuje
 stopwords:sl: vsebuje, sestavine
+stopzords:sr: i
 stopwords:sv: och, eller, samt, av, bl a, bland annat, certifierad, droppar, en, for allergener, från, innehåller, innehållande, innehålle, ingredienser, inklusive, liten, maximum, med, minimum, några, skvätt, tillsatt, valio, varav, bäst före, i varierande proportion, motsvarande 0\,016 mg fluor/tablett, med
 stopwords:zh: :配料
 
