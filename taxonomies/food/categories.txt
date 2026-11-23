@@ -178,7 +178,7 @@ xx: Open Beauty Facts, OBF
 pt: Open Beauty Facts, obf, cosméticos, higiene
 
 < en: Non food products
-en: Open Pet Food Facts, OPFF, pet food
+en: Open Pet Food Facts, OPFF, Pet food
 xx: Open Pet Food Facts, OPFF, pet food
 pt: Open Pet Food Facts, opff, alimentos para animais de estimação
 
@@ -188,14 +188,14 @@ xx: Open Products Facts, OPF
 pt: Open Products Facts, opf
 
 < en: Open Products Facts
-en: kitchenware
+en: Kitchenware
 nl: Keukenproducten, Keukenbenodigdheden
 pt: Utensílios de cozinha
 google_product_taxonomy_id:en: 668
 wikidata:en: Q1521410
 
 < en: Open Products Facts
-en: books
+en: Books
 bg: книги
 da: bøger, bog
 de: Bücher
@@ -410,7 +410,7 @@ nl_be: Vanaf 10 maanden
 pt: A partir de 10 meses
 
 < en: Baby foods
-en: From 12 months old, from 1 year of age
+en: From 12 months old, From 1 year of age
 ca: Des dels 12 mesos
 de: Ab 12. Monat, Ab dem 12. Monat, Ab 1 Jahr
 es: De 12 meses, A partir de 12 meses, De 1 año, A partir de 1 año
@@ -1254,7 +1254,7 @@ ciqual_food_code:en: 20254
 ciqual_food_name:en: Vegetable dish for baby, with milk/cream and starch, from 18 months
 ciqual_food_name:fr: Plat légumes, avec féculent et lait/crème, dès 18 mois
 
-en: Bee products, products from bees, Products of the hive, Hive products
+en: Bee products, Products from bees, Products of the hive, Hive products
 bg: Пчелни продукти
 ca: Productes apícoles
 de: Bienenprodukte, Imkereiprodukte
@@ -1710,7 +1710,7 @@ food_groups:en: en:artificially-sweetened-beverages
 pnns_group_2:en: Artificially sweetened beverages
 
 < en: Beverages
-en: Unsweetened beverages, Non-sugared beverages, beverages without added sugar
+en: Unsweetened beverages, Non-sugared beverages, Beverages without added sugar
 bg: Неподсладени напитки
 ca: Begudes sense sucre
 de: Ungezuckerte Getränke, Ungesüßte Getränke
@@ -1733,7 +1733,7 @@ food_groups:en: en:unsweetened-beverages
 pnns_group_2:en: Unsweetened beverages
 
 < en: Beverages
-en: Alcoholic beverages, Alcoholic drinks, drinks with alcohol, alcohols
+en: Alcoholic beverages, Alcoholic drinks, Drinks with alcohol, Alcohols
 bg: Алкохолни напитки
 ca: Begudes alcohòliques
 cs: Alkoholické nápoje
@@ -2134,7 +2134,7 @@ ciqual_proxy_food_code:en: 1026
 ciqual_proxy_food_name:en: Sake or rice wine
 
 < en: Shoshu
-en: Kasutori-shochu, sake kasu
+en: Kasutori-shochu, Sake kasu
 xx: Kasutori-shochu, sake kasu
 pt: Kasutori-shochu, saquê kasu
 agribalyse_proxy_food_code:en: 1026
@@ -2586,7 +2586,7 @@ foodex2_scope_note:en: The group includes any type of dark ale beer.
 wikidata:en: Q2905033
 
 < en: Dark ales
-en: Stouts, stout
+en: Stouts, Stout
 de: Stouts
 fi: Stout
 fr: Bières brunes, bière brune
@@ -2609,15 +2609,15 @@ wikidata:en: Q2905033
 wikipedia:en: https://en.wikipedia.org/wiki/Stout
 
 < en: Stouts
-en: Imperial stouts, imperial stout
+en: Imperial stouts, Imperial stout
 wikidata:en: Q2493192
 
 < en: Stouts
-en: Milk stouts, milk stout
+en: Milk stouts, Milk stout
 
 < en: Oats and their products
 < en: Stouts
-en: Oatmeal stouts, oatmeal stout
+en: Oatmeal stouts, Oatmeal stout
 wikidata:en: Q3347894
 
 < en: Irish beers
@@ -2626,7 +2626,7 @@ en: Irish-style stouts, Irish stouts, Irish stout
 xx: Irish-style stouts, Irish stouts, Irish stout
 
 < en: Dark ales
-en: Porters, Porter, porter beers
+en: Porters, Porter, Porter beers
 xx: Porters, porter
 lt: Porteris
 wikidata:en: Q954166
@@ -2637,7 +2637,7 @@ lt: Baltijos porteris
 description:en: Baltic porter is a type of porter. Traditionally made in the countries of Baltic sea region with the majority being produced in Poland. This beer is stronger, 7-8,5% and has less burnt taste compared to Porter.
 
 < en: Ales
-en: Brown ales, brown ale
+en: Brown ales, Brown ale
 lt: Rudasis elis
 wikidata:en: Q900660
 
@@ -2818,7 +2818,7 @@ pl: Piwa z gruszką
 ro: Beri cu pară
 
 < en: Beers with fruits
-en: Radler beers, radler
+en: Radler beers, Radler
 xx: Radler
 hu: Radler sörök
 lt: Radleris, Radler alus
@@ -2875,7 +2875,7 @@ ciqual_food_name:fr: Bière de spécialités ou d'abbaye, régionales ou d'une b
 ################################# LAGERS #################################
 
 < en: Beers
-en: Lagers, lager
+en: Lagers, Lager
 xx: Lagers, Lager
 bg: Светла бира
 de: Lager
@@ -3097,7 +3097,7 @@ wikidata:en: Q1234364
 
 < en: Beers
 < en: Products without gluten
-en: Beers without gluten, gluten free beers
+en: Beers without gluten, Gluten free beers
 bg: Бира без глутен
 da: glutenfrie øl
 de: Glutenfreies Bier
@@ -3748,7 +3748,7 @@ ciqual_food_name:fr: Cocktail sans alcool (à base de jus de fruits et de sirop)
 wikidata:en: Q969864
 
 < en: Non-alcoholic beverages
-en: Non-alcoholic beers, non-alcoholic beer, Alcohol-free beer, Alcohol-free beers, Beers with less than 1.2° alcohol
+en: Non-alcoholic beers, Non-alcoholic beer, Alcohol-free beer, Alcohol-free beers, Beers with less than 1.2° alcohol
 bg: Безалкохолна бира
 de: Alkoholfreie Biere, Alkoholfreies Bier
 es: Cervezas sin alcohol
@@ -3865,7 +3865,7 @@ ciqual_food_name:en: Pure alcohol
 
 #what is the definition of hard liquors? Alcohol percentage?
 < en: Distilled beverages
-en: Hard liquors, liquors, spirits, hard spirits, Spirit drinks
+en: Hard liquors, Liquors, Spirits, Hard spirits, Spirit drinks
 bg: Твърд алкохол
 de: Spirituosen, Spirituose, Stark alkoholische Getränke
 fi: viinat
@@ -4063,11 +4063,11 @@ wikidata:en: Q56139
 en: distilled anis
 fr: anis distillé
 
-< en: distilled anis
+< en: Distilled anis
 en: Distilled anis from Cyprus, Cypriot distilled anis
 fr: Anis distillé de Chypre
 
-< en: distilled anis
+< en: Distilled anis
 en: Greek distilled anis
 fr: Anis distillé grec
 
@@ -4703,7 +4703,7 @@ pt: Medronho, Aquardente de Medronhos
 wikidata:en: Q175707
 
 < en: Eaux de vie
-en: Whisky, whiskey
+en: Whisky, Whiskey
 bg: Уиски
 de: Whisky, Whiskey
 es: Whiskies, Whiskys, Whisky, Whiskey, Whiskeys, Güisquis, wiski
@@ -5556,7 +5556,7 @@ ro: Rom jamaican, Rom Jamaica
 # Catégorie:Rhum jamaïcain (Q27310984)
 
 < en: Rums
-en: Agricultural rums, rhums agricoles
+en: Agricultural rums, Rhums agricoles
 de: Rhum agricole, Agricole Rum
 es: Rones agrícolas
 fi: Maatalousrommit
@@ -5569,7 +5569,7 @@ zh: 农业朗姆酒
 wikidata:en: Q3429796
 
 < en: Rums
-en: Amber rum, dark rum
+en: Amber rum, Dark rum
 de: Dunkler Rum
 fr: Rhums ambrés, rhum ambré
 hr: Jantarni rum
@@ -5577,7 +5577,7 @@ nl: Donkere rums
 zh: 琥珀朗姆酒
 
 < en: Rums
-en: White rums, white rum
+en: White rums, White rum
 de: Weiße Rums
 fi: vaaleat rommit
 fr: Rhums blancs, rhum blanc
@@ -5602,14 +5602,14 @@ de: Industrieller Rum
 nl: Industriële rums
 
 < en: Rums
-en: old rums, old rum
+en: Dld rums, Old rum
 de: Alter Rum
 fr: Rhums vieux, rhum vieux
 hr: Stari rumovi
 nl: Oude rums, Oude rum
 
 < en: Spirits
-en: Cachaça, pinga, caninha
+en: Cachaça, Pinga, Caninha
 xx: Cachaça, pinga
 fr: Cachaça, pinga, cachasa, cachase
 agribalyse_proxy_food_code:en: 1004
@@ -5687,7 +5687,7 @@ google_product_taxonomy_id:en: 2107
 wikidata:en: Q374
 
 < en: Vodka
-en: Flavored vodka, flavoured vodka
+en: Flavored vodka, Flavoured vodka
 de: Aromatisierter Wodka, Geschmackvoller Wodka
 es: Vodka con sabor, vodka aromatizada
 fr: Vodka aromatisée, vodka parfumée
@@ -5713,7 +5713,7 @@ ru: Литовская водка
 # disabled for safety: origins:en: en:Lithuania
 
 < en: Lithuanian vodka
-< en: flavoured vodka
+< en: Flavoured vodka
 en: Original Lithuanian vodka
 lt: Originali lietuviška degtinė
 origins:en: en:lithuania
@@ -6027,7 +6027,7 @@ wikidata:en: Q167296
 
 < en: Artisanal spirits
 < en: Ciders
-en: Artisanal ciders, artisanal cider
+en: Artisanal ciders, Artisanal cider
 de: Craft Cider, Craft Apfelschaumwein, Cidre artisanal
 fi: Artesaanisiiderit
 fr: Cidres artisanaux, Cidre artisanal
@@ -6067,7 +6067,7 @@ protected_name_file_number:en: PDO-FR-02206
 protected_name_type:en: pdo
 
 < en: Ciders
-en: Sparkling ciders, sparkling cider
+en: Sparkling ciders, Sparkling cider
 de: Sprudelnde Apfelweine, Apfelschaumwein, Apfelperlwein
 fr: Cidres bouchés, Cidre bouché
 hr: Pjenušava jabukovača
@@ -6100,7 +6100,7 @@ ciqual_food_name:en: Cider, half-dry
 ciqual_food_name:fr: Cidre bouché demi-sec
 
 < en: Ciders
-en: Sweet ciders, sweet cider
+en: Sweet ciders, Sweet cider
 de: Süße Apfelweine
 es: Sidras dulces, Sidra dulce
 fi: makeat siiderit
@@ -6163,7 +6163,7 @@ protected_name_file_number:en: PGI-FR-0089
 protected_name_type:en: pgi
 
 < en: Alcoholic beverages
-en: Perry, pear cider
+en: Perry, Pear cider
 fr: Poiré, jus de poires fermenté, Boisson fermentée à base de poires
 
 < en: Alcoholic cocktails
@@ -6482,7 +6482,7 @@ en: Croatian liqueur
 hu: Horvát likőr
 
 < en: Croatian liqueur
-en: pelinkovac
+en: Pelinkovac
 hr: pelinkovac, Hrvatski pelinkovac
 origins:en: en:croatia
 protected_name_file_number:en: PGI-HR-01959
@@ -6874,7 +6874,7 @@ wikidata:en: Q13417200
 
 < en: Carbonated drinks
 < en: Flavoured soft drinks
-en: Sodas, carbonated soft drinks
+en: Sodas, Carbonated soft drinks
 bg: Сода
 bo: རླངས་ཆུ།
 ca: Refrescs carbonatats
@@ -7150,7 +7150,7 @@ ciqual_food_name:fr: Tonic ou bitter, sucré, avec édulcorants
 
 < en: Diet beverages
 < en: Sodas
-en: Diet sodas, diet soft drinks
+en: Diet sodas, Diet soft drinks
 bg: Диетични соди
 de: Kalorienarme Erfrischungsgetränke, Kalorienreduzierte Erfrischungsgetränke, Diät-Erfrischungsgetränke
 es: Sodas light
@@ -7752,7 +7752,7 @@ zh: 植物性饮料
 
 < en: Coconuts and their products
 < en: Fruit-based beverages
-en: Coconut waters, coconut water
+en: Coconut waters, Coconut water
 ar: ماء جوز الهند, ماء جوز الهند الطازج
 az: Kokos suyu
 bg: Кокосова вода
@@ -7949,7 +7949,7 @@ pl: Napoje żurawinowe
 
 < en: Dairy drinks
 < en: Fruit-based beverages
-en: Fruit and milk beverages, Fruit and milk juices, milk and fruit juices, Fruit juices with milk
+en: Fruit and milk beverages, Fruit and milk juices, Milk and fruit juices, Fruit juices with milk
 de: Frucht- und Milchsäfte, Milch und Fruchtsäfte
 es: Bebidas de fruta y leche
 fi: Mehu-maitojuomat
@@ -8866,7 +8866,7 @@ ciqual_food_code:en: 2070
 ciqual_food_name:en: Orange juice, pure juice
 ciqual_food_name:fr: Jus d'orange, pur jus
 
-< en: orange-juices
+< en: Orange juices
 en: Orange juices (home-made), Orange juice home-made
 fr: Jus d'orange maison
 hr: Sok od naranče domaći
@@ -9013,7 +9013,7 @@ hu: Préselt körtelé
 nl: Verse perensappen, Verse perensap
 
 < en: Fruit juices
-en: strawberry juice
+en: Strawberry juice
 bg: Сок от ягоди
 de: Erdbeersäfte, Erdbeersaft
 es: Zumos de fresa
@@ -9041,7 +9041,7 @@ comment:en: This is sap from the date palm tree, not from “juicing” date fru
 wikidata:en: Q13057671
 
 < en: Fruit juices
-en: Cranberry juices, cranberry juice
+en: Cranberry juices, Cranberry juice
 bg: Сок от червени боровинки
 de: Preiselbeersäfte, Preiselbeerensäfte
 es: Jugo de arándano
@@ -9082,7 +9082,7 @@ wikidata:en: Q3190226
 
 < en: Fruit juices from concentrate
 < en: Pineapple juices
-en: Pineapple juices from concentrate, pineapple from concentrate, Pineapple juice reconstituted from a concentrate
+en: Pineapple juices from concentrate, Pineapple from concentrate, Pineapple juice reconstituted from a concentrate
 bg: Сок от ананас от концентрат
 de: Ananassäfte aus Konzentrat
 es: Zumos de piña procedente de concentrado
@@ -9239,7 +9239,7 @@ gpc_category_description:en: Definition: Includes any products that can be descr
 gpc_category_name:en: Fruit Juice - Ready to Drink (Perishable)
 
 < en: Fruit juices
-en: Squeezed fruit juices, squeezed juices, Non-refrigerated squeezed juices, Pure fruit juices
+en: Squeezed fruit juices, Squeezed juices, Non-refrigerated squeezed juices, Pure fruit juices
 ca: Sucs expremuts, sucs espremuts no refrigerats
 de: Direktsäfte, Ungekühlte Direktsäfte
 es: Zumos exprimidos no refrigerados, Zumos exprimidos, Zumos exprimidos ambiente, Zumos exprimidos a temperatura ambiente
@@ -9405,7 +9405,7 @@ description:en: Schorle is a German beverage made by diluting juice or wine with
 wikidata:en: Q3053970
 
 < en: Fruit nectars
-en: Apricot nectars, apricot juices
+en: Apricot nectars, Apricot juices
 bg: Нектар от кайсия, Сок от кайсия
 de: Aprikosennektare, Aprikosensäfte, Aprikosensaft
 es: Néctares de albaricoque, Zumos de albaricoque
@@ -9962,7 +9962,7 @@ ciqual_food_name:en: Tomato juice, pure juice, salted : 6g/L
 ciqual_food_name:fr: Jus de tomate, pur jus, salé à 6g/L
 
 < en: Beverages
-en: Hot beverages, hot drinks
+en: Hot beverages, Hot drinks
 bg: Топли напитки
 ca: Begudes calentes
 da: Varme drikke
@@ -9998,7 +9998,7 @@ foodex2_old_code:en: A.01.001532
 foodex2_scope_note:en: The group includes any type of Hot chocolate, i.e. a heated beverage made from cocoa powder dissolved into hot milk or water.
 
 < en: Beverage preparations
-en: Herbal teas, Herbal infusions, infusions
+en: Herbal teas, Herbal infusions, Infusions
 bg: Билков чай
 ca: Infusions, infusions herbals
 cs: Bylinné čaje
@@ -10600,7 +10600,7 @@ wikidata:en: Q158746
 # Creating instead en:Liquorice herbal teas + en:Liquorice candies
 
 < en: Herbal teas
-en: Liquorice herbal teas, Liquorice teas, licorice herbal teas, licorice teas
+en: Liquorice herbal teas, Liquorice teas, Licorice herbal teas, Licorice teas
 fr: Infusions de réglisse
 hr: Biljni čajevi od sladića
 ja: スペインカンゾウ
@@ -10786,7 +10786,7 @@ pl: Kolcorośl szorstki
 wikidata:en: Q161119
 
 < en: Plant-based foods
-en: Liquorice roots, licorice roots
+en: Liquorice roots, Licorice roots
 fr: Bâtons de réglisse, bâton de réglisse
 hr: Korijenje sladića
 lt: Saldymedžio šaknys
@@ -10936,7 +10936,7 @@ ciqual_food_name:fr: Thé infusé, non sucré
 wikidata:en: Q863250
 
 < en: Teas
-en: Black teas, black tea
+en: Black teas, Black tea
 bg: Черен чай
 da: sort te
 de: Schwarze Tees, Schwarztees
@@ -11358,7 +11358,7 @@ ciqual_food_name:fr: Thé oolong, infusé, non sucré
 
 < en: Green or white teas
 < en: Teas
-en: White teas, baicha
+en: White teas, Baicha
 de: Weiße Tees
 es: Tés blancos
 fi: valkoiset teet
@@ -11554,7 +11554,7 @@ gpc_category_description:en: Definition: Includes any products that can be descr
 gpc_category_name:en: Drinks Flavoured - Not Ready to Drink
 
 < en: Instant beverages
-en: Fruit juice concentrates, concentrated fruit juices
+en: Fruit juice concentrates, Concentrated fruit juices
 fr: Concentrés de jus de fruits, jus de fruits concentrés
 hu: Gyümölcslé koncentrátumok
 foodex2_code:en: A03BN
@@ -11575,7 +11575,7 @@ foodex2_old_code:en: A.01.001431
 foodex2_scope_note:en: The group includes any type of Juice concentrate made from orange.
 
 < en: Fruit juice concentrates
-en: Apple juice concentrates, concentrated apple juices
+en: Apple juice concentrates, Concentrated apple juices
 de: Apfelsaftkonzentrate, konzentrierter Apfelsaft
 es: Concentrados de jugo de manzana, jugos de manzana concentrados
 fr: Concentrés de jus de pommes, Jus de pommes concentrés
@@ -11584,7 +11584,7 @@ hu: Almalé koncentrátum
 nl: Appelsapconcentraten, geconcentreerde appelsappen
 
 < en: Fruit juice concentrates
-en: Lemon juice concentrates, concentrated lemon juices
+en: Lemon juice concentrates, Concentrated lemon juices
 de: Zitronensaftkonzentrate, konzentrierter Zitronensaft
 es: Concentrados de jugo de limón, jugos de limón concentrados
 fr: Concentrés de jus de citrons, Jus de citrons concentrés
@@ -11593,7 +11593,7 @@ hu: Citromlé koncentrátum
 nl: Citroensapconcentraten, geconcentreerde citroensappen
 
 < en: Fruit juice concentrates
-en: Lime juice concentrates, concentrated lime juices
+en: Lime juice concentrates, Concentrated lime juices
 de: Limonensaftkonzentrate, konzentrierter Limonensaft
 es: Concentrados de jugo de lima, jugos de lima concentrados
 fr: Concentrés de jus de citrons verts, Jus de citrons verts concentrés
@@ -11643,7 +11643,7 @@ it: Sostituti della ricotta
 nl: Ricotta-vervangers
 
 < en: Dairy substitutes
-en: Creamer, coffee creamers
+en: Creamer, Coffee creamers
 de: Getränkeweißer, Kaffeeweiße, Kaffeeweisser
 hr: Krema za vrhnje
 it: Additivi per caffè
@@ -12615,7 +12615,7 @@ pt: Cafés torrados
 wikidata:en: Q1357168
 
 < en: Beverages
-en: Waters, bottled waters, bottled water
+en: Waters, Bottled waters, Bottled water
 bg: Вода
 ca: Aigua envasada
 cs: Voda
@@ -12982,13 +12982,13 @@ foodex2_scope_note:en: The group includes any type of Flavoured bottled water.
 
 #Note: not adding flavored spring waters under spring waters
 < en: Flavored waters
-en: Flavored spring waters, flavored spring water
+en: Flavored spring waters, Flavored spring water
 fr: Eaux de sources aromatisées, eau de source aromatisée
 hu: Ízesített forrásvizek, Ízesített forrásvíz
 sv: Källvatten med smak
 
 < en: Flavored waters
-en: Unsweetened flavored waters, non-sweetened flavored waters, non-sugared flavored waters
+en: Unsweetened flavored waters, Non-sweetened flavored waters, Non-sugared flavored waters
 de: Zuckerfreies Wasser mit Geschmack
 fr: Eaux aromatisées sans sucre ajouté, eau aromatisée sans sucre ajouté, eaux aromatisées non sucrées, eau aromatisée non sucrée
 hr: Nezaslađene vode s okusom
@@ -13357,7 +13357,7 @@ tr: Fransız şampanyaları
 zh: 法国起泡酒
 
 < en: Wines
-en: Red wines, red wine
+en: Red wines, Red wine
 bg: Червено вино
 ca: Vi negre
 de: Roteweine
@@ -13842,7 +13842,7 @@ ciqual_food_name:en: Lemon or lime base, for beverage, without sugar (to be dilu
 ciqual_food_name:fr: Citron ou Lime, spécialité à diluer pour boissons, sans sucres ajoutés
 
 < en: Flavoured syrups
-en: Anise syrups, aniseeds syrups, Syrups with anise
+en: Anise syrups, Aniseeds syrups, Syrups with anise
 de: Anissirups
 fi: Anissiirapit
 fr: Sirops à l'anis, Sirops d'anis
@@ -13984,7 +13984,7 @@ pl: Syropy truskawkowe
 wikidata:en: Q3485292
 
 < en: Flavoured syrups
-en: Grenadine, Grenadine syrups, pomegranate syrup
+en: Grenadine, Grenadine syrups, Pomegranate syrup
 de: Grenadinensirups
 es: Granadina, jarabe de granadina, Sirope de granadina
 fi: granaattiomenasiirappi
@@ -14339,7 +14339,7 @@ nl: Ice Tea Bereidingen, Ice Tea Bereiding
 pt: Preparados para chás gelados
 
 < en: Beverages
-en: Coffee drinks, Coffee drink, coffee beverages
+en: Coffee drinks, Coffee drink, Coffee beverages
 de: Kaffeegetränke, Kaffeegetränk
 es: Bebidas de café
 fi: kahvijuomat
@@ -15920,7 +15920,7 @@ fr: Bordeaux haut-benauge
 origins:en: en:france
 
 < en: Bordeaux
-< en: rosé wines
+< en: Rosé wines
 fr: Bordeaux Clairet
 origins:en: en:france
 wikidata:en: Q1427324
@@ -15930,7 +15930,7 @@ fr: Bordeaux Claret
 origins:en: en:france
 
 < en: Bordeaux
-< en: rosé wines
+< en: Rosé wines
 fr: Bordeaux Rosé
 origins:en: en:france
 protected_name_type:en: pdo
@@ -15959,7 +15959,7 @@ protected_name_type:en: pdo
 wikidata:en: Q1150979
 
 < en: Wines from France
-en: Burgundy wines, wines from Burgundy
+en: Burgundy wines, Wines from Burgundy
 de: Burgunder
 fi: Bourgogne-viinit
 fr: Bourgogne, vins de Bourgogne, vin de Bourgogne
@@ -15969,7 +15969,7 @@ region:fr: Bourgogne
 wikidata:en: Q1016093
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Bourgogne aligoté, Bourgogne aligoté primeur, Bourgogne aligoté nouveau
 grape_variety:fr: aligoté
 origins:en: en:france, en:burgundy
@@ -15977,7 +15977,7 @@ protected_name_type:en: pdo
 wikidata:en: Q895221
 
 < en: Burgundy wines
-< en: red wines
+< en: Red wines
 fr: Bourgogne passe-tout-grains
 grape_variety:fr: gamay, pinot noir
 origins:en: en:france, en:burgundy
@@ -15985,7 +15985,7 @@ protected_name_type:en: pdo
 wikidata:en: Q895224
 
 < en: Burgundy wines
-< en: red wines
+< en: Red wines
 fr: Bourgogne Mousseux
 origins:en: en:france, en:burgundy
 protected_name_type:en: pdo
@@ -16085,7 +16085,7 @@ protected_name_type:en: pdo
 wikidata:en: Q2922340
 
 < en: Burgundy wines
-< en: rosé wine
+< en: Rosé wine
 fr: Bourgogne Clairet
 #wikidata:en:Q42950712
 
@@ -18067,7 +18067,7 @@ protected_name_file_number:en: PDO-FR-A0917
 protected_name_type:en: pdo
 
 < en: Bordeaux
-< en: sparkling wines
+< en: Sparkling wines
 fr: Crémant de Bordeaux
 origins:en: en:france
 protected_name_file_number:en: PDO-FR-A0488
@@ -21506,7 +21506,7 @@ protected_name_type:en: pdo
 wikidata:en: Q42862716
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Pouilly-Fuissé
 origins:en: en:france
 protected_name_type:en: pdo
@@ -21514,7 +21514,7 @@ region:fr: Bourgogne
 wikidata:en: Q390514
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Pouilly-Loché
 origins:en: en:france
 protected_name_type:en: pdo
@@ -21526,7 +21526,7 @@ fr: Pouilly-sur-Loire Val de Loire, Blanc Fumé de Pouilly, Pouilly-Fumé
 origins:en: en:france
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Pouilly-Vinzelles
 origins:en: en:france, en:burgundy
 protected_name_file_number:en: PDO-FR-A0936
@@ -22787,7 +22787,7 @@ fr: Saint-Sardos rouge
 wikidata:en: Q43019228
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Saint-Véran
 origins:en: en:france, en:burgundy
 protected_name_file_number:en: PDO-FR-A0577
@@ -23457,7 +23457,7 @@ origins:en: en:france
 wikidata:en: Q788511
 
 < en: Burgundy wines
-< en: white wines
+< en: White wines
 fr: Viré-Clessé
 origins:en: en:france, en:burgundy
 protected_name_type:en: pdo
@@ -33001,7 +33001,7 @@ nl: Sekt
 wikidata:en: Q2141096
 
 < en: Sparkling wines
-en: Champagnes, champagne
+en: Champagnes, Champagne
 de: Champagner
 es: Champán
 fi: Samppanjat
@@ -33018,7 +33018,7 @@ wikidata:en: Q134862
 
 < en: Champagnes
 < en: Wines from France
-en: French Champagnes, french Champagne
+en: French Champagnes, French Champagne
 de: Französische Champagner
 fi: Ranskalaiset samppanjat
 fr: Champagnes français, champagne français
@@ -33081,7 +33081,7 @@ wikidata:en: Q1094848
 fr: vins mousseux, vin mousseux, mousseux
 
 < en: Sparkling wines
-en: Beading wines, beading wine
+en: Beading wines, Beading wine
 fr: vins perlant, vin perlant, perlé
 
 < en: Sparkling wines
@@ -33119,13 +33119,13 @@ nl: Porten, Port
 
 < en: Red wines
 < fr: Porto
-en: red ports
+en: Red ports
 de: rote Portweine, rote Ports
 fr: porto rouges, porto rouge
 hr: Crvene luke
 nl: Rode porten, Rode port
 
-< en: red ports
+< en: Red ports
 fr: porto réductifs, porto réductif
 
 < fr: porto réductifs
@@ -33143,7 +33143,7 @@ fr: Porto Single Quinta Vintage
 < fr: porto réductifs
 fr: Porto Vintage, porto millésimé
 
-< en: red ports
+< en: Red ports
 fr: portos oxydatifs, porto oxydatif
 
 < fr: portos oxydatifs
@@ -33157,7 +33157,7 @@ hr: Bijele luke
 nl: Witte porten, Witte port
 
 < en: Wines
-en: Sweet wines, natural sweet wines
+en: Sweet wines, Natural sweet wines
 de: Süßweine
 es: Vinos dulces
 fi: makeat viinit
@@ -33344,7 +33344,7 @@ wikidata:en: Q2095599
 fr: vins vinés, vin viné
 
 < en: Wines
-en: Rosé wines, rosé wine
+en: Rosé wines, Rosé wine
 ca: Vi rosat
 de: Roséweine, Roséwein
 es: Vinos rosados
@@ -33367,7 +33367,7 @@ ciqual_food_code:en: 5206
 ciqual_food_name:en: Wine, rose, 11°
 ciqual_food_name:fr: Vin rosé 11°
 
-en: Dried products, dehydrated products, Dried foods, Dehydrated foods
+en: Dried products, Dehydrated products, Dried foods, Dehydrated foods
 bg: Сушени продукти
 ca: Productes secs, deshidratats
 da: Tørrede produkter, Dehydrerede fødevarer
@@ -33450,7 +33450,7 @@ gpc_category_name:en: Grain Based Products / Meals - Not Ready to Eat - Savoury 
 
 < en: Beverages
 < en: Dried products to be rehydrated
-en: Dehydrated beverages, dehydrated drinks
+en: Dehydrated beverages, Dehydrated drinks
 de: Getrocknete Getränke, Getränkepulver
 es: Bebidas deshidratadas
 fi: kuivatetut juomat
@@ -33578,7 +33578,7 @@ intake24_category_code:en: BSCT
 
 < en: Biscuits and cakes
 < en: Biscuits and crackers
-en: Biscuits, biscuit, cookies, cookie
+en: Biscuits, Biscuit, Cookies, Cookie
 ar: بسكويت
 az: Biskvit
 bg: Бисквити
@@ -33754,7 +33754,7 @@ fr: Biscuits au sarrasin
 
 #do not confuse with the cocktail spritz
 < en: Biscuits
-en: Sprits biscuits, Sprits, spritz biscuits
+en: Sprits biscuits, Sprits, Spritz biscuits
 de: Spritzgebäck
 fr: Biscuits sprits, Sprits, biscuits spritz
 hr: Špric keksi
@@ -33832,7 +33832,7 @@ nl: Kokos-Chocoladekoekjes, Kokos-chocoladekoekje, Kokoschocoladekoekjes
 ro: Biscuiți cu ciocolată și nucă de cocos
 
 < en: Chocolate chip cookies
-en: Cookies with chocolate and nougat, chocolate and nougat cookies
+en: Cookies with chocolate and nougat, Chocolate and nougat cookies
 de: Cookies mit Nugat und Schokolade
 fr: Cookies au chocolat et à la nougatine
 hr: Keksi s čokoladom i nugatom
@@ -34512,7 +34512,7 @@ hr: Rousquilles
 wikidata:en: Q3443429
 
 < en: Biscuits and cakes
-en: Gingerbreads, gingerbread
+en: Gingerbreads, Gingerbread
 ca: Pa de gingebre
 de: Lebkuchen
 fi: piparit
@@ -34614,7 +34614,7 @@ wikidata:en: Q2936384
 
 #Very dry biscuits from Italy. They originally contain almonds, but it can be replaced by chocolate drops or lyophilized fruits
 < en: Dry biscuits
-en: Cantucci, cantuccini
+en: Cantucci, Cantuccini
 xx: Cantucci
 bg: Кантучи, кантучини
 fr: Cantucci, cantuccini
@@ -35700,7 +35700,7 @@ ciqual_food_name:en: Bread, French bread, (baguette or ball), multigrain, from b
 ciqual_food_name:fr: Pain, baguette ou boule, aux céréales et graines, artisanal
 
 < en: Breads
-en: Bread crumbs, breadcrumbs
+en: Bread crumbs, Breadcrumbs
 ar: بقسماط
 be: Паніровачныя сухары
 bg: Галета
@@ -35781,7 +35781,7 @@ description:en: western style style of bread prepared in oblong shape (wikidata)
 wikidata:en: Q137778889
 
 < en: Breads
-en: Bread rolls, Buns, rolls
+en: Bread rolls, Buns, Rolls
 af: Broodrolletjie
 da: Rundstykker
 de: Brötchen, Semmeln
@@ -36106,7 +36106,7 @@ ro: Grisină fără gluten
 sv: Glutenfria grissini
 
 < en: Gluten-free breads
-en: Arepas, corn flat breads
+en: Arepas, Corn flat breads
 xx: Arepas
 
 < en: Breads
@@ -36494,7 +36494,7 @@ fr: Pain ukrainien nouveau
 nl: Nieuwe Oekraïense broden
 
 < en: Breads
-en: Sliced breads, sandwich breads, Sandwich loaf, sandwich loaves, soft breads
+en: Sliced breads, Sandwich breads, Sandwich loaf, Sandwich loaves, Soft breads
 bg: Нарязан хляб
 ca: Pa de motlle
 da: Skiveskårne brød, Brød i skiver
@@ -36794,7 +36794,7 @@ ciqual_food_name:fr: Pain blanc maison (avec farine pour machine à pain)
 # <en:compound
 # mainIngredient:en:wheat
 < en: Breads
-en: Croutons, crouton
+en: Croutons, Crouton
 af: Crouton
 be: грэнкі
 bg: Крутони
@@ -36866,7 +36866,7 @@ ciqual_food_code:en: 38500
 ciqual_food_name:en: Crouton with garlic, herbs or onions, prepacked
 
 < en: Breads
-en: Rusks, rusk, Zwieback
+en: Rusks, Rusk, Zwieback
 de: Zwiebäcke, Zwiebacke, Zwieback
 es: Biscotes
 fr: Biscottes, Biscotte
@@ -36970,7 +36970,7 @@ sales_format:en: package, item
 wikidata:en: Q3360595
 
 < en: Breads
-en: Pre-baked breads, part-baked breads, prebaked breads, precooked breads
+en: Pre-baked breads, Part-baked breads, Prebaked breads, Precooked breads
 de: Vorgebackene Brote
 es: Panes precocidos
 fi: esipaistetut leivät
@@ -36982,7 +36982,7 @@ nl: Afbakbroden, Voorgebakken broden, Voorgebakken brood
 
 < en: Frozen breads
 < en: Pre-baked breads
-en: Frozen pre-baked breads, frozen part-baked breads
+en: Frozen pre-baked breads, Frozen part-baked breads
 fr: Pains précuits surgelés, pain précuit surgelé
 
 < en: Frozen pre-baked breads
@@ -37192,7 +37192,7 @@ wikidata:en: Q59707
 
 < en: Flatbreads
 < en: Special breads
-en: Pitas, Pittas, Pita bread, pitta bread
+en: Pitas, Pittas, Pita bread, Pitta bread
 xx: Pitas, Pita
 da: Pitabrød
 es: Pitas, Pan pita, Panes pita
@@ -37241,7 +37241,7 @@ sv: Frysta glutenfria pitabröd
 
 < en: Frozen pitas
 < en: Frozen pre-baked breads
-en: Frozen pre-baked pitas, frozen pre-baked Pita bread
+en: Frozen pre-baked pitas, Frozen pre-baked Pita bread
 da: Frosne forbagte pitabrød
 fr: Pains Pita surgelé
 pt: Pães pita pré-assados congelados
@@ -37396,7 +37396,7 @@ wikidata:en: Q3118262
 
 # Note: en:cocoa-and-chocolate-powders is a category that changes the computation of the Nutri-Score, the canonical name should not be changed without corresponding code changes
 < en: Cocoa and its products
-en: Cocoa and chocolate powders, chocolate and cocoa powders
+en: Cocoa and chocolate powders, Chocolate and cocoa powders
 bg: Какао и шоколад на прах
 ca: Pols de coco i xocolata
 de: Kakao- und Schokoladenpulver, Schkoladen- und Kakaopulver
@@ -37413,7 +37413,7 @@ agribalyse_proxy_food_code:en: 18167
 agribalyse_proxy_food_name:en: Cocoa or chocolate powder, for beverages, with sugar, fortified with vitamins and chemical elements
 
 < en: Cocoa and chocolate powders
-en: Cocoa powders, cocoa powder, Cocoa, Cacao, Cacao powders, Instant cocoa powder without sugar
+en: Cocoa powders, Cocoa powder, Cocoa, Cacao, Cacao powders, Instant cocoa powder without sugar
 bg: Какао на прах
 ca: Cacau en pols, Cacau
 de: Kakaopulver, Kakao
@@ -37450,7 +37450,7 @@ ciqual_food_name:fr: Boisson cacaotée ou au chocolat, instantanée, sucrée, en
 
 < en: Cocoa and chocolate powders
 < en: Instant beverages
-en: Instant chocolate powders, chocolate powders, Instant chocolate drinks, Instant hot chocolates
+en: Instant chocolate powders, Chocolate powders, Instant chocolate drinks, Instant hot chocolates
 de: Kakaohaltige Getränkepulver, Kakaogranulate, Instant-Kakaos, Kakaogetränkpulver, Kabapulver, Kabas
 es: Chocolates en polvo
 fi: kaakaojuomajauheet
@@ -37830,7 +37830,7 @@ en: Brownies mixes
 fr: Préparations pour Brownies
 
 < en: Dessert mixes
-en: Base formulation for chocolate mousse, chocolate mousse kits
+en: Base formulation for chocolate mousse, Chocolate mousse kits
 fr: Préparation pour mousse au chocolat
 ciqual_food_code:en: 39242
 ciqual_food_name:en: base formulation for chocolate mousse
@@ -37877,7 +37877,7 @@ pl: Kisiel w proszku
 
 < en: Cereals and their products
 < en: Dessert mixes
-en: Pancake mixes, pancake mix
+en: Pancake mixes, Pancake mix
 es: Mezcla para tortitas
 fi: lettujauhot
 hr: Smjese za palačinke
@@ -38130,7 +38130,7 @@ fr: Nonnettes de Dijon
 fr: Nonnettes à la cerise
 
 < en: Cakes
-en: Muffins, muffin
+en: Muffins, Muffin
 xx: Muffins
 de: Muffins, muffin
 es: Muffins, muffin
@@ -38344,7 +38344,7 @@ fr: Far nature
 
 < en: Cakes
 < en: Desserts
-en: Clafoutis, clafouti
+en: Clafoutis, Clafouti
 xx: Clafoutis
 de: Clafoutis
 es: Clafoutis
@@ -38450,7 +38450,7 @@ wikidata:en: Q9053
 
 #Do not confound with the fruit preserve called jelly
 < en: Desserts
-en: Jelly desserts, jellies dessert, gelatin desserts
+en: Jelly desserts, Jellies dessert, Gelatin desserts
 de: Götterspeisen, götterspeise
 es: Gelatinas, postres gelificados
 fi: Hyytelöjälkiruoat
@@ -39024,8 +39024,8 @@ gpc_category_name:en: Snacks Variety Packs
 < en: Snacks
 en: Nut-based snacks
 
-< en: flavoured-nuts
-en: Flavoured pistachios, flavored pistachios
+< en: Flavoured nuts
+en: Flavoured pistachios, Flavored pistachios
 fr: Pistaches aromatisées
 nl: Gearomatiseerde pistachenoten, Pistachenoten (gearomatiseerd)
 
@@ -39067,7 +39067,7 @@ foodex2_old_code:en: A.01.001877
 foodex2_scope_note:en: The group includes a range of snack-type (usually sweet) products derived principally from dairy products like cheese, milk fillings etc. Examples of these are cheese curd rolls, kinder chocolate, fetta al latte, milchschnitte, Turo rudi.
 
 < en: Sweet snacks
-en: Confectioneries, confectionary, confectionery
+en: Confectioneries, Confectionary, Confectionery
 ca: Llaminadures
 da: Konfekture
 de: Süßwaren, Süßigkeiten, Konfekt, Konditorwaren
@@ -39103,12 +39103,12 @@ wikidata:en: Q48880901
 
 < en: Confectioneries
 xx: Laddu, ladoo
-en: Laddu, ladoo
+en: Laddu, Ladoo
 wikidata:en: Q1759289
 
 < en: Laddu
 xx: Besan Laddu, besan ladoo
-en: Besan Laddu, besan ladoo
+en: Besan Laddu, Besan ladoo
 description:en: Besan ladoo is a sweet ball from the Indian subcontinent made of chickpea flour, sugar and fat (vegetable oil or ghee)
 
 < en: Confectioneries
@@ -39247,7 +39247,7 @@ fr: Citronnat
 hr: Ušećerena limunova korica
 
 < en: Confectioneries
-en: Cotton candy, fairy floss, candy floss
+en: Cotton candy, Fairy floss, Candy floss
 de: Zuckerwatte, Gesponnener Zucker
 es: Algodón de azúcar, nube de algodón
 fi: Hattara
@@ -39388,7 +39388,7 @@ en: Dark chocolate bars, Dark chocolate bar
 fr: Chocolats noirs en tablette
 
 < en: Chocolates
-en: Milk chocolates, milk chocolate
+en: Milk chocolates, Milk chocolate
 bg: Млечен шоколад
 ca: Xocolata amb llet
 cs: Mléčné čokolády
@@ -40006,7 +40006,7 @@ ciqual_food_name:en: Milk chocolate bar, with dried fruits (nuts, almonds, raisi
 ciqual_food_name:fr: Chocolat au lait aux fruits secs (noisettes, amandes, raisins, praline), tablette
 
 < en: Chocolates
-en: Dark chocolates, dark chocolate
+en: Dark chocolates, Dark chocolate
 bg: Тъмен шоколад
 ca: Xocolata negra
 cs: Hořké čokolády
@@ -40054,7 +40054,7 @@ foodex2_old_code:en: A.01.001297
 foodex2_scope_note:en: The group includes any type of Bitter-sweet chocolate, a bitter chocolate with small amount of sugar added.
 
 < en: Dark chocolates
-en: Extra fine dark chocolates, extra fine black chocolates, bitter chocolates
+en: Extra fine dark chocolates, Extra fine black chocolates, Bitter chocolates
 de: Extrafeine dunkle Schokoladen, Herbe Schokoladen
 es: Chocolates negros extra finos
 fi: Erittäin hienot tummat suklaat
@@ -40234,7 +40234,7 @@ lt: Juodi šokoladai su kava
 pt: Chocolates negros com café
 
 < en: Dark chocolates
-en: Dark chocolates with cocoa nibs, dark chocolates with cocoa beans
+en: Dark chocolates with cocoa nibs, Dark chocolates with cocoa beans
 de: Dunkle Schokoladen mit Kakaobohnen
 es: Chocolates negro con pepitas de cacao
 fr: Chocolats noirs aux fèves de cacao
@@ -40771,7 +40771,7 @@ fr: Rochers au chocolat au lait
 fr: Rochers au chocolat noir
 
 < fr: Rochers au chocolat
-en: Chocolate confectioneries filled with praline, chocolate and nut confectioneries filled with praline
+en: Chocolate confectioneries filled with praline, Chocolate and nut confectioneries filled with praline
 fr: Rochers au chocolat fourrés au praliné
 agribalyse_food_code:en: 31066
 ciqual_food_code:en: 31066
@@ -40973,7 +40973,7 @@ en: Chocolate covered coffee beans, Chocolate coated coffee beans
 fr: Grains de café enrobés de chocolat
 
 < en: Confectioneries
-en: Candies, candy, sweets
+en: Candies, Candy, Sweets
 bg: Бонбони, Бонбон
 ca: Caramels
 cs: bonbony
@@ -41089,7 +41089,7 @@ lt: Medaus saldainiai, saldainiai iš medaus
 nl: Honingbonbons
 
 < en: Candies
-en: Candy meringues, candy meringue
+en: Candy meringues, Candy meringue
 fr: Meringues fantaisie, meringue fantaisie
 
 < en: Candies
@@ -41303,7 +41303,7 @@ ciqual_food_name:fr: Dragée amande
 wikidata:en: Q1255306
 
 < en: Nut confectioneries
-en: Gozinaki, gozinaqi
+en: Gozinaki, Gozinaqi
 xx: Gozinaki
 de: Gosinaki
 fr: Gozinaki
@@ -41370,7 +41370,7 @@ nl: Caramels met gezouten boter
 wikidata:en: Q19544049
 
 < en: Confectioneries
-en: Chewing gums, chewing-gum
+en: Chewing gums, Chewing-gum
 bg: Дъвки
 ca: Xiclets
 cs: žvýkačky
@@ -41467,7 +41467,7 @@ nl: Suikergoed uit Nord-Pas-de-Calais in Frankrijk
 
 < en: Confectioneries
 # mainIngredient:en:sugar
-en: nougats, nougat
+en: Nougats, Nougat
 af: Nougat
 ar: نوغة
 az: Nuqa
@@ -41537,7 +41537,7 @@ description:en: Nougat is a family of confections made with sugar or honey, roas
 wikidata:en: Q208729
 wikipedia:en: https://en.wikipedia.org/wiki/Nougat
 
-< en: nougats
+< en: Nougats
 en: Chocolate nougats
 de: Nougatschokolade, Schokolade mit Nougat
 fr: nougats au chocolat, nougat au chocolat
@@ -41546,7 +41546,7 @@ lt: Šokoladinės nugos
 nl: Noga met chocola
 zh: 巧克力牛扎糖
 
-< en: nougats
+< en: Nougats
 en: White nougat
 de: Weißer Nougat
 es: Turrón Blanco
@@ -41558,7 +41558,7 @@ lt: Baltos nugos
 nl: Witte noga
 zh: 白牛扎糖
 
-< en: nougats
+< en: Nougats
 en: Chinese nougats
 de: Chinesischer Nougat
 fr: Nougats chinois, nougat chinois
@@ -41568,7 +41568,7 @@ nl: Chinese noga
 zh: 中国牛扎糖, 中式牛扎糖
 
 < en: French confectioneries
-< en: nougats
+< en: Nougats
 en: Nougats from Montélimar
 de: Nougat aus Montélimar
 es: Nougats de Montélimar, Turrones De Montélimar
@@ -41589,7 +41589,7 @@ lt: Nugos iš Sault
 wikidata:en: Q3344830
 
 < en: French confectioneries
-< en: nougats
+< en: Nougats
 en: Nougats from Tours
 de: Nougat aus Tours
 fr: Nougats de Tours, nougat de Tours
@@ -41597,7 +41597,7 @@ hr: Nugati iz tura
 lt: Nugos iš Tours
 wikidata:en: Q3344831
 
-< en: nougats
+< en: Nougats
 en: Black nougat
 de: Dunkler Nougat
 fr: Nougats noirs, nougat noir
@@ -41678,7 +41678,7 @@ pl: Chałwa słonecznikowa, Chałwy słonecznikowe
 ru: Подсолнечная халва, Халва подсолнечная
 
 < en: Confectioneries
-en: Turkish delight, lokums, lokum, loukoumi
+en: Turkish delight, Lokums, Lokum, Loukoumi
 bg: Локум
 de: Lokum, Turkish Delight
 es: Rahat lokum, delicia turca
@@ -42171,7 +42171,7 @@ hr: Čokoladni turrón s bademima
 lt: Šokoladinis turrón su migdolais
 
 < en: Chocolate turrón
-en: Chocolate turrón with puffed rice, black chocolate turrón with puffed rice
+en: Chocolate turrón with puffed rice, Black chocolate turrón with puffed rice
 de: Schokoturrón mit Puffreis, Schwarzer Schokoturrón mit Puffreis
 es: Turrones de chocolate con arroz inflado, Turrones de chocolate negro con arroz inflado
 fr: Turrón au chocolat avec riz soufflé, turrón au chocolat noir avec riz soufflé
@@ -42470,7 +42470,7 @@ ciqual_food_name:en: Cod roe, smoked, semi-preserved
 ciqual_food_name:fr: Oeufs de cabillaud, fumés, semi-conserve
 
 < en: Semi-preserved foods
-< en: fish eggs
+< en: Fish eggs
 en: Semi-preserved lump roe
 de: Seehasenrogen
 fr: Œufs de lump, Œufs de Cyclopterus lumpus, Oeufs de lompe, Œufss de lompe, Oeufs de lompe en semi-conserve
@@ -42487,7 +42487,7 @@ fr: oeufs de lompes rouges
 fr: oeufs de lompes noirs
 
 < en: Semi-preserved foods
-< en: fish eggs
+< en: Fish eggs
 en: Trout roe, Trout eggs, Semi-preserved trout roe
 fr: Œufs de truite, Oeufs de truite en semi-conserve
 ciqual_proxy_food_code:en: 26275
@@ -42670,7 +42670,7 @@ en: Canned game
 fr: Viandes de gibier en conserve
 
 < en: Canned meats
-< en: sheep meat
+< en: Sheep meat
 en: Canned sheep meat
 fr: Viande de mouton en conserve
 
@@ -42727,7 +42727,7 @@ agribalyse_proxy_food_code:en: 25549
 fr: Crêpes au jambon
 
 < en: Crepe filled with cheese
-en: Crepe filled with cheese and bechamel sauce, buckwheat crepe filled with cheese and bechamel sauce
+en: Crepe filled with cheese and bechamel sauce, Buckwheat crepe filled with cheese and bechamel sauce
 fr: Crêpe fourrée béchamel fromage, Galette fourrée béchamel fromage
 hr: Palačinke punjene sirom i bešamel umakom
 nl: Boekweitpannenkoeken gevuld met kaas en bechamel
@@ -42772,7 +42772,7 @@ ciqual_food_code:en: 25409
 ciqual_food_name:en: Crepe, filled with ham
 
 < en: Salty filled buckwheat crepes
-en: buckwheat crepe with cheese and ham, buckwheat crepe with ham and cheese, Crepe filled with cheese ham and bechamel sauce, buckwheat crepe filled with cheese ham and bechamel sauce
+en: Buckwheat crepe with cheese and ham, Buckwheat crepe with ham and cheese, Crepe filled with cheese ham and bechamel sauce, Buckwheat crepe filled with cheese ham and bechamel sauce
 fr: Galettes jambon fromage, Galette fourrée béchamel jambon fromage
 hr: Palačinka od heljde sa sirom i šunkom
 nl: Boekweitpannenkoeken gevuld met ham en kaas
@@ -42797,14 +42797,14 @@ ciqual_food_name:en: Crepe or buckwheat crepe, filled with mushrooms and bechame
 ciqual_food_name:fr: Crêpe ou Galette fourrée béchamel champignon
 
 < en: Buckwheat crepe with mushrooms
-en: Cooked crepe filled with mushrooms, Crepe filled with mushrooms and bechamel sauce cooked, buckwheat crepe filled with mushrooms and bechamel sauce cooked
+en: Cooked crepe filled with mushrooms, Crepe filled with mushrooms and bechamel sauce cooked, Buckwheat crepe filled with mushrooms and bechamel sauce cooked
 fr: Galette cuites aux champignons, Galette fourrée béchamel champignon, Galette fourrée béchamel champignon cuite
 agribalyse_food_code:en: 25581
 ciqual_food_code:en: 25581
 ciqual_food_name:en: Crepe or buckwheat crepe, filled with mushrooms and bechamel sauce, cooked
 
 < en: Meals
-en: Crepe filled with egg ham and cheese, buckwheat crepe filled with egg ham and cheese
+en: Crepe filled with egg ham and cheese, Buckwheat crepe filled with egg ham and cheese
 fr: Crêpe complète, Galette complète, Crêpe œuf jambon fromage, Galette œuf jambon fromage
 agribalyse_food_code:en: 25562
 ciqual_food_code:en: 25562
@@ -42970,14 +42970,14 @@ fr: Caviar sterlet, Acipenser ruthenus
 hr: Kavijar od sterleta
 
 < en: Plant-based foods
-en: Nut and seed mixes, nuts and seeds mixes, Mixes of nuts and seeds
+en: Nut and seed mixes, Nuts and seeds mixes, Mixes of nuts and seeds
 nl: Noten en zaden mengsels
 comment:en: for mixes of nuts and seeds
 
 # contains mainly nuts, seeds and dried fruits in various proportion, can contain a small amount of other things. e.g. chocolate
 < en: Breakfast
 < en: Plant-based foods
-en: Nut seed and dried fruit mixes for breakfast, Paleo granola, Keto granola, grain-free granola
+en: Nut seed and dried fruit mixes for breakfast, Paleo granola, Keto granola, Grain-free granola
 fr: Mélanges de graines fruits à coques et fruits pour petit-déjeuner
 incompatible_with:en: categories:en:breakfast-cereals
 
@@ -43288,7 +43288,7 @@ ciqual_food_name:en: Pearled barley, boiled/cooked in water, unsalted
 ciqual_food_name:fr: Orge perlée, bouilli/cuite à l'eau, non salée
 
 < en: Cereal grains
-en: Buckwheat, whole buckwheat
+en: Buckwheat, Whole buckwheat
 af: bokwiet
 ar: حنطة سوداء
 az: əkin qarabaşağı
@@ -43412,14 +43412,14 @@ ru: Зёрна
 zh: 种子, 谷物
 wikidata:en: Q2995529
 
-< en: seeds
+< en: Seeds
 en: Mixed seeds, Seed mixes
 fr: Mélanges de graines
 nl: Zaadmengsels
 sales_format:en: weight, package
 
-< en: seeds
-en: Chia, Dried chia seeds, chia seeds
+< en: Seeds
+en: Chia, Dried chia seeds, Chia seeds
 xx: Chia
 bg: Чиа
 da: Chiafrø
@@ -43442,11 +43442,11 @@ wco_hs_heading:en: 12.07
 wikidata:en: Q1071585
 
 < en: Chia
-en: white chia
+en: White chia
 nl: witte chiazaad
 
 < en: Chia
-en: black chia
+en: Black chia
 nl: zwarte chiazaad
 
 < en: Cereal grains
@@ -43666,7 +43666,7 @@ es: Lino marrón molido
 hr: Mljevene sjemenke smeđeg lana
 nl: Gemalen bruin lijnzaad
 
-< en: seeds
+< en: Seeds
 en: Hemp seeds
 fr: Graines de chanvre
 
@@ -43785,7 +43785,7 @@ fr: Quinoa rouge
 hr: Crvena kvinoja
 nl: Rode quinoa
 
-< en: quinoa
+< en: Quinoa
 en: Raw quinoa from France, Quinoa from France (raw)
 fr: Quinoa de France cru
 hr: Quinoa fr sirova
@@ -43795,7 +43795,7 @@ ciqual_food_code:en: 9340
 ciqual_food_name:en: Quinoa FR, raw
 ciqual_food_name:fr: Quinoa FR, cru
 
-< en: quinoa
+< en: Quinoa
 en: Quinoa FR boiled/cooked in water unsalted
 fr: Quinoa FR cuit
 hr: Kvinoja fr kuhana/kuhana u vodi neslanoj
@@ -43839,7 +43839,7 @@ sales_format:en: weight, package
 wikidata:en: Q161426
 
 < en: Rices
-en: Semi-milled rices, half-milled rices
+en: Semi-milled rices, Half-milled rices
 fr: Riz semi-complet
 agribalyse_food_code:en: 9102
 ciqual_food_code:en: 9102
@@ -44019,7 +44019,7 @@ en: Carolino rices
 fr: Riz Carolino
 
 < en: Long grain rices
-en: Pilavlik rices, rice for pilaf
+en: Pilavlik rices, Rice for pilaf
 fr: Riz pilavlik, riz pour pilaf
 
 < en: Rices
@@ -44071,7 +44071,7 @@ hr: Riže za paellu
 nl: Paellarijst
 
 < en: Short grain rices
-en: Rices for porridge, porridge rices
+en: Rices for porridge, Porridge rices
 da: Grødris
 fi: Puuroriisi
 nb: Grødris
@@ -44117,7 +44117,7 @@ zh: 寿司米
 wikidata:en: Q10861403
 
 < en: Rices
-en: Red rices, red rice
+en: Red rices, Red rice
 bg: Червен ориз
 fr: Riz rouge
 hr: Crvene riže
@@ -44618,7 +44618,7 @@ tr: Buğday
 wikidata:en: Q12106
 
 < en: Wheats
-en: Common wheats, Bread wheats, whole wheats
+en: Common wheats, Bread wheats, Whole wheats
 de: Weichweizen, Brotweizen
 es: Trigos blandos, Trigos comunes, Trigos harineros
 fr: Blés tendres, Froments, Blés ordinaires, Blés tendre, Blés tendres entiers
@@ -44763,7 +44763,7 @@ ciqual_food_name:fr: Épeautre, cru
 wikidata:en: Q158767
 
 < en: Cereal grains
-en: Wild rice, wild rice
+en: Wild rice, Wild rice
 bg: Див ориз
 de: Wildreis, Wilder Reis
 es: Arroz salvaje, Arroz silvestre, Zizania
@@ -44997,7 +44997,7 @@ lt: Avinžirnių traškučiai
 en: Roasted peas
 lt: Skrudinti žirneliai
 
-< en: roasted peas
+< en: Roasted peas
 en: Salty roasted peas
 fr: Pois grillés salés
 hr: Slani pečeni grašak
@@ -45153,7 +45153,7 @@ nl: Linzenchips
 
 < en: Crisps
 < en: Salty snacks made from potato
-en: Potato crisps, potato chips
+en: Potato crisps, Potato chips
 bg: Картофен чипс
 ca: Xips de patata
 da: Kartoffelchips
@@ -45424,7 +45424,7 @@ lt: Grietinės ir saldžiųjų čili traškučių
 nl: Zure room en chili chips
 
 < en: Potato crisps
-en: Crisps of red potatoes, red potato crisps, red potatoes crisps
+en: Crisps of red potatoes, Red potato crisps, Red potatoes crisps
 da: Røde kartoffelchips, Chips af røde kartofler
 de: Rote Kartoffelchips, Chips aus roten Kartoffeln
 fr: Chips de pommes de terre rouge
@@ -45473,7 +45473,7 @@ ciqual_food_name:fr: Biscuit apéritif à base de pomme de terre, type tuile sal
 
 < en: Corns and their products
 < en: Crisps
-en: Corn chips, corn crisps, Tortilla chips
+en: Corn chips, Corn crisps, Tortilla chips
 bg: Царевичен чипс
 ca: Xips de moresc, Xips de panís
 da: Majschips, Tortilla chips
@@ -45934,7 +45934,7 @@ hr: Doogh i ajran
 nl: Doogh en Ayran
 ru: Тан и айран
 
-< en: ayran
+< en: Ayran
 en: Ayran-butters
 
 < en: Doogh and ayran
@@ -46214,13 +46214,13 @@ gpc_category_definition:en: Includes any products that can be described/observed
 gpc_category_name:en: Cheese (Perishable)
 
 < en: Cheeses
-en: Cured cheeses, cured cheese
+en: Cured cheeses, Cured cheese
 ca: Formatge curat
 es: Queso curado
 hr: Sušeni sir
 
 < en: Cheeses
-en: Semi-cured cheeses, semi-cured cheese
+en: Semi-cured cheeses, Semi-cured cheese
 ca: Formatge semicurat
 es: Queso semicurado
 hr: Polusušeni sir
@@ -46279,7 +46279,7 @@ en: Yellow cheeses
 no: Gulost
 
 < en: Cheeses
-en: Mexican cheeses, cheeses from Mexico
+en: Mexican cheeses, Cheeses from Mexico
 de: Mexikanischer Käse
 es: Quesos mexicanos, Quesos de México
 fi: meksikolaiset juustot
@@ -46295,7 +46295,7 @@ fr: Fromages panelas
 hr: Panela sirevi
 
 < en: Mexican cheeses
-< en: cow cheeses
+< en: Cow cheeses
 en: Cotija cheese, Cotija
 de: Cotija-Käse, Cotija
 es: Queso Cotija, Cotija
@@ -46371,7 +46371,7 @@ nl: Mozzarella in plakjes
 description:en: In genereal a highly processed product not much related to Mozzarella.
 
 < en: Cheeses
-en: Paneer, panir
+en: Paneer, Panir
 xx: Paneer, panir
 
 < en: Frozen cheeses
@@ -46419,7 +46419,7 @@ lt: Amatininkų sūriai
 nl: Ambachtelijke kazen
 
 < en: Cheeses
-en: Blue-veined cheeses, blue cheeses
+en: Blue-veined cheeses, Blue cheeses
 bg: Синьо сирене
 de: Blauschimmelkäse, Blaukäse
 es: Queso azul, Quesos de pasta azul
@@ -47430,7 +47430,7 @@ nl: Kazen uit Cyprus, Cypriotische kazen
 
 < en: Cheeses
 < en: Meat alternatives
-en: Grilling cheeses, Cheeses to grill, cheeses for grilling, Baking cheeses
+en: Grilling cheeses, Cheeses to grill, Cheeses for grilling, Baking cheeses
 de: Grillkäse
 fr: Fromages à griller
 hr: Pečenje sireva na roštilju
@@ -47462,7 +47462,7 @@ protected_name_type:en: pdo
 wikidata:en: Q549793
 
 < en: Cheeses
-en: Bulgarian cheeses, cheeses from Bulgaria
+en: Bulgarian cheeses, Cheeses from Bulgaria
 bg: Български сирена
 de: Bulgarische Käsesorten, Käse aus Bulgarien
 es: Quesos búlgaros, quesos de Bulgaria
@@ -47480,7 +47480,7 @@ protected_name_type:en: pdo
 wikidata:en:
 
 < en: Cheeses
-en: Greek cheeses, cheeses from Greece
+en: Greek cheeses, Cheeses from Greece
 bg: Гръцки сирена
 de: Griechischer Käse
 es: Quesos griegos, quesos de Grecia
@@ -47987,7 +47987,7 @@ wikidata:en: Q770481
 da: Sirius
 
 < en: Cheeses
-en: French cheeses, cheeses from France
+en: French cheeses, Cheeses from France
 bg: Френски сирена
 ca: Formatges francesos
 de: Französischer Käse, Käse aus Frankreich
@@ -48543,7 +48543,7 @@ nl: Geknede kazen
 wikidata:en: Q1412505
 
 < en: Cheeses
-en: Cream cheeses, cream cheese
+en: Cream cheeses, Cream cheese
 bg: Крема сирене
 ca: Formatges cremosos
 es: Quesos cremosos
@@ -48716,7 +48716,7 @@ incompatible_with:en: categories:en:hard-cheeses
 intake24_category_code:en: SFTC
 
 < en: Soft cheeses
-en: Soft cheeses with bloomy rind, white mold-rind cheese
+en: Soft cheeses with bloomy rind, White mold-rind cheese
 ca: Formatges tendres amb crosta florida, Formatges amb crosta emmotllada blanca
 es: Quesos blandos con corteza florecida
 fi: Pehmeät ulkoa hometetut juustot
@@ -49254,7 +49254,7 @@ fr: Fromage blanc nature allégé en matières grasses
 
 < en: Fermented dairy desserts with fruits
 < fr: Fromages blancs
-en: Fromages blancs with fruits, Fresh cream cheese with fruits and sugar around 7% fat, fat fresh cream cheese with fruits
+en: Fromages blancs with fruits, Fresh cream cheese with fruits and sugar around 7% fat, Fat fresh cream cheese with fruits
 fr: Fromages blancs aux fruits, Fromage blanc gourmand sucré aux fruits à 7% de matières grasses environ, Spécialité laitière sucrée aux fruits à 7% de matières grasses environ, Fromage frais aux fruits
 agribalyse_food_code:en: 19659
 ciqual_food_code:en: 19659
@@ -49282,7 +49282,7 @@ ciqual_food_name:en: Yogurt, fermented milk or dairy specialty, plain, fat free
 ciqual_food_name:fr: Yaourt, lait fermenté ou spécialité laitière, nature, 0% MG
 
 < en: Plain fermented dairy desserts
-en: Plain fermented dairy desserts with cream, Plain fermented milk yogurt with cream, Plain dairy specialty with cream, Plain yogurts with cream, plain fermented milks with cream, plain dairy specialties with cream
+en: Plain fermented dairy desserts with cream, Plain fermented milk yogurt with cream, Plain dairy specialty with cream, Plain yogurts with cream, Plain fermented milks with cream, Plain dairy specialties with cream
 fr: Desserts lactés fermentés nature à la crème, Yaourt au lait fermenté à la crème, Spécialité laitière nature à la crème, Yaourts à la crème, Laits fermentés à la crème, Spécialités laitières nature à la crème, laits-fermentes
 agribalyse_food_code:en: 19598
 ciqual_food_code:en: 19598
@@ -49351,7 +49351,7 @@ ciqual_food_name:fr: Yaourt, lait fermenté ou spécialité laitière, aux fruit
 # <en:ingredient:en:cheese
 # <en:sheeps milk
 < en: Cheeses
-en: sheep's-milk cheeses, Sheep cheeses, Cheeses from sheep milk
+en: Sheep's-milk cheeses, Sheep cheeses, Cheeses from sheep milk
 bg: Овче сирене и кашкавал
 ca: formatge de llet d'ovella
 cs: ovčí sýr
@@ -49385,14 +49385,14 @@ description:en: Sheep milk cheese is a cheese prepared from sheep milk.
 wikidata:en: Q1411808
 wikipedia:en: https://en.wikipedia.org/wiki/Sheep_milk_cheese
 
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 en: Old sheep cheese
 es: Queso oveja viejo
 
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 fr: Tomme de brebis
 
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 tr: Mihalic
 
 # TODO check the proxy above
@@ -49403,7 +49403,7 @@ ja: フォンデュ
 nl: Fondus, Kaasfondus
 wikidata:en: Q190531
 
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 en: Cheese from ewe's whey
 fr: Fromage de lactosérum de brebis
 ciqual_food_code:en: 12828
@@ -50065,7 +50065,7 @@ nl: Fabriekskazen, Industriële kazen
 pt: Queijo industrial
 
 < en: Cheeses
-en: Irish cheeses, cheeses from Ireland
+en: Irish cheeses, Cheeses from Ireland
 de: Irische Käse, Käse aus Irland
 es: Quesos irlandeses, quesos de Irlanda
 fr: Fromages irlandais, fromages d'Irlande
@@ -50793,7 +50793,7 @@ protected_name_file_number:en: TSG-HU-1113
 protected_name_type:en: tsg
 
 < en: Cheeses
-en: Lithuanian cheeses, cheeses from Lithuania
+en: Lithuanian cheeses, Cheeses from Lithuania
 de: Litauischer Käse
 fr: Fromages lithuaniens, Fromages de Lithuanie
 hr: Litvanski sirevi
@@ -50830,7 +50830,7 @@ xx: Gbejna, Ġbejna
 mt: Ġbejna, Ġbejniet
 
 < en: Cheeses
-en: Polish cheeses, cheeses from Poland
+en: Polish cheeses, Cheeses from Poland
 de: Polnischer Käse
 fr: Fromages polonais, Fromages de Pologne
 hr: Poljski sirevi
@@ -50872,11 +50872,11 @@ wikidata:en: Q72447
 < en: Polish cheeses
 pl: Ser Edamski
 
-< en: cheeses
+< en: Cheeses
 en: Fried cheese
 wikidata:en: Q24568658
 
-< en: fried cheese
+< en: Fried cheese
 pl: Wielkopolski ser smażony
 origins:en: en:poland
 protected_name_file_number:en: PGI-PL-0551
@@ -50884,7 +50884,7 @@ protected_name_type:en: pgi
 wikidata:en: Q22694615
 
 < en: Cheeses
-en: Portuguese cheeses, cheeses from Portugual
+en: Portuguese cheeses, Cheeses from Portugual
 de: Portugisischer Käse
 fr: Fromages portugais, Fromages du Portugal
 hr: Portugalski sirevi
@@ -50984,7 +50984,7 @@ pt: Queijo Flamengo
 pt: Queijo do Alentejo, Queijeiro do Alentejo
 
 < en: Portuguese cheeses
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 pt: Queijo Beira Alta
 
 < en: Portuguese cheeses
@@ -51030,7 +51030,7 @@ foodex2_old_code:en: A.01.001217
 foodex2_scope_note:en: The group includes any type of Telemea cheese, a soft/semi-soft brined cheese.
 
 < en: Cheeses
-en: Slovakian cheeses, cheeses from Slovakia
+en: Slovakian cheeses, Cheeses from Slovakia
 de: Slovakischer Käse
 fr: Fromages de Slovaquie, Fromages slovaques
 hr: Slovački sirevi
@@ -51102,7 +51102,7 @@ protected_name_file_number:en: PGI-SK-0485
 protected_name_type:en: pgi
 
 < en: Cheeses
-en: Slovenian cheeses, cheeses from Slovenia
+en: Slovenian cheeses, Cheeses from Slovenia
 de: Slovenischer Käse
 fr: Fromages slovènes, Fromages de Slovénie
 hr: Slovenskih sireva
@@ -51137,7 +51137,7 @@ protected_name_file_number:en: PDO-SI-0421
 protected_name_type:en: pdo
 wikidata:en: Q28771803
 
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 en: Pyrénées cheeses, Pyrénées cheeses from ewe's milk
 fr: Fromage de brebis des Pyrénées
 agribalyse_food_code:en: 12747
@@ -51158,7 +51158,7 @@ foodex2_old_code:en: A.01.001053
 foodex2_scope_note:en: The group includes any type of Firm/semi-hard cheese, such as Gouda, Edam and similar.
 
 < en: Semi-hard cheeses
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 en: Semi-hard cheeses from ewe's milk
 fr: Fromage de brebis à pâte pressée
 agribalyse_food_code:en: 12827
@@ -51197,7 +51197,7 @@ ro: Branza de burduf
 sk: parenice
 
 < en: Cheeses
-en: Spanish cheeses, cheeses from Spain
+en: Spanish cheeses, Cheeses from Spain
 de: Spanischer Käse
 es: Quesos españoles
 fi: Espanjalaiset juustot, juustot Espanjasta
@@ -51210,7 +51210,7 @@ pt: Queijos de Espanha
 wikidata:en: Q27038733
 
 < en: Spanish cheeses
-< en: sheep's-milk cheeses
+< en: Sheep's-milk cheeses
 en: Manchego
 xx: Manchego
 ca: Manxego
@@ -51565,7 +51565,7 @@ protected_name_type:en: pdo
 
 < en: Cheeses
 < en: Pasteurised products
-en: Pasteurized cheeses, cheeses made from pasteurized milk, pasteurized cheese, pasteurised cheese
+en: Pasteurized cheeses, Cheeses made from pasteurized milk, Pasteurized cheese, Pasteurised cheese
 bg: Пастьоризирано сирене
 ca: Formatge pasteuritzat, Formatge fet amb llet pasteuritzada
 de: Pasteurisierter Käse
@@ -51670,7 +51670,7 @@ en: Goat raclette
 fr: Raclettes au lait de chèvre
 
 < en: Cheeses
-en: Argentine cheeses, cheeses from Argentina
+en: Argentine cheeses, Cheeses from Argentina
 
 < en: Argentine cheeses
 es: Pategrás
@@ -51693,10 +51693,10 @@ wikidata:en: Q6094556
 < en: Cow cheeses
 en: Sbrinz
 
-< en: cow cheeses
+< en: Cow cheeses
 sk: korbacky
 
-< en: cow cheeses
+< en: Cow cheeses
 en: Kashkaval, Cașcaval
 bg: кашкавал
 
@@ -51797,7 +51797,7 @@ ciqual_food_name:fr: Fromage frais type petit suisse, nature, 10% MG environ
 
 # Half milk and half cream (or Half and half) is a common preparation in the USA which is used in coffee or with breakfast cereals
 < en: Dairies
-en: Half milk and half cream, half and half
+en: Half milk and half cream, Half and half
 incompatible_with:en: categories:en:milks, categories:en:creams, categories:en:Half iced tea and half lemonade
 
 #this category is not made for vegan products but for dairy products used in replacement of cream
@@ -51946,7 +51946,7 @@ wikidata:en: Q3006045
 
 #Cream that haven't been fermented
 < en: Creams
-en: Unfermented creams, Liquid creams, liquid cream
+en: Unfermented creams, Liquid creams, Liquid cream
 bg: Сметана за готвене
 fr: Crèmes liquides, crèmes fraîches liquides, Crème fraîche liquide, Crème liquide
 hr: Nefermentirane kreme
@@ -52394,7 +52394,7 @@ incompatible_with:en: categories:en:Sheep butters, Butters
 < en: Animal fats
 < en: Dairy spread
 < en: Milkfat
-en: Butters, cow butters
+en: Butters, Cow butters
 bg: Краве масло
 ca: Mantegues
 cs: Máslo
@@ -52485,7 +52485,7 @@ ciqual_food_code:en: 16411
 ciqual_food_name:en: Butter, 60-62% fat, light, lightly salted
 
 < en: Butters
-en: sour cream butters, sour cream butter
+en: Sour cream butters, Sour cream butter
 de: Sauerrahmbutter
 fr: Beurre de culture, beurre de crème acide
 hr: Maslaci od kiselog vrhnja
@@ -52493,14 +52493,14 @@ lt: Grietinės sviestai, grietinės sviestas
 ru: Масло кисло-сливочное, Масло кислосливочное, Кисло-сливочное масло, Кислосливочное масло
 
 < en: Butters
-en: mildly soured butters, mildly soured butter
+en: Mildly soured butters, Mildly soured butter
 de: Mildgesäuerte Butter
 fr: Beurres légèrement aigres
 hr: Blago ukiseljene maslace
 nl: Milde zure boter
 
 < en: Butters
-en: sweet cream butters, sweet cream butter
+en: Sweet cream butters, Sweet cream butter
 de: Süßrahmbutter
 fr: Beurres de crème douce
 hr: Maslaci od slatkog vrhnja
@@ -52577,7 +52577,7 @@ lt: Pasterizuoti sviestai
 nl: Gepasteuriseerde roomboters
 
 < en: Butters
-en: Salted butters, salted butter
+en: Salted butters, Salted butter
 de: Salzbutter, gesalzene Butter
 es: Mantequilla con sal
 fi: suolatut voit
@@ -52735,7 +52735,7 @@ sv: Filmjölk med frukt
 
 < en: Fermented milk products
 # <en:ingredient:en:cheese
-en: Quarks, quark
+en: Quarks, Quark
 ar: كوارك
 az: Kəsmik
 be: тварог
@@ -52882,7 +52882,7 @@ hr: Mlaćenica quark
 #ru:Творог
 
 < en: Dairies
-en: whey powder
+en: Whey powder
 bg: суроватка на прах
 de: Molkenpulver, Molkepulver
 es: suero en polvo
@@ -52895,7 +52895,7 @@ lt: Išrūgų milteliai
 wikidata:en: Q57656307
 
 < en: Dairies
-en: whey
+en: Whey
 fr: lactosérum
 
 < en: Dairies
@@ -53088,7 +53088,7 @@ protected_name_type:en: tsg
 
 < en: Beverages
 < en: Dairies
-en: Dairy drinks, dairy beverages, milk-based drinks
+en: Dairy drinks, Dairy beverages, Milk-based drinks
 bg: Млечни напитки
 ca: Begudes làcties, begudes amb base de llet
 da: Mælkedrik, Mælkebaserede drikkevarer
@@ -53346,7 +53346,7 @@ sv: Komjölk
 wikidata:en: Q10988133
 
 < en: Milks
-en: Goat milks, goat milk
+en: Goat milks, Goat milk
 bg: Козе мляко
 de: Ziegenmilch
 es: Leche de cabra
@@ -53587,7 +53587,7 @@ ciqual_food_name:en: Milk, powder, skimmed
 ciqual_food_name:fr: Lait en poudre, écrémé
 
 < en: Milks
-en: Whole milks, whole milk
+en: Whole milks, Whole milk
 bg: Пълномаслено мляко
 ca: Llet sencera
 de: Vollmilch, Vollmilche, Vollmilchen
@@ -53649,7 +53649,7 @@ nl: Gefilterde melken
 storage_conditions:en: en:refrigerated
 
 < en: Milks
-en: Homogenized milks, homogenized milk
+en: Homogenized milks, Homogenized milk
 bg: Хомогенизирано мляко
 ca: Llet homogeneïtzada
 da: Homogeniseret mælk
@@ -53665,7 +53665,7 @@ nl: Gehomogeniseerde melken
 pt: Leites homogeneizados
 
 < en: Milks
-en: non-homogenized milks, non-homogenized milk
+en: Non-homogenized milks, Non-homogenized milk
 bg: Нехомогенизирано мляко
 de: nicht homogenisierte Milch, nicht homogenisierte Milche, nicht homogenisierte Milchen
 fr: Laits non-homogénéisés, Lait non homogénéisé
@@ -53673,7 +53673,7 @@ hr: Nehomogeniziranog mlijeka
 nl: Ongehomogeniseerde melken
 
 < en: Unpasteurised products
-< en: non-homogenized milks
+< en: Non-homogenized milks
 en: Raw milks
 bg: Сурово мляко
 de: Rohmilch, Rohmilche, Rohmilchen
@@ -53752,7 +53752,7 @@ wikidata:en: Q1031291
 
 #  is this the same as condensed milks? Often condensed milks are sugared
 < en: Dairies
-en: Evaporated milks, evaporated milk
+en: Evaporated milks, Evaporated milk
 ca: Llet evaporada
 es: Leches evaporadas, Leche evaporada
 fi: maitotiivisteet
@@ -53933,7 +53933,7 @@ ru: Молоко питьевое с массовой долей жира 3.6 % 
 ru: Молоко питьевое с массовой долей жира от 4.7 до 7.0 % ультрапастеризованное
 
 < en: Milks
-en: Low-lactose milk, low-lactose level milk
+en: Low-lactose milk, Low-lactose level milk
 bg: Мляко с намалено съдържание на лактоза
 de: Milch mit niedrigem Laktosegehalt
 fi: Vähälaktoosinen maito
@@ -53977,7 +53977,7 @@ en: Fermented plant-milk drinks
 fr: Boissons au lait végétal fermentées
 
 < en: Dairy substitutes
-en: Milk substitutes, milk replacements, milk substitute, milk replacement
+en: Milk substitutes, Milk replacements, Milk substitute, Milk replacement
 af: Melk plaasvervanger
 ar: بديل الحليب
 bg: Млечни заместители
@@ -54982,7 +54982,7 @@ ciqual_food_code:en: 19530
 ciqual_food_name:en: Uncured soft cheese, spreadable, around 30-40% fat, flavoured (ex : garlic and herbs)
 
 < en: Fermented dairy desserts
-en: Yogurts, yoghourts, yoghurts, yogourts, jogurts
+en: Yogurts, Yoghourts, Yoghurts, Yogourts, Jogurts
 af: Jogurt
 ang: Meolcbrīw
 ar: لبن
@@ -55216,7 +55216,7 @@ fr: Yaourts aromatisés au lait UHT
 
 < en: Fermented dairy desserts with fruits
 < en: Yogurts
-en: Fruit yogurts, yogurts with fruits, Yogurt with fruits, Yogurt fruit flavoured, Fermented milk with fruits, Fermented milk fruit flavoured
+en: Fruit yogurts, Yogurts with fruits, Yogurt with fruits, Yogurt fruit flavoured, Fermented milk with fruits, Fermented milk fruit flavoured
 bg: Плодово кисело мляко
 ca: Iogurs de fruita, iogurs amb fruita
 cs: Ovocné jogurty
@@ -55602,7 +55602,7 @@ pt: Iogurtes de castanha
 ro: Iaurturi cu castane
 
 < en: Yogurts
-en: Chocolate chunks yogurts, Chocolate yogurts, Fermented milk yogurt with chocolate shavings and cream and sugar, Dairy specialty with chocolate shavings and cream and sugar, straciatella yogurts, stracciatella yogurts
+en: Chocolate chunks yogurts, Chocolate yogurts, Fermented milk yogurt with chocolate shavings and cream and sugar, Dairy specialty with chocolate shavings and cream and sugar, Straciatella yogurts, Stracciatella yogurts
 de: Schokoladenjoghurte
 es: Yogures con trozos de chocolate
 fr: Yaourts aux copeaux de chocolat, yaourts au chocolat, Yaourt sucré au lait fermenté aux copeaux de chocolat et à la crème, Spécialité laitière aux copeaux de chocolat et à la crème, Yaourts à la straciatella, Yaourt à la stracciatella
@@ -55783,7 +55783,7 @@ foodex2_scope_note:en: The group includes any type of Yoghurt made from cow milk
 opposite:en: en:goat-milk-yogurts, en:sheep-milk-yoghurts
 
 < en: Yogurts
-en: Sheep milk yogurts, Sheep's milk yogurts, Yoghurt from sheep's milk, sheep's milk yogurt
+en: Sheep milk yogurts, Sheep's milk yogurts, Yoghurt from sheep's milk, Sheep's milk yogurt
 bg: Овче кисело мляко
 ca: Iogurt de llet d'ovella
 de: Schafmilchjoghurt, Schafmilchjogurt, Schafmilchjoghurts, Schafmilchjogurts
@@ -55812,7 +55812,7 @@ fr: Yaourts au lait de vache nature
 nl: Koeienmelkyoghurts (natuur)
 
 < en: Yogurts
-en: Goat milk yogurts, Goat yogurts, goat's milk yogurts
+en: Goat milk yogurts, Goat yogurts, Goat's milk yogurts
 bg: Кисело козе мляко
 de: Ziegenmilchjoghurt, Ziegenjoghurt
 es: Yogures de leche de cabra
@@ -55877,7 +55877,7 @@ en: Stirred vanilla yogurt, Stirred vanilla yoghurt, Stirred vanilla yogurt drin
 fr: Yaourts brassés à la vanille
 
 < en: Yogurts
-en: Sweetened yogurts, sweet yogurts
+en: Sweetened yogurts, Sweet yogurts
 bg: Подсладени кисели млека
 de: Gesüßter Joghurt, süßer Joghurt
 es: Yogures endulzados, Yogures azucarados
@@ -55890,7 +55890,7 @@ nl: Yoghurts met suiker
 pt: Iogurtes açucarados
 
 < en: Yogurts
-en: Vanilla yogurt, vanilla yogurts
+en: Vanilla yogurt, Vanilla yogurts
 de: Vanillejoghurts
 es: Yogures de vainilla
 fi: Vaniljajogurtit
@@ -55905,7 +55905,7 @@ ru: Ванильный йогурт
 wikidata:en: Q47471972
 
 < en: Yogurts
-en: Whole milk yogurts, yogurts with whole milks, whole yogurts
+en: Whole milk yogurts, Yogurts with whole milks, Whole yogurts
 bg: Пълномаслено кисело мляко
 ca: Iogurts de llet sencera
 de: Vollmilchjoghurts
@@ -56031,7 +56031,7 @@ ciqual_food_name:en: Sponge cake w fruit mousse
 ciqual_food_name:fr: Gâteau mousse de fruits sur génoise, type miroir, bavarois
 
 < en: Desserts
-en: Liégeois, chocolate custard topped with whipped cream refrigerated, coffee custard topped with whipped cream refrigerated, caramel custard topped with whipped cream refrigerated, vanilla custard topped with whipped cream refrigerated
+en: Liégeois, Chocolate custard topped with whipped cream refrigerated, Coffee custard topped with whipped cream refrigerated, Caramel custard topped with whipped cream refrigerated, Vanilla custard topped with whipped cream refrigerated
 xx: Liegeois
 fr: Liégeois
 hr: Liégeois
@@ -56863,7 +56863,7 @@ fr: Compotes pommes prune
 lt: Slyvų ir obuolių tyrė
 
 < en: Desserts
-en: Sweet mousses, sweet mousse, sugary mousses, sugary mousse
+en: Sweet mousses, Sweet mousse, Sugary mousses, Sugary mousse
 es: Mousses dulces
 fi: makeat vaahdot
 fr: Mousses sucrées, mousse sucrée
@@ -57028,7 +57028,7 @@ ciqual_food_name:en: Custard dessert, reduced fat, refrigerated
 ciqual_food_name:fr: Crème dessert, allégée en MG, rayon frais
 
 < en: Creamy puddings
-en: Caramel creamy puddings, Caramel puddings, caramel custard dessert
+en: Caramel creamy puddings, Caramel puddings, Caramel custard dessert
 es: Natillas caramelo
 fr: Crèmes dessert caramel, Crème dessert caramel, Crèmes dessert au caramel, Crème dessert au caramel
 hr: Karamel kremasti puding
@@ -57036,7 +57036,7 @@ nl: Caramel vla's
 
 < en: Caramel creamy puddings
 < en: Refrigerated creamy puddings
-en: Refrigerated caramel creamy puddings, refrigerated caramel custard dessert
+en: Refrigerated caramel creamy puddings, Refrigerated caramel custard dessert
 fr: Crèmes dessert caramel réfrigérées, Crème dessert au caramel rayon frais
 agribalyse_food_code:en: 39247
 ciqual_food_code:en: 39247
@@ -57044,7 +57044,7 @@ ciqual_food_name:en: Custard dessert, caramel, refrigerated
 ciqual_food_name:fr: Crème dessert au caramel, rayon frais
 
 < en: Creamy puddings
-en: Coffee creamy puddings, coffee puddings, coffee custard dessert
+en: Coffee creamy puddings, Coffee puddings, Coffee custard dessert
 fr: Crèmes dessert café
 hr: Kremasti puding od kave
 lt: Kavos kremo desertai
@@ -57063,7 +57063,7 @@ ciqual_food_name:fr: Crème dessert au café, rayon frais
 < en: Dairy substitutes
 < en: Desserts
 < en: Vegan products
-en: Non-dairy desserts, vegetal desserts, vegan desserts
+en: Non-dairy desserts, Vegetal desserts, Vegan desserts
 de: Milchfreie Nachtische, vegetarische Nachtische, vegane Nachtische
 es: Postres vegetales
 fi: Maidottomat jälkiruoat
@@ -57179,7 +57179,7 @@ en: Refrigerated custard puddings with caramel sauce, Refrigerated custard cream
 fr: Crème caramel rayon frais
 
 < en: Dairy desserts
-en: Crème brûlée, burnt cream, trinity cream
+en: Crème brûlée, Burnt cream, Trinity cream
 xx: Crème brûlée
 bg: Крем брюле
 fr: Crèmes brûlées
@@ -57211,7 +57211,7 @@ nl: Crema catalana
 wikidata:en: Q842566
 
 < en: Dairy desserts
-en: Panna cottas, panacotta, pannacota, panacota
+en: Panna cottas, Panacotta, Pannacota, Panacota
 xx: Panna cotta
 de: Panna Cotta, Panna-Cotta
 fi: Pannacotta
@@ -57618,7 +57618,7 @@ lt: Šokoladinių ryžių desertai
 nl: Rijstdesserts met chocola
 
 < en: Non-dairy desserts
-en: Soy desserts, soy milk desserts, Refrigerated plain soy dessert
+en: Soy desserts, Soy milk desserts, Refrigerated plain soy dessert
 ca: Postres de soja
 de: Soja-Nachtische, Sojamilch-Nachtische
 es: Postres de soja
@@ -57646,7 +57646,7 @@ ciqual_food_name:fr: Dessert au soja aromatisé, rayon frais
 
 < en: Soy-based creamy puddings
 < en: Vegan chocolate puddings
-en: Chocolate soy puddings, cocoa soy puddings, Chocolate soy desserts, cocoa soy desserts
+en: Chocolate soy puddings, Cocoa soy puddings, Chocolate soy desserts, Cocoa soy desserts
 de: Soja Schokodessert, Soja Schokoladen Nachspeisen
 es: Postres de soja con cacao, Postres de soja con chocolate
 fr: Desserts de soja au chocolat, Desserts de soja au cacao
@@ -57687,7 +57687,7 @@ pt: Alimentos fermentados não lácteos
 
 < en: Non-dairy desserts
 < en: Non-dairy fermented foods
-en: Non-dairy yogurts, vegan yogurts, Dairy-free yoghurts
+en: Non-dairy yogurts, Vegan yogurts, Dairy-free yoghurts
 de: pflanzenbasierte Joghurts, milchfreie Joghurts, veganer joghurts
 es: Yogures vegetales
 fi: Vegaanijogurtit
@@ -57779,7 +57779,7 @@ zh: 杏仁奶酸奶
 ciqual_food_code:en: 18107
 
 < en: Non-dairy yogurts
-en: Soy milk yogurts, soy yogurts, soya yogurts, soygurts, yofu
+en: Soy milk yogurts, Soy yogurts, Soya yogurts, Soygurts, Yofu
 ca: Iogurt de soja
 de: Sojajoghurt, Sojajogurt, Sojajoghurts, Sojajogurts
 es: Yogures de soja, Yogures de soya
@@ -58026,7 +58026,7 @@ zh: 坚果及其制品
 
 < en: Nuts and their products
 < en: Snacks
-< en: nut-based-snacks
+< en: Nut-based-snacks
 en: Flavoured nuts
 fr: Fruits de coques aromatisées
 nl: Gearomatiseerde noten
@@ -58034,7 +58034,7 @@ nl: Gearomatiseerde noten
 < en: Nuts and their products
 en: Coated nuts
 
-< en: coated-nuts
+< en: Coated nuts
 en: Coated walnuts
 
 < en: Plant-based foods
@@ -58854,7 +58854,7 @@ wco_hs_code:en: 0802.62
 wco_hs_heading:en: 08.02
 
 < en: Macadamia nuts
-en: Grilled and salted Macadamia nut, rilled and salted Macadamia nuts
+en: Grilled and salted Macadamia nut, Rilled and salted Macadamia nuts
 fr: Noix de macadamia grillée et salée, Noix de macadamia grillées et salées
 agribalyse_food_code:en: 15043
 ciqual_food_code:en: 15043
@@ -58874,7 +58874,7 @@ wco_hs_heading:en: 08.02
 
 #< en:Legumes
 < en: Nuts
-en: Peanuts, ground nuts, groundnuts
+en: Peanuts, Ground nuts, Groundnuts
 bg: Фъстъци
 ca: Cacauets
 cs: arašídy
@@ -59221,12 +59221,12 @@ en: Unshelled Brazil nuts
 nl: Ongepelde paranoten, Paranoten (ongepeld)
 opposite:en: en:shelled-brazil-nuts
 
-< en: brazil-nuts
+< en: Brazil nuts
 en: Salted brazil nuts, Brazil nuts (salted)
 nl: Gezouten paranoten, Paranoten (gezouten)
 opposite:en: en:unsalted-brazil-nuts
 
-< en: brazil-nuts
+< en: Brazil nuts
 en: Unsalted brazil nuts, Brazil nuts (unsalted)
 nl: Ongezouten paranoten, Paranoten (ongezouten)
 expected_ingredients:en: en:brazil-nut
@@ -59293,11 +59293,11 @@ wco_hs_code:en: 0802.99
 # 0802.99 = "Other nuts"
 wco_hs_heading:en: 08.02
 
-< en: pine nuts
+< en: Pine nuts
 en: Pine nuts(plain), Plain pine nuts
 opposite:en: en:pine-nuts(roasted)
 
-< en: pine nuts
+< en: Pine nuts
 en: Pine nuts(roasted), Roasted pin nuts
 nb: Tørristede pinjekjerner
 opposite:en: en:pine-nuts(plain)
@@ -59379,7 +59379,7 @@ season_in_country_fr:en: 9,10
 
 < en: Shelled nuts
 < en: Walnuts
-en: Walnut kernels, Walnut pieces, Shelled walnuts, Dried husked walnut, Walnut halves and pieces, chopped walnuts, walnut halves
+en: Walnut kernels, Walnut pieces, Shelled walnuts, Dried husked walnut, Walnut halves and pieces, Chopped walnuts, Walnut halves
 da: Valnøddekerner
 de: Walnusskerne, geschälte Walnüss
 es: Granos de nuez, Nueces mondadas, Nueces peladas, Nueces sin cáscara
@@ -59505,7 +59505,7 @@ it: Puree di mandorle intere
 nl: Volkoren amandelpasta's
 
 < en: Nut butters
-en: Cashew butters, cashew nut butters
+en: Cashew butters, Cashew nut butters
 de: Cashewmus, Cashewbutter
 es: Mantecas de anacardos
 fr: Purées de noix de cajou, Purée de noix de cajou, Beurres de noix de cajou, beurre de noix de cajou
@@ -59553,7 +59553,7 @@ pl: Pastas z orezechow mieszanych
 
 < en: Coconuts and their products
 < en: Vegetable fats
-en: Coconut butters, coconut purees, Coconut butter, coconut puree
+en: Coconut butters, Coconut purees, Coconut butter, Coconut puree
 bg: Кокосово масло
 fr: Purées de noix de coco, Purée de noix de coco, Beurres de noix de coco, Beurre de noix de coco, Purées de coco, Purée de coco, Beurres de coco, Beurre de coco
 hr: Kokosovi maslaci
@@ -59566,7 +59566,7 @@ wco_hs_heading:en: 20.08
 
 #do not put in nut butters, peanut is not a nut
 < en: Legume butters
-en: Peanut butters, peanut paste, peanut creme
+en: Peanut butters, Peanut paste, Peanut creme
 af: Grondboontjiebotter
 ar: زبدة فول سوداني
 bg: Фъстъчено масло
@@ -59829,7 +59829,7 @@ wikidata:en: Q5875513
 en: Caramelized cashew nuts
 fr: Noix de cajou caramélisées
 
-en: Farming products, farm products
+en: Farming products, Farm products
 bg: Селскостопански продукти
 ca: Productes agrícoles
 de: Landwirtschaftliche Produkte
@@ -60805,7 +60805,7 @@ wikidata:en: Q1062531
 de: Eier aus ökologischer Erzeugung
 
 < en: Chicken eggs
-en: Free-range chicken eggs, free-range eggs
+en: Free-range chicken eggs, Free-range eggs
 bg: Яйца от свободно отглеждани кокошки, яйца от кокошки от свободно отглеждане
 de: Eier aus Freilandhaltung
 es: Huevos de gallinas camperas
@@ -60820,7 +60820,7 @@ sales_format:en: package, item
 wikidata:en: Q2920887
 
 < en: Chicken eggs
-en: Barn chicken eggs, barn eggs
+en: Barn chicken eggs, Barn eggs
 bg: Яйца от подово отглеждани кокошки
 de: Eier aus Bodenhaltung
 fi: Lattiakanalan munat, Vapaan kanan munat
@@ -60831,7 +60831,7 @@ lt: Tvarte laikomų vištų kiaušiniai
 nl: Scharrelkippen
 
 < en: Chicken eggs
-en: Cage chicken eggs, cage eggs
+en: Cage chicken eggs, Cage eggs
 bg: Яйца от клетъчно отглеждани кокошки
 de: Eier aus Käfighaltung
 fi: häkkikananmunat
@@ -60986,7 +60986,7 @@ ciqual_food_name:en: Egg, hard-boiled
 ciqual_food_name:fr: Oeuf, dur
 
 < en: Hard-boiled egg
-en: Egg white cooked, cooked egg white
+en: Egg white cooked, Cooked egg white
 fr: blanc d'oeuf cuit
 hr: Bjelanjak kuhan
 lt: Keptas kiaušinio baltymas
@@ -61297,7 +61297,7 @@ fr: Beurre clarifié, beurres clarifiés
 
 < en: Butter fat
 < en: Clarified butter
-en: ghee
+en: Ghee
 ar: سمن حيواني
 az: sarı yağ
 bg: гхи
@@ -61310,7 +61310,7 @@ eo: gio
 es: ghee
 fa: روغن کرمانشاهی
 fi: ghi, ghee
-fr: ghi, ghee
+fr: Ghi, Ghee
 ga: gí
 gu: ઘી
 he: גהי
@@ -61482,7 +61482,7 @@ ciqual_food_name:en: Herring oil
 ciqual_food_name:fr: Huile de hareng
 
 < en: Fish oils
-en: Codliver fats, codliver oils, Cod liver oils
+en: Codliver fats, Codliver oils, Cod liver oils
 fr: Huiles de foie de cabillaud, Huiles de foie de morue
 hr: Masti bakalara
 it: Olio di fegato di merluzzo
@@ -61838,7 +61838,7 @@ ciqual_food_name:fr: Matière grasse végétale (type margarine) à 50-63% MG, a
 
 < en: Margarines
 < en: Shortenings
-en: Solid vegetable fat for frying, margarine for frying
+en: Solid vegetable fat for frying, Margarine for frying
 fr: Matière grasse solide pour friture, graisse végétale solide pour friture, margarine pour friture
 agribalyse_food_code:en: 16080
 ciqual_food_code:en: 16080
@@ -62307,7 +62307,7 @@ ciqual_food_name:en: Soy oil
 wikidata:en: Q926892
 
 < en: Vegetable oils
-en: Mixed vegetable oils, blended vegetable oils, combined vegetable oils, vegetable oil mixes
+en: Mixed vegetable oils, Blended vegetable oils, Combined vegetable oils, Vegetable oil mixes
 da: Blandinger af vegetabilske olier
 es: Mezclas de aceites vegetales
 fi: Kasvisöljysekoitukset
@@ -64569,7 +64569,7 @@ ciqual_food_name:en: Sunflower oil
 wikidata:en: Q94787
 
 < en: Sunflower oils
-en: Nonrefined sunflower oils, unrefined sunflower oils
+en: Nonrefined sunflower oils, Unrefined sunflower oils
 bg: Шарлан, Нерафинирано слънчогледово масло
 hr: Nerafinirana suncokretova ulja
 lt: Nerafinuoti saulėgrąžų aliejai, Nerafinuotas saulėgrąžų aliejus
@@ -65066,7 +65066,7 @@ ciqual_food_name:fr: Céréales pour petit déjeuner, non enrichies en vitamines
 < en: Chocolate cereals
 # Chocapic-type cereals
 < en: Extruded cereals
-en: Chocolate wheat shells, chocolate wheat flakes, Breakfast chocolate cereals with wheat grain flakes
+en: Chocolate wheat shells, Chocolate wheat flakes, Breakfast chocolate cereals with wheat grain flakes
 fr: Pétales de blé chocolatés
 hr: Čokoladne pšenične ljuske
 it: Petali di Frumento al cacao
@@ -66032,7 +66032,7 @@ lt: Įvairūs pūsti javai
 nl: Gepofte granenmelanges
 
 < en: Snacks
-en: Popcorn, pop-corn, Popped popcorn
+en: Popcorn, Pop-corn, Popped popcorn
 bg: Пуканки
 ca: Crispetes
 de: Popcorn, Puffmais
@@ -67262,7 +67262,7 @@ lt: Kviečių manų kruopos
 nl: Tarwegriesmelen
 
 < en: Wheat semolinas
-en: Durum wheat semolinas, durum wheat semolina
+en: Durum wheat semolinas, Durum wheat semolina
 de: Hartweizengrieße, Hartweizengrieß
 es: Sémolas y semolinas de trigo duro, Sémolas de trigo duro, Sémola de trigo duro
 fi: Durumvehnäsuurimot
@@ -67501,7 +67501,7 @@ lt: Kvietinės kruopos
 nl: Tarwegrutten
 
 < en: Wheat groats
-en: Bulgur, wheat bulgur, bulgur wheat
+en: Bulgur, Wheat bulgur, Bulgur wheat
 xx: Bulgur
 ar: برغل
 az: bulqur
@@ -67739,7 +67739,7 @@ pl: Lecytyna słonecznikowa, Lecytyny słonecznikowe
 wikidata:en: Q57271747
 
 < en: Food additives
-en: baker's yeast
+en: Baker's yeast
 bg: Хлебна мая
 de: Backhefe
 es: levaduras de pastelería, levaduras de panadería, levaduras
@@ -67872,7 +67872,7 @@ google_product_taxonomy_id:en: 5774
 wikidata:en: Q179731
 
 < en: Food additives
-en: Flavors, flavours, flavouring, flavoring
+en: Flavors, Flavours, Flavouring, Flavoring
 ar: نكهة
 be: Араматызатар
 bg: Ароматизанти
@@ -68212,7 +68212,7 @@ zh: 卡拉胶
 wikidata:en: Q421991
 
 < en: Seaweed products
-en: Dried carragheen mosses, Chondrus crispus, dehydrated carragheen mosses
+en: Dried carragheen mosses, Chondrus crispus, Dehydrated carragheen mosses
 fr: Lichen de mer séché, pioca séché, goémon rouge séché, Lichen de mer déshydraté, pioca déshydraté, goémon rouge déshydraté, Chondrus crispus
 hr: Osušene karagenske mahovine
 lt: Džiovintos karageno samanos
@@ -68681,7 +68681,7 @@ en: Sorbet cones
 fr: Cônes au sorbet
 
 < en: Ice creams and sorbets
-en: Ice creams, ice cream
+en: Ice creams, Ice cream
 ab: аршәы
 af: Roomys
 am: አይስ ክሬም
@@ -69150,7 +69150,7 @@ lt: Nugos ledai indeliuose
 nl: Nougatroomijs
 
 < en: Ice cream tubs
-en: Chestnut ice cream tubs, chestnut ice creams
+en: Chestnut ice cream tubs, Chestnut ice creams
 fr: Glaces aux marrons, Glaces à la crème de marrons
 hr: Kadice sladoleda od kestena
 lt: Kaštonų ledai indeliuose
@@ -69706,7 +69706,7 @@ nl: Diepvriesraviolis, Bevroren ravioli
 
 < en: Biscuits and cakes
 < en: Frozen foods
-en: Frozen cakes and pastries, frozen cakes, frozen pastries
+en: Frozen cakes and pastries, Frozen cakes, Frozen pastries
 de: Tiefkühlgebäck
 fi: Pakastekakut ja -leivonnaiset
 fr: Gâteaux et pâtisseries surgelés, gâteaux surgelés, pâtisseries surgelées, desserts pâtissiers surgelés, Gâteaux et pâtisseries surgelées
@@ -70558,7 +70558,7 @@ protected_name_file_number:en: PDO-ES-0074
 protected_name_type:en: pdo
 
 < en: Fruits
-en: Kumquats, kumquat
+en: Kumquats, Kumquat
 af: koemkwat
 ar: كمكوات
 az: kinkan
@@ -71188,7 +71188,7 @@ en: Potted berry bushes
 sv: Bärbuske i kruka
 
 < en: Berries
-< en: blueberries
+< en: Blueberries
 en: Bilberries
 # hr:Borovnice
 lt: Šilauogės
@@ -71240,7 +71240,7 @@ season_in_country_fr:en: 8,9
 
 # Morus nigra?
 < en: Berries
-en: Black mulberries, black mulberries
+en: Black mulberries, Black mulberries
 fr: Mûres noires
 agribalyse_food_code:en: 13071
 ciqual_food_code:en: 13071
@@ -71292,7 +71292,7 @@ season_in_country_fr:en: 7,8,9
 
 < en: Berries
 < en: Elderberry products
-en: Elderberries, Black elders, European elders, European elderberries, European black elderberries, elderberry berries
+en: Elderberries, Black elders, European elders, European elderberries, European black elderberries, Elderberry berries
 es: Frutos del saúco negro, Frutos del saúco común, Saúco negro, Saúco común
 fr: Baies de sureau noir, Baies de grand sureau, Sureau noir, Grand sureau, Baies de sureau
 hr: Bobice bazge
@@ -71506,7 +71506,7 @@ protected_name_file_number:en: PGI-FR-0133, PGI-FR-0133-AM01
 protected_name_type:en: pgi
 
 < en: Berries
-en: Blackcurrants, black currant
+en: Blackcurrants, Black currant
 ar: كشمش
 bg: Касис
 ca: Riber negre
@@ -71714,7 +71714,7 @@ ciqual_food_name:fr: Cerise, dénoyautée, crue
 wikidata:en: Q88294285
 
 < en: Dried fruits
-< en: cherries
+< en: Cherries
 en: Dried cherries
 da: Tørrede kirsebær
 el: Αποξηραμένο κεράσι
@@ -71725,7 +71725,7 @@ sv: Torkade körsbär
 wikidata:en: Q955945
 
 < en: Dried cherries
-< en: pitted-cherries
+< en: Pitted cherries
 en: Pitted dried cherries
 fr: Cerises dénoyautées séchées
 
@@ -72365,7 +72365,7 @@ nl: Bloedsinaasappelen
 agribalyse_proxy_food_code:en: 13034
 sales_format:en: package, weight
 
-< en: blood-oranges
+< en: Blood oranges
 en: Oranges (Tarocco)
 fr: Oranges Tarocco
 sales_format:en: package, weight
@@ -72938,7 +72938,7 @@ wikidata:en: Q13194
 
 < en: Fresh fruits
 < en: Kiwifruits
-en: Fresh kiwifruits, fresh kiwis
+en: Fresh kiwifruits, Fresh kiwis
 de: Frische Kiwis
 es: Kiwi fresco
 fr: Kiwis frais
@@ -74149,7 +74149,7 @@ fr: Coings frais
 season_in_country_fr:en: 10
 
 < en: Fruits
-en: Tropical fruits, exotic fruits
+en: Tropical fruits, Exotic fruits
 bg: Тропически плодове
 ca: Fruita tropical, Fruites exòtiques
 da: Tropiske frugter, eksotiske frugter
@@ -74695,7 +74695,7 @@ agribalyse_proxy_food_name:en: Mango, pulp, raw
 agribalyse_proxy_food_name:fr: Mangue importée par bateau, pulpe, crue
 
 < en: Tropical fruits
-en: Papayas, papaya, papaw, pawpaw
+en: Papayas, Papaya, Papaw, Pawpaw
 af: papaja
 ak: Bofr3
 am: ፓፓያ
@@ -75103,7 +75103,7 @@ sv: Frysta jordgubbar
 
 < en: Frozen berries
 < en: Lingonberries
-en: Frozen lingonberries, frozen Cowberries
+en: Frozen lingonberries, Frozen Cowberries
 fr: Airelles surgelées, Airelles rouges surgelées
 
 < en: Frozen berries
@@ -75245,7 +75245,7 @@ wikidata:en: Q134392902
 
 < en: Dates and their products
 < en: Fruits
-en: Dates, date
+en: Dates, Date
 ar: تمر
 be: Фінікі
 bg: Фурми
@@ -75897,7 +75897,7 @@ fr: Canneberges au sirop
 
 < en: Fruits in syrup
 < en: Redcurrants
-en: Redcurrants in syrup, red currants in syrup
+en: Redcurrants in syrup, Red currants in syrup
 fr: Groseilles au sirop
 
 < en: Blackberries
@@ -76149,7 +76149,7 @@ hr: Mandarine u sirupu
 lt: Mandarinai sirupe
 
 < en: Fruits in syrup
-en: Pears in syrup, Canned pears in light syrup not drained, Canned pears in light syrup, pears in light syrup
+en: Pears in syrup, Canned pears in light syrup not drained, Canned pears in light syrup, Pears in light syrup
 bg: Круши в сироп
 de: Birnen in Sirup
 es: Peras en almíbar
@@ -76270,7 +76270,7 @@ intake24_category_code:en: COND
 wikidata:en: Q773108
 
 < en: Condiments
-en: curry-roux
+en: Curry-roux
 ja: カレールウ
 
 < en: Condiments
@@ -76573,7 +76573,7 @@ nl: Tamarinde pasta
 
 < en: Condiments
 < en: Plant-based foods
-en: Culinary plants, condiment plants, edible plants
+en: Culinary plants, Condiment plants, Edible plants
 ca: Plantes culinàries, condiments vegetals, plantes comestibles
 da: Kulinariske planter, Spiselige planter
 de: Eßbare Pflanzen
@@ -77995,7 +77995,7 @@ pl: Cząber górski
 wikidata:en: Q160186
 
 < en: Aromatic herbs
-en: tarragon
+en: Tarragon
 af: Draakplant
 ar: طرخون
 az: tərxun
@@ -78017,7 +78017,7 @@ et: estragonpuju
 eu: binagrera
 fa: ترخون
 fi: rakuuna
-fr: estragon
+fr: Estragon
 ga: dragan
 gl: estragón
 gv: dragane
@@ -78554,7 +78554,7 @@ it: Fiocchi di sale marino
 sv: Flinghavssalter, Havssaltflingor, Flingsalt från havet
 
 < en: Salts
-en: Iodised salts, iodised salt
+en: Iodised salts, Iodised salt
 bg: Йодирана сол
 hr: Jodirane soli
 it: Sale iodato
@@ -78894,7 +78894,7 @@ google_product_taxonomy_id:en: 4611
 wikidata:en: Q11254
 
 < en: Salts
-en: Low-sodium salts, reduced sodium salts
+en: Low-sodium salts, Reduced sodium salts
 da: Salte med lavt natriumindhold
 fr: Sels réduits en sodium, sels à teneur réduite en sodium
 sv: Salter med låg natriumhalt
@@ -79114,20 +79114,20 @@ agribalyse_proxy_food_name:fr: Fenouil, cru
 wikidata:en: Q28692
 
 < en: Spices
-en: Amchoor, amchur, aamchur, Mango powder, Dried mango powder
+en: Amchoor, Amchur, Aamchur, Mango powder, Dried mango powder
 fr: Amchur, amchoor, aamchur, Poudre de mangues, Poudre de mangue
 zh: 芒果粉
 description:en: powder of dried unripe mango used to acidify some dishes
 wikidata:en: Q2015681
 
 < en: Spices
-en: asafoetida, hing
+en: Asafoetida, Hing
 ar: حِلْتِيت‎
 de: Teufelsdreck
 es: asafétida
 fa: انگدان‎, انگژد‎, رافه‎, هنگ‎
 fi: hajupihka, pirunpihka
-fr: ase fétide
+fr: Ase fétide
 gu: હિંગ
 hi: हींग, हीँग, हिंग
 hr: Asafetida
@@ -79157,7 +79157,7 @@ tr: şeytantersi, hıthıt
 description:en: A resinous gum from the stem and roots of Ferula species such as Ferula foetida and Ferula assa-foetida, having a strong, unpleasant smell, with culinary and medical uses
 
 < en: Spices
-en: Cardamom, cardamon, Elaichi
+en: Cardamom, Cardamon, Elaichi
 bg: Кардамон
 de: Kardamom
 es: Cardamono
@@ -80328,7 +80328,7 @@ wikidata:en: Q108295633
 
 < en: Vanilla
 < fr: Arômes pâtisserie
-en: vanilla extract
+en: Vanilla extract
 ar: مستخلص فانيليا عي
 bg: екстракт от ванилия
 ca: extracte de vainilla
@@ -80458,7 +80458,7 @@ sv: Citronpepparn
 wikidata:en: Q206491
 
 < en: Spices
-en: Chili peppers, chilis, hot peppers, Chilli peppers, chillis, Chilli
+en: Chili peppers, Chilis, Hot peppers, Chilli peppers, Chillis, Chilli
 bg: Люти чушки
 da: Chilipeberfrugter
 de: Chilischoten, Chilis
@@ -80642,7 +80642,7 @@ fr: Pulla
 fr: Serrano
 
 < en: Chili peppers
-en: Tasmanian Pepperberry, mountain pepper, bush pepper
+en: Tasmanian Pepperberry, Mountain pepper, Bush pepper
 fr: Poivre de Tasmanie
 
 < en: Peppers
@@ -81050,7 +81050,7 @@ pl: Sosy z orzeszków ziemnych
 wikidata:en: Q107310187
 
 < en: Peanut sauces
-en: Maafe sauces, Peanut stew, groundnut stew, Maafe
+en: Maafe sauces, Peanut stew, Groundnut stew, Maafe
 fr: Sauce mafé, Sauce arachide, Mafé, Maffé
 Wikidata:en: Q56320644
 
@@ -81201,7 +81201,7 @@ ciqual_food_name:en: Chocolate sauce
 #Crème anglaise is a preparation made from milk or cream, eggs and sugar
 < en: Dairies
 < en: Dessert sauces
-en: Light custard cream with vanilla, crème anglaise, creme anglaise
+en: Light custard cream with vanilla, Crème anglaise, Creme anglaise
 de: Englische Creme
 fr: Crèmes anglaises, crèmes anglaise, creme anglaise, Crème anglaise
 hr: Svijetla puding krema s vanilijom
@@ -81234,7 +81234,7 @@ en: Sabayon
 fr: Sabayon
 
 < en: Sauces
-en: Sauces for fishes, sauces for fish
+en: Sauces for fishes, Sauces for fish
 de: Saucen für Fischgerichte
 fr: Sauces pour poissons, Sauces pour poisson
 hr: Umaci za ribu
@@ -81319,7 +81319,7 @@ lt: Baltojo vyno padažai
 nl: Witte wijnsauzen
 
 < en: White wine sauces
-en: muscat wine sauce
+en: Muscat wine sauce
 hr: Umak od muškatnog vina
 lt: Muskatų vyno padažai
 nl: Muskaatwijnsauzen
@@ -81931,7 +81931,7 @@ lt: Indiški padažai
 nl: Indiaase sauzen
 
 < en: Indian-style sauces
-en: Tikka masala sauce, garam masala sauce
+en: Tikka masala sauce, Garam masala sauce
 de: Tikka Masala Saucen
 fr: Sauces tikka masala, Sauce indienne tikka masala
 hr: Tikka masala umak
@@ -82271,7 +82271,7 @@ intake24_category_code:en: CHIS
 wikidata:en: Q522171
 
 < en: Chili sauces
-en: Sweet chili sauces, Thai sweet chili sauces, sweet chilli sauces
+en: Sweet chili sauces, Thai sweet chili sauces, Sweet chilli sauces
 cs: Sladká chilli omáčka
 cy: Saws tsili melys
 fa: سس چیلی شیرین
@@ -82469,7 +82469,7 @@ hr: Mojo umaci
 wikidata:en: Q2227032
 
 < en: Sauces
-en: Rouille sauces, mayonnaise flavoured with garlic chilli pepper and fish broth, Rouille flavoured with garlic chilli pepper and fish broth
+en: Rouille sauces, Mayonnaise flavoured with garlic chilli pepper and fish broth, Rouille flavoured with garlic chilli pepper and fish broth
 fr: Sauce rouille
 agribalyse_food_code:en: 11205
 ciqual_food_code:en: 11205
@@ -82961,7 +82961,7 @@ protected_name_file_number:en: TSG-CZ-836
 protected_name_type:en: tsg
 wikidata:en: Q1289229
 
-< en: sausages
+< en: Sausages
 en: Jemne parky
 cs: Jemné párky
 wikidata:en: Q12024490
@@ -83406,8 +83406,8 @@ origins:en: en:hungary
 protected_name_file_number:en: PDO-HU-0392
 protected_name_type:en: pdo
 
-< en: sausages
-en: debrecener
+< en: Sausages
+en: Debrecener
 de: Debrecziner, Debreciner, Debreziner, Debriziner
 hu: Debrecini virsli
 wikidata:en: Q667953
@@ -83784,7 +83784,7 @@ protected_name_file_number:en: PGI-PL-02119
 protected_name_type:en: pgi
 
 < en: Polish meat products
-< en: kaszanka
+< en: Kaszanka
 pl: Krupnioki śląskie
 origins:en: en:poland
 protected_name_file_number:en: PGI-PL-01315
@@ -85347,7 +85347,7 @@ xx: Nasi goreng
 wikidata:en: Q510666
 
 < en: Meals
-en: Meal replacements, meal substitutes
+en: Meal replacements, Meal substitutes
 de: Ersatzmahlzeiten
 fi: aterian korvikkeet
 fr: Substituts de repas
@@ -85674,7 +85674,7 @@ foodex2_scope_note:en: The group includes any type of Moussaka, an eggplant and 
 wikidata:en: Q206918
 
 < en: Meals
-en: Puff pastry meals, puff pastry dishes, flaky pastry meals, flaky pastry dishes
+en: Puff pastry meals, Puff pastry dishes, Flaky pastry meals, Flaky pastry dishes
 de: Blätterteiggerichte
 fr: Feuilleté salé
 hr: Jela od lisnatog tijesta
@@ -86183,7 +86183,7 @@ it: Piatti ai frutti di mare
 lt: Patiekalai su vėžiagyviais
 
 < en: Meals with shellfish
-en: Dishes with scallops, prepared dishes with scallops
+en: Dishes with scallops, Prepared dishes with scallops
 es: Platos preparados con vieiras
 fi: kampasimpukkaruokalajit
 fr: Plats aux noix de Saint-Jacques, plats préparés aux noix de Saint-Jacques
@@ -86198,7 +86198,7 @@ lt: Patiekalai su krevetėmis
 nl: Schaaldiermaaltijd, Schaaldiermaaltijden
 
 < en: Meals
-en: Meals with fish, fish dishes
+en: Meals with fish, Fish dishes
 bg: Рибени ястия
 ca: Aliments amb peix
 de: Fischmahlzeiten
@@ -86561,7 +86561,7 @@ ru: Блюда из говядины
 intake24_category_code:en: BDSH
 
 < en: Meals with meat
-en: Meals with sheep, Sheep dishes, sheep meat dishes, sheepmeat meals
+en: Meals with sheep, Sheep dishes, Sheep meat dishes, Sheepmeat meals
 fi: lammasruokalajit
 fr: Plats au mouton, plats à base de mouton, plats à base de viande de mouton, plats à base de viande ovine
 hr: Jela od ovaca
@@ -87456,7 +87456,7 @@ en: Soup mixes
 nl: Soepmixes, Soepmengsels
 
 < en: Soups
-en: Ramen Soup, ramen noodle soup
+en: Ramen Soup, Ramen noodle soup
 fr: Soupe Ramen, soupe de Ramen
 
 < en: Canned meals
@@ -88315,7 +88315,7 @@ lt: Šaltai laikomos sriubos su daržovėmis
 nl: Gekoelde groentesoepen
 
 < en: Soups
-en: Pistou soup, basil garlic and olive oil soup
+en: Pistou soup, Basil garlic and olive oil soup
 fr: Soupes au pistou
 hr: Pistou juha
 lt: Sriubos su bazilikais ir česnakais ir alyvuogių aliejumi
@@ -88535,7 +88535,7 @@ nl: Courgettecrèmesoepen
 < en: Cream of vegetable soups
 fr: Veloutés de légumes du soleil
 
-en: broths, stock, bouillon, Stocks
+en: Broths, Stock, Bouillon, Stocks
 af: bouillon
 ar: زومات
 az: Bulyon
@@ -88683,7 +88683,7 @@ ciqual_food_name:en: Aromatic stock cube, for fish, dehydrated
 ciqual_food_name:fr: Court-bouillon pour poissons, déshydraté
 
 < en: Dehydrated broths
-en: Broth stock, bouillon beef dehydrated
+en: Broth stock, Bouillon beef dehydrated
 fr: Bouillon de boeuf déshydraté
 agribalyse_food_code:en: 11001
 ciqual_food_code:en: 11001
@@ -89654,7 +89654,7 @@ ciqual_food_name:en: European hake, braised
 ciqual_food_name:fr: Merlu, cuit à l'étouffée
 
 < en: Fishes
-< en: hake
+< en: Hake
 en: Hake fillet
 fr: Filet de merlu
 hr: File oslića
@@ -89847,7 +89847,7 @@ ciqual_food_name:en: Greek-style marinated mushrooms
 ciqual_food_name:fr: Champignon à la grecque
 
 < en: Prepared vegetables
-en: Baked beans in tomato sauce, baked beans
+en: Baked beans in tomato sauce, Baked beans
 bg: Печен боб в доматен сос
 de: Baked beans in Tomatensauce
 fi: kypsennettyjä papuja tomaattikastikkeessa
@@ -90018,7 +90018,7 @@ en: Mini appetizer pizzas
 fr: Mini pizzas apéritives
 
 < en: Meals
-en: Crescioni, crescione, cassoni, cassone
+en: Crescioni, Crescione, Cassoni, Cassone
 xx: Crescioni, crescione, cassoni, cassone
 
 < en: Meals
@@ -90509,7 +90509,7 @@ ciqual_food_name:en: Pizza with raclette or tartiflette cheese and lardoons
 ciqual_food_name:fr: Pizza type raclette ou tartiflette
 
 < en: Pizzas
-en: Oval pizzas, oval pizza
+en: Oval pizzas, Oval pizza
 fr: Pizzas ovales, Pizza ovale
 hr: Ovalne pizze
 it: Pizze ovali
@@ -90524,7 +90524,7 @@ lt: Mažai riebūs paruošti patiekalai, Paruošti patiekalai su mažai riebalų
 nl: Kant-en-klaarmaaltijden met minder vet
 
 < en: Meals
-en: Microwave meals, TV dinners, prepackaged meals, ready-made meals, ready meals
+en: Microwave meals, TV dinners, Prepackaged meals, Ready-made meals, Ready meals
 ca: Aliments per microones
 de: Mikrowellengerichte
 es: Comidas para microondas
@@ -90542,7 +90542,7 @@ ru: Разогреваемые готовые обеды
 zh: 微波食品
 
 < en: Microwave meals
-en: Bangers and Mash, sausages and mash
+en: Bangers and Mash, Sausages and mash
 description:en: Bangers and mash, also known as sausages and mash, is a traditional British dish consisting of sausages and mashed potato. It may consist of one of a variety of flavoured sausages made of pork, lamb, or beef. The dish is usually served with onion gravy, but may also include fried onions and peas
 
 < en: Microwave meals
@@ -90589,13 +90589,13 @@ ciqual_food_code:en: 25198
 ciqual_food_name:en: Pasta with cheese sauce (spaghetti, tagliatelle…)
 
 < en: Pasta with cheese sauce
-en: spaghetti with cheese sauce
+en: Spaghetti with cheese sauce
 fr: spaghetti en sauce aux fromages
 hr: Špageti s umakom od sira
 lt: Spageti su sūrio padažu
 
 < en: Pasta with cheese sauce
-en: tagliatelle with cheese sauce
+en: Tagliatelle with cheese sauce
 fr: tagliatelle en sauce aux fromages
 
 < en: Instant pasta
@@ -91185,13 +91185,13 @@ foodex2_scope_note:en: The group includes any type of Greek salad, i.e. a salad 
 
 < en: Plant-based spreads
 < en: Salted spreads
-en: Squash caviar, squash paste, zucchini caviar
+en: Squash caviar, Squash paste, Zucchini caviar
 ru: Икра из кабачков, кабачковая икра
 wikidata:en: Q21856516
 
 < en: Plant-based spreads
 < en: Salted spreads
-en: Eggplant caviar, eggplant paste, aubergine caviar, aubergine paste
+en: Eggplant caviar, Eggplant paste, Aubergine caviar, Aubergine paste
 de: Auberginen-Kaviar, Auberginenkaviar
 fi: munakoisotahna
 fr: Caviars d'aubergine, caviar d'aubergine
@@ -91454,8 +91454,8 @@ agribalyse_food_code:en: 25560
 ciqual_food_code:en: 25560
 ciqual_food_name:en: Riesling wine and pork pie
 
-< en: meat pies
-< en: salted pies
+< en: Meat pies
+< en: Salted pies
 en: Chicken and mushroom pies
 de: Hühnchen-Pilz-Pasteten
 es: Empanadas de pollo y champiñones
@@ -91467,7 +91467,7 @@ nl: Kippenpaddestoelentaarten
 wikidata:en: Q5096289
 
 < en: Double crust pies
-< en: salted pies
+< en: Salted pies
 en: Mushroom pies
 fr: Tourtes aux champignons
 hr: Pite od gljiva
@@ -91687,7 +91687,7 @@ storage_conditions:en: en:ambient
 
 < en: Dried meats
 < en: Prepared beef meats
-en: Beef jerkies, beef jerky
+en: Beef jerkies, Beef jerky
 de: Trockenfleisch vom Rind
 fi: kuivalihat
 fr: Viande de bœuf séchée
@@ -91903,7 +91903,7 @@ zh: 蚂蚁
 wikidata:en: Q7386
 
 < en: Meats
-en: Zebra, zebra meat
+en: Zebra, Zebra meat
 bg: Зебра, месо от зебра
 de: Zebra, Zebra-Fleisch
 fr: Zèbre, viande de zèbre
@@ -91915,7 +91915,7 @@ zh: 斑马
 wikidata:en: Q32789
 
 < en: Meats
-en: Ostrich, ostrich meat
+en: Ostrich, Ostrich meat
 bg: Щраус, месо от щраус
 fr: Autruche, viande d'autruche
 hr: Noj
@@ -91972,7 +91972,7 @@ ciqual_food_name:fr: Grenouille, cuisse, crue
 en: Frozen frog legs
 fr: Cuisses de Grenouilles surgelées
 
-< en: meats
+< en: Meats
 en: Belgian fresh meat and offal
 fr: Viandes et abats frais belges
 hr: Belgijsko svježe meso i iznutrice
@@ -91991,7 +91991,7 @@ origins:en: en:belgium
 protected_name_file_number:en: PGI-BE-02377
 protected_name_type:en: pgi
 
-< en: meats
+< en: Meats
 en: Italian fresh meat and offal
 lt: Šviežia itališka mėsa ir jų subproduktai
 
@@ -92237,7 +92237,7 @@ ciqual_food_name:en: Meat balls, pork and beef, (Swedish-style)
 ciqual_food_name:fr: Boulettes au porc et au bœuf (à la suédoise), crues
 
 < en: Meat balls
-en: Kefta, beef and lamb meat balls
+en: Kefta, Beef and lamb meat balls
 fr: Kefta, Boulettes au bœuf et à l'agneau
 hr: Kefta
 ja: ケフタ
@@ -92508,7 +92508,7 @@ en: Frozen beef knuckle
 fr: Jarret de boeuf surgelé
 
 < en: Beef knuckle
-en: Beef marrowbone, beef marrow bone
+en: Beef marrowbone, Beef marrow bone
 fr: Os à moelle
 
 < en: Beef marrowbone
@@ -92593,11 +92593,11 @@ ciqual_food_code:en: 6122
 ciqual_food_name:en: Beef, short ribs, raw
 ciqual_food_name:fr: Boeuf, plat de côtes, cru
 
-< en: beef short ribs
+< en: Beef short ribs
 fr: Ribs de bœuf sauce barbecue
 
 < en: Cooked beef meat
-< en: beef short ribs
+< en: Beef short ribs
 en: Braised beef short ribs
 fr: Plat de côtes de boeuf braisées
 hr: Pirjana govedina kratka rebra
@@ -93004,7 +93004,7 @@ ciqual_food_code:en: 34001
 ciqual_food_name:en: Rabbit, meat, raw
 wikidata:en: Q3556748
 
-< en: rabbit meat
+< en: Rabbit meat
 en: Cooked rabbit meat
 fr: Viande de lapin cuite
 hr: Kuhano meso kunića
@@ -93352,7 +93352,7 @@ fr: Viandes de caille farcies
 en: Stuffed turkey meats
 fr: Viandes de dinde farcies
 
-en: Skewers, Kebabs, kebab, kabobs, kabob, kababs, kabab
+en: Skewers, Kebabs, Kebab, Kabobs, Kabob, Kababs, Kabab
 de: Spieße
 es: Pinchos, Brochetas
 fi: Vartaat
@@ -93428,7 +93428,7 @@ fr: Brochettes de volailles surgelées
 
 < en: Chicken preparations
 < en: Poultry skewers
-en: chicken skewers
+en: Chicken skewers
 de: Hähnchenspieße
 es: Pinchos de pollo, Brochetas de pollo
 fr: Brochettes de poulet
@@ -93441,8 +93441,8 @@ nl: Kippenspiesjes
 en: Frozen chicken skewers
 fr: Brochettes de poulet surgelées
 
-< en: chicken skewers
-en: Yakitori chicken skewers, yakitori chicken
+< en: Chicken skewers
+en: Yakitori chicken skewers, Yakitori chicken
 fr: Brochettes de poulet Yakitori, Yakitori de Poulet, Poulet Yakitori
 hr: Yakitori pileći ražnjići
 ja: 焼き鳥
@@ -93455,7 +93455,7 @@ ciqual_food_name:fr: Yakitori (brochettes japonaises grillées en sauce)
 
 < en: Frozen poultry
 < en: Yakitori chicken skewers
-en: Frozen Yakitori chicken skewers, frozen yakitori chicken
+en: Frozen Yakitori chicken skewers, Frozen yakitori chicken
 fr: Brochettes de poulet Yakitori surgelées, Yakitori de Poulet surgelé, Poulet Yakitori surgelé
 
 < en: Beef preparations
@@ -93598,7 +93598,7 @@ de: Rinder-Rohschinken
 fr: Jambons de bœuf crus
 
 < en: Prepared beef meats
-en: Cooked beef hams, cooked beef ham
+en: Cooked beef hams, Cooked beef ham
 fr: Jambons de bœuf cuits, jambon de bœuf cuit
 
 < en: Beef steaks
@@ -93647,7 +93647,7 @@ ciqual_food_name:en: Beef, minced steak, 5% fat, cooked
 ciqual_food_name:fr: Bœuf, steak haché 5% MG, cuit
 
 < en: Ground beef steaks
-en: Minced beef steak with 10% fat, minced beef steak with 10% fat
+en: Minced beef steak with 10% fat, Minced beef steak with 10% fat
 fr: Steak haché de bœuf à 10% de matières grasses
 hr: Mljeveni goveđi odrezak sa 10% masti
 lt: Maltos jautienos kepsniai su 10% riebalų
@@ -93718,7 +93718,7 @@ ciqual_food_name:en: Beef, steak or beef steak, grilled
 ciqual_food_name:fr: Boeuf, steak ou bifteck, grillé
 
 < en: Beef preparations
-en: Ground beef preparations, ground beef meat preparations
+en: Ground beef preparations, Ground beef meat preparations
 de: Rinder-Hackfleisch-Zubereitungen, Rinderhackprodukte
 es: Preparados de vaca picada
 fi: Naudan jauhelihavalmisteet
@@ -94010,7 +94010,7 @@ es: Magro de cerdo cocido en conserva
 
 < en: Meats
 < en: Pork and its products
-en: Pork, Pork meat, swine, swine meat
+en: Pork, Pork meat, Swine, Swine meat
 bg: Свинско
 ca: Porc, Carn de porc
 cs: vepřové maso
@@ -94340,7 +94340,7 @@ fr: Couennes de porc frites
 
 < en: Pork
 < en: Pork belly
-en: Pork belly with flank removed, pork belly flank off
+en: Pork belly with flank removed, Pork belly flank off
 fr: Poitrine de porc sans mouille, Poitrine de porc cutter
 agribalyse_food_code:en: 28479
 ciqual_food_code:en: 28479
@@ -94416,7 +94416,7 @@ en: Pigs in a blanket
 wikidata:en: Q105550816
 
 < en: Pork
-en: Pork ribs, pork chops, pork ribs
+en: Pork ribs, Pork chops, Pork ribs
 bg: Свински ребърца
 de: Schweinerippchen
 es: Costillas de cerdo
@@ -94496,7 +94496,7 @@ en: Tesa pancetta
 it: Pancetta tesa
 
 < en: Pork belly
-en: salt-cured pork belly, Pork belly salt-cured
+en: Salt-cured pork belly, Pork belly salt-cured
 fr: poitrine de porc demi-sel
 agribalyse_food_code:en: 28550
 ciqual_food_code:en: 28550
@@ -94743,7 +94743,7 @@ nl: Diepvries gevogelten
 storage_conditions:en: en:frozen
 
 < en: Meats
-en: Poultries, poultry
+en: Poultries, Poultry
 bg: Пилешко и птиче месо
 ca: Aus de corral
 da: Fjerkræ
@@ -95058,7 +95058,7 @@ ciqual_food_name:en: Heart, chicken, cooked
 ciqual_food_name:fr: Coeur, poulet, cuit
 
 < en: Chickens
-en: Chicken heart, chicken heart
+en: Chicken heart, Chicken heart
 bg: Пилешки сърца
 fr: Coeur de poulet
 hr: Pileće srce
@@ -95069,7 +95069,7 @@ ciqual_food_name:en: Heart, chicken, raw
 ciqual_food_name:fr: Coeur, poulet, cru
 
 < en: Chickens
-en: Chicken liver, chicken liver
+en: Chicken liver, Chicken liver
 bg: Пилешки черен дроб
 fr: Foie de poulet
 hr: Pileća jetra
@@ -95109,7 +95109,7 @@ ciqual_food_name:fr: Confit de foie de volaille
 storage_conditions:en: en:ambient
 
 < en: Poultries
-en: Poultry liver, poultry liver
+en: Poultry liver, Poultry liver
 de: Geflügelleber
 fr: Foie de volaille
 hr: Jetra peradi
@@ -95395,7 +95395,7 @@ ciqual_food_name:en: Quail, meat and skin, cooked
 ciqual_food_name:fr: Caille, viande et peau, cuite
 
 < en: Quail
-en: quail meat and skin
+en: Quail meat and skin
 fr: Viande et peau de caille
 ciqual_food_code:en: 36100
 ciqual_food_name:en: Quail, meat and skin, raw
@@ -95457,7 +95457,7 @@ en: Fozen pheasant meat
 fr: Viande de faisan surgelée
 
 < en: Poultries
-en: Ducks, Duck meat, Duck, duck meat
+en: Ducks, Duck meat, Duck, Duck meat
 bg: Патешко
 de: Enten, frisches Entenfleisch, Ente
 es: Pato
@@ -95530,7 +95530,7 @@ ciqual_food_name:fr: Confit de canard, viande (cuisse), sans peau, réchauffé
 storage_conditions:en: en:ambient
 
 < en: Ducks
-en: Duck breasts, duck breasts
+en: Duck breasts, Duck breasts
 bg: Патешки гърди
 de: Entenbrust
 es: Pechugas de pato
@@ -95651,7 +95651,7 @@ nl: Kalkoen en afgeleide producten
 
 < en: Poultries
 < en: Turkey and its products
-en: Turkeys, Turkey, Turkey fresh meat, Fresh Turkey, turkey meat
+en: Turkeys, Turkey, Turkey fresh meat, Fresh Turkey, Turkey meat
 bg: Пуешко месо
 ca: Gall d'indi
 da: Kalkun, kalkunkød
@@ -95672,7 +95672,7 @@ ciqual_food_name:en: Turkey, meat and skin, raw
 
 < en: Meat for osso buco
 < en: Turkeys
-en: Turkey meat for osso buco, osso buco turkey Meat
+en: Turkey meat for osso buco, Osso buco turkey Meat
 fr: Viande de dinde pour osso buco
 
 < en: Turkeys
@@ -95772,7 +95772,7 @@ ciqual_food_code:en: 36307
 ciqual_food_name:en: Turkey, leg, meat only, raw
 
 < en: Poultries
-en: Pigeon, pigeon fresh meat
+en: Pigeon, Pigeon fresh meat
 fr: Pigeons, viande de pigeon, pigeon
 hr: Golub
 it: Piccione
@@ -95837,7 +95837,7 @@ ciqual_food_name:en: Capon, meat and skin, roasted/baked
 ciqual_food_name:fr: Chapon, viande et peau, rôti/cuit au four
 
 < en: Poultries
-en: Geese, Goose, goose meat
+en: Geese, Goose, Goose meat
 fr: Oies, oie, viande d'oie
 hr: Guske
 ja: 雁の肉
@@ -95855,14 +95855,14 @@ protected_name_file_number:en: PGI-FR-0477
 protected_name_type:en: pgi
 
 < en: Geese
-en: goose meat with skin
+en: Goose meat with skin
 fr: viande et peau d'oie
 agribalyse_food_code:en: 36501
 ciqual_food_code:en: 36501
 ciqual_food_name:en: Goose, meat and skin, raw
 ciqual_food_name:fr: Oie, viande et peau, crue
 
-< en: goose meat with skin
+< en: Goose meat with skin
 en: Geese legs
 fr: Cuisses d'oie
 
@@ -95873,7 +95873,7 @@ fr: Cuisses d'oie surgelées
 
 < en: Frozen poultry
 < en: Geese
-en: Frozen goose, frozen goose meat
+en: Frozen goose, Frozen goose meat
 fr: Oie entière surgelée
 
 < en: Geese
@@ -95999,7 +95999,7 @@ fr: Hachés de poulet marinés
 
 < en: Chicken and its products
 < en: Poultries
-en: Chickens, chicken meat
+en: Chickens, Chicken meat
 af: hoender
 ak: akokɔ
 am: ዶሮ
@@ -96200,7 +96200,7 @@ fr: Poulets fermiers entiers
 fr: Poulets fermiers jaunes
 
 < en: Chickens
-en: chicken meat without skin
+en: Chicken meat without skin
 fr: Viande de poulet sans peau
 agribalyse_food_code:en: 36003
 ciqual_food_code:en: 36003
@@ -96288,7 +96288,7 @@ bg: Замразени пилешки крилца
 fr: Ailes de poulet surgelées, aile de poulet surgelée
 
 < en: Chickens
-en: Chicken thighs, chicken legs
+en: Chicken thighs, Chicken legs
 bg: Пилешки бутчета
 ca: Cuixes de pollastre, Potes de pollastre
 de: Hühnerschenkel, Hähnchenschenkel
@@ -96451,7 +96451,7 @@ fr: Poulets surgelés
 # TODO - Add proxy
 
 < en: Ducks
-en: Duck legs, duck leg, ducks legs, ducks leg
+en: Duck legs, Duck leg, Ducks legs, Ducks leg
 de: Entenfüße
 fi: ankan koivet
 fr: Cuisses de canard, cuisses de canards, cuisse de canard, cuisse de canards
@@ -96536,7 +96536,7 @@ ciqual_food_name:fr: Dinde, escalope, rôtie/cuite au four
 
 < en: Cooked poultries
 < en: Turkeys
-en: Roasted turkey meat, baked turkey meat
+en: Roasted turkey meat, Baked turkey meat
 fr: Rôtis de dinde, rôtis de dindes, rôti de dinde, rôti de dindes
 agribalyse_food_code:en: 36302
 ciqual_food_code:en: 36302
@@ -96562,7 +96562,7 @@ fr: Cuisses de dinde surgelées
 
 < en: Turkeys
 < fr: Allumettes de volaille
-en: Minced turkey ham, grated turkey ham, diced turkey ham
+en: Minced turkey ham, Grated turkey ham, Diced turkey ham
 fr: Allumettes de dinde, jambon de dinde en cubes, allumette de dinde, alumette de dinde
 agribalyse_food_code:en: 28929
 ciqual_food_code:en: 28929
@@ -96595,7 +96595,7 @@ fr: Filets de dinde surgelés
 # Embutidos seems to be sausages
 
 < en: Meats and their products
-en: Prepared meats, processed meats, Cured meat and sausages
+en: Prepared meats, Processed meats, Cured meat and sausages
 ca: Carns preparades, processades
 cs: uzeniny
 da: Tilberedt kød
@@ -97032,7 +97032,7 @@ ciqual_food_name:en: Cooked ham, smoked
 < en: Cooked pork charcuterie
 < en: Hams
 < en: Prepared pork meats
-en: White hams, white ham, cooked hams, cooked ham
+en: White hams, White ham, Cooked hams, Cooked ham
 ca: Pernil dolç, pernil cuit
 de: Kochschinken
 es: jamón cocido, jamón York
@@ -97189,7 +97189,7 @@ fr: Jambons de gibier
 < en: Cured pork meats
 < en: Hams
 < en: Raw cured meats
-en: Cured hams, cured ham
+en: Cured hams, Cured ham
 de: Unbehandelte Schinken
 es: jamón de país, jamón salado
 fr: Jambons crus, jambon cru
@@ -97332,7 +97332,7 @@ fr: Jambons ibériques de gland, jambon ibérique de gland, jambon ibérique de 
 es: jamón ibérico de bellota
 
 < en: Cured hams
-en: Smoked cured hams, smoked cured ham, raw smoked cured ham
+en: Smoked cured hams, Smoked cured ham, Raw smoked cured ham
 fr: Jambons crus fumés, jambon cru fumé, jambons secs fumés, jambon sec fumé
 agribalyse_food_code:en: 28801
 ciqual_food_code:en: 28801
@@ -97340,7 +97340,7 @@ ciqual_food_name:en: Cured ham, raw, smoked
 ciqual_food_name:fr: Jambon cru, fumé
 
 < en: Cured hams
-en: cured smoked ham with reduced fat
+en: Cured smoked ham with reduced fat
 fr: Jambon cru fumé allégé en matières grasses
 hr: Sušena pršuta sa smanjenom masnoćom
 it: Prosciutto crudo stagionato affumicato con grassi ridotti
@@ -97426,20 +97426,20 @@ food_groups:en: en:processed-meat
 pnns_group_2:en: Processed meat
 
 < en: Potted meats
-en: white meat rillettes
+en: White meat rillettes
 de: Rillettes aus weißem Fleisch
 fr: Rillettes de viande blanche
 hr: Rileti od bijelog mesa
 it: Rillettes di carni bianche
 nl: Wit vleesriletten
 
-< en: white meat rillettes
-en: hare rillettes
+< en: White meat rillettes
+en: Hare rillettes
 fr: Rillettes de lapin
 hr: Hare rillettes
 nl: Haasrilette
 
-< en: white meat rillettes
+< en: White meat rillettes
 en: Poultry rillettes
 de: Geflügelfleischaufstriche
 fr: Rillettes de volaille
@@ -97483,7 +97483,7 @@ fr: Rillettes de dinde
 
 < en: Poultry rillettes
 < en: Prepared chicken meats
-en: chicken rillettes
+en: Chicken rillettes
 de: Hühnchen-Rillettes, Hühnchen Rillettes, Hühnchenrillettes
 fi: Kanarilletet
 fr: Rillettes de poulet, rillettes au poulet
@@ -97493,7 +97493,7 @@ agribalyse_food_code:en: 8040
 ciqual_food_code:en: 8040
 ciqual_food_name:en: Rillettes, poultry
 
-< en: chicken rillettes
+< en: Chicken rillettes
 fr: Rillettes de poulet rôti, Rillettes poulet rôti
 
 < en: Potted meats
@@ -98650,7 +98650,7 @@ protected_name_type:en: pgi
 wikidata:en: Q85801725
 
 < en: Black pudding
-en: kaszanka
+en: Kaszanka
 pl: kaszanka
 
 < fr: Boudins
@@ -98663,7 +98663,7 @@ protected_name_file_number:en: PGI-IE-0093
 protected_name_type:en: pgi
 wikidata:en: Q7806915
 
-< en: sausages
+< en: Sausages
 en: Game sausages
 fr: Saucisses de gibier
 
@@ -98712,7 +98712,7 @@ foodex2_scope_note:en: The group includes any type of Corned turkey. The eventua
 
 < en: Poultry hams
 < en: Prepared chicken meats
-en: Cooked chicken breast slices, chicken ham
+en: Cooked chicken breast slices, Chicken ham
 de: Hähnchen-brustfilet in Scheiben
 es: Fiambre de pechuga de pollo, Pechuga de pollo cocida en lonchas
 fi: kanaleikkele
@@ -98747,7 +98747,7 @@ fr: Blancs de poulet reconstitués
 
 < en: Poultry hams
 < en: Prepared turkey meats
-en: Cooked turkey breast slices, Turkey ham, cooked turkey breast
+en: Cooked turkey breast slices, Turkey ham, Cooked turkey breast
 es: Fiambre de pechuga de pavo, Pechuga de pavo cocida en lonchas
 fr: Blancs de dinde en tranches, blanc de dinde en tranche, jambon de dinde
 hr: Kriške kuhanih purećih prsa
@@ -98909,7 +98909,7 @@ wikidata:en: Q923729
 fr: Allumettes de porc
 
 < fr: Allumettes de porc
-en: Lardons, pork lardons, lardoons, lardings
+en: Lardons, Pork lardons, Lardoons, Lardings
 de: Speckwürfel
 fi: laardi
 fr: Lardons de porc, Lardons
@@ -98924,7 +98924,7 @@ ciqual_proxy_food_name:fr: Lardon nature, cru
 wikidata:en: Q3217888
 
 < en: Lardons
-en: Plain lardons, plain lardoons
+en: Plain lardons, Plain lardoons
 fr: Lardons de porc natures, Lardons nature
 agribalyse_food_code:en: 28501
 ciqual_food_code:en: 28501
@@ -98932,7 +98932,7 @@ ciqual_food_name:en: Lardoons, raw
 ciqual_food_name:fr: Lardon nature, cru
 
 < en: Lardons
-en: Smoked lardons, smoked lardoons
+en: Smoked lardons, Smoked lardoons
 de: Räucherspeck
 es: Lardones ahumados
 fr: Lardons de porc fumés, Lardons fumés
@@ -98943,7 +98943,7 @@ ciqual_food_code:en: 28720
 ciqual_food_name:en: Smoked lardoons, raw
 ciqual_food_name:fr: Lardon fumé, cru
 
-< en: lardons
+< en: Lardons
 en: Guanciale
 it: Guanciale
 
@@ -98960,7 +98960,7 @@ agribalyse_proxy_food_name:en: Lardoons, cooked
 agribalyse_proxy_food_name:fr: Lardon nature, cuit
 
 < en: Hams
-en: Diced ham, Dices of ham, Ham in cube, Grated ham, minced ham, diced ham
+en: Diced ham, Dices of ham, Ham in cube, Grated ham, Minced ham, Diced ham
 bg: Шунка на кубчета
 fi: kinkkukuutiot
 fr: Dés de jambon, dés de jambons, râpé de jambon, haché de jambon, Allumettes de jambon
@@ -99061,7 +99061,7 @@ ciqual_food_name:en: Pork liver pâté, superior quality
 
 #According to french regulation, pâté de campagne contains only pork meat. Some additives are banned.
 < en: Pork Pâtés
-en: Country-style Pâtés, terrine
+en: Country-style Pâtés, Terrine
 de: Bauernpasteten
 fi: maaseutupateet
 fr: Pâtés de campagne
@@ -99194,7 +99194,7 @@ en: Spreads with foie gras
 fr: Tartinables au foie gras
 
 < en: Salted spreads
-en: Savory mousses, savory mousse, savoury mousses, savoury mousse
+en: Savory mousses, Savory mousse, Savoury mousses, Savoury mousse
 de: Fleischpasteten, Fleischaufstrich
 es: Mousses saladas, Mousse salada
 fi: suolaiset mousset
@@ -99270,7 +99270,7 @@ protected_name_type:en: pgi
 wikidata:en: Q3474167
 
 < en: Prepared meats
-en: cut, cold cuts, cold meat
+en: Cut, Cold cuts, Cold meat
 de: Aufschnitt
 hr: Izrezati
 zh: 冷肉
@@ -99339,7 +99339,7 @@ plant_alternative:en: en:plant-based-chorizos
 wikidata:en: Q23374
 wikipedia:en: https://en.wikipedia.org/wiki/Chorizo
 
-< en: chorizo
+< en: Chorizo
 en: Spicy pork sausage in large slices
 fr: Chorizo en tranches, Chiffonade de chorizo
 hr: Začinjena svinjska kobasica u velikim kriškama
@@ -99353,18 +99353,18 @@ agribalyse_food_code:en: 30317
 ciqual_food_code:en: 30317
 ciqual_food_name:en: Spicy pork sausage with red pepper, in large slices
 
-< en: chorizo
+< en: Chorizo
 en: Dry spicy pork sausage with red pepper
 fr: Chorizo supérieur doux, Chorizo supérieur fort
 agribalyse_food_code:en: 30316
 ciqual_food_code:en: 30316
 ciqual_food_name:en: Dry spicy pork sausage with red pepper
 
-< en: chorizo
+< en: Chorizo
 en: Iberian chorizo
 fr: Chorizo Iberico, Chorizo ibérique
 
-< en: chorizo
+< en: Chorizo
 en: Sarta chorizo
 fr: Chorizo ​​Sarte, Chorizo ​​Sarta
 
@@ -99507,11 +99507,11 @@ en: Selsky salami
 cs: Selský salám
 
 < en: Salami
-en: turisticky salami
+en: Turisticky salami
 cs: turistický salám
 
 < en: Salami
-en: vysocina salami
+en: Vysocina salami
 cs: Salám vysočina
 
 < en: Salami
@@ -99734,7 +99734,7 @@ wikidata:en: Q14566073
 en: Cooked sheep meat
 fr: Viandes de mouton cuites
 
-< en: sheep meat
+< en: Sheep meat
 en: Mutton leg
 fr: Gigot de mouton
 agribalyse_food_code:en: 21006
@@ -99743,7 +99743,7 @@ ciqual_food_name:en: Mutton, leg, raw
 ciqual_food_name:fr: Mouton, gigot, cru
 
 < en: Feet
-< en: sheep meat
+< en: Sheep meat
 en: Sheep foot
 fr: Pied de mouton
 agribalyse_food_code:en: 21004
@@ -99751,7 +99751,7 @@ ciqual_food_code:en: 21004
 ciqual_food_name:en: Sheep, foot, raw
 ciqual_food_name:fr: Mouton, pied, cru
 
-< en: sheep meat
+< en: Sheep meat
 en: Sheep head
 fr: Tête de mouton
 agribalyse_food_code:en: 21005
@@ -99759,9 +99759,9 @@ ciqual_food_code:en: 21005
 ciqual_food_name:en: Sheep, head, raw
 ciqual_food_name:fr: Mouton, tête, crue
 
-< en: sheep meat
+< en: Sheep meat
 en: Mutton shoulder
-fr: Epaule de mouton
+fr: Épaule de mouton
 agribalyse_food_code:en: 21003
 ciqual_food_code:en: 21003
 ciqual_food_name:en: Mutton, shoulder, raw
@@ -99770,18 +99770,18 @@ ciqual_food_name:fr: Mouton, épaule, crue
 < en: Frozen meats
 < en: Mutton shoulder
 en: Frozen mutton shoulder
-fr: Epaule de mouton surgelée
+fr: Épaule de mouton surgelée
 
 < en: Sheep meat
 en: Sheep carcass
 fr: Carcasse de mouton
 
 < en: Frozen meats
-< en: sheep meat
+< en: Sheep meat
 en: Frozen sheep meat
 fr: Viande de mouton surgelée
 
-< en: sheep meat
+< en: Sheep meat
 en: Ground sheep meat
 fr: Viande de mouton hachée
 
@@ -99791,7 +99791,7 @@ en: Frozen ground sheep meat
 fr: Viande de mouton hachée surgelée
 
 < en: Meats
-en: Lamb meat, lamb, lambs
+en: Lamb meat, Lamb, Lambs
 bg: Агнешко месо
 de: Lammfleisch, Lamm, Lämmer
 es: Carne de cordero
@@ -100135,7 +100135,7 @@ ciqual_food_name:en: Kidney, lamb, braised
 ciqual_food_name:fr: Rognon, agneau, braisé
 
 < en: Cooked lamb meat
-en: Roasted lamb shoulders, baked lamb shoulders
+en: Roasted lamb shoulders, Baked lamb shoulders
 fr: Epaules rôties d'agneau, Epaules d'agneau cuites au four
 agribalyse_food_code:en: 21506
 ciqual_food_code:en: 21506
@@ -100376,7 +100376,7 @@ intake24_category_code:en: BCNS
 wikidata:en: Q11106
 
 < en: Pork
-en: pig head
+en: Pig head
 bg: свинска глава
 de: Schweinekopf
 es: cabeza de cerdo
@@ -100532,7 +100532,7 @@ en: Frozen ground pork meat
 fr: Viande de porc hachée surgelée
 
 < en: Meats
-en: Veal meat, veal
+en: Veal meat, Veal
 bg: Телешко месо
 de: Kalbfleisch
 es: Carne de ternera
@@ -100553,7 +100553,7 @@ gpc_category_description:en: Definition: Includes products from young animals of
 gpc_category_name:en: Veal - Prepared/Processed
 
 < en: Veal meat
-en: veal medallion
+en: Veal medallion
 wikidata:en: Q67881656
 
 < en: Veal meat
@@ -100615,12 +100615,12 @@ ciqual_food_name:en: Sweetbread, calf, sautéed/pan-fried
 ciqual_food_name:fr: Ris, veau, braisé ou sauté/poêlé
 
 < en: Meat
-en: Meat for osso buco, osso buco meat
+en: Meat for osso buco, Osso buco meat
 fr: Viande pour osso buco
 
 < en: Meat for osso buco
 < en: Veal meat
-en: Veal knuckle, Veal shank, veal meat for osso buco, osso buco veal meat
+en: Veal knuckle, Veal shank, Veal meat for osso buco, Osso buco veal meat
 fr: Jarret de veau, viande de veau pour osso buco
 agribalyse_food_code:en: 6583
 ciqual_food_code:en: 6583
@@ -101154,7 +101154,7 @@ ciqual_food_name:en: Venison (hart), raw
 ciqual_food_name:fr: Cerf, cru
 
 < en: Hart
-en: Hart shoulder, deer shoulder
+en: Hart shoulder, Deer shoulder
 fr: Epaule de cerf
 
 < en: Frozen meats
@@ -101563,7 +101563,7 @@ ciqual_food_name:en: Button mushroom or cultivated mushroom, boiled/cooked in wa
 ciqual_food_name:fr: Champignon de Paris ou champignon de couche, bouilli/cuit à l'eau
 
 < en: Champignon mushrooms
-en: Button mushroom sautéed without fat, cultivated mushroom sautéed without fat, Button mushroom pan-fried without fat, cultivated mushroom pan-fried without fat
+en: Button mushroom sautéed without fat, Cultivated mushroom sautéed without fat, Button mushroom pan-fried without fat, Cultivated mushroom pan-fried without fat
 fr: Champignons de Paris sautés sans matière grasse, Champignons de couche sautés sans matière grasse, Champignons de Paris poêlés sans matière grasse, Champignons de couche poêlés sans matière grasse
 ciqual_food_code:en: 20125
 ciqual_food_name:en: Button mushroom or cultivated mushroom, sautéed/pan-fried, without fat
@@ -101589,7 +101589,7 @@ ciqual_food_name:fr: Champignon, morille, crue
 wikidata:en: Q371101
 
 < en: Mushrooms
-en: Chanterelles, Golden chanterelles, Girolles, Cantharellus cibarius, chanterelles, girolle mushrooms
+en: Chanterelles, Golden chanterelles, Girolles, Cantharellus cibarius, Chanterelles, Girolle mushrooms
 es: Rebozuelos, Chantarelas, Cantharellus cibarius
 fr: Girolles, Girolle, Jaunotte, Jauniré, Cantharellus cibarius, Chanterelle ciboire, chevrette, roussotte, gallinace, Chanterelles crues, Girolles crues, Champignons chanterelles, Champignons girolles, Chanterelles
 hr: Lisičarke
@@ -101633,7 +101633,7 @@ la: Pleurotus eryngii
 nl: Kruisdisteloesterzwammen
 
 < en: Mushrooms
-en: Caesar's mushrooms, royal agarics
+en: Caesar's mushrooms, Royal agarics
 fr: Oronges vraies, Champignons oronges vraies
 ciqual_food_code:en: 20159
 ciqual_food_name:en: Caesar's mushroom or royal agaric, raw
@@ -102241,7 +102241,7 @@ pnns_group_2:en: Cereals
 wikidata:en: Q178
 wikipedia:en: https://en.wikipedia.org/wiki/Pasta
 
-< en: pastas
+< en: Pastas
 en: Semiya
 
 < en: Cereals and their products
@@ -102547,7 +102547,7 @@ hr: Punjene njoke
 
 < en: Cereals and their products
 < en: Gnocchi
-en: Gnocchi of durum wheat semolina, gnocchis from semolina, gnocchi from semolina
+en: Gnocchi of durum wheat semolina, Gnocchis from semolina, Gnocchi from semolina
 de: Grießgnocchi, Gnocchi aus Hartweizengrieß
 fr: Gnocchi de semoule de blé dur, Gnocchi à la semoule
 hr: Njoke od durum pšenice krupice
@@ -102844,7 +102844,7 @@ ciqual_food_name:fr: Pâtes sèches standard, cuites, non salées
 
 < en: Dry pastas
 < en: Egg pastas
-en: Dry egg pastas, dried egg pastas, Dried egg pasta
+en: Dry egg pastas, Dried egg pastas, Dried egg pasta
 fi: kuivat munapastat
 fr: Pâtes sèches aux œufs, pâtes sèches aux œufs frais
 hr: Suhe tjestenine od jaja
@@ -103052,7 +103052,7 @@ ru: Макаронные изделия из муки твёрдой пшени�
 sv: Durumvetepasta, Pasta av durumvete
 
 < en: Whole or semi-whole durum wheat pasta
-en: Whole durum wheat pasta, durum wholewheat pasta
+en: Whole durum wheat pasta, Durum wholewheat pasta
 es: Pastas de trigo duro integrales
 fr: Pâtes de blé dur complet
 hr: Tjestenina od punog zrna durum pšenice
@@ -103342,8 +103342,8 @@ fr: Lasagnes à garnir
 hr: Lazanje za ukrašavanje
 nl: Lasagnebladen, Lasagne vellen, Lasagnevellen
 
-< en: durum wheat pasta
-< en: lasagna sheets
+< en: Durum wheat pasta
+< en: Lasagna sheets
 en: Durum wheat plates for lasagna
 bg: Кори за лазаня от твърда пшеница
 es: Placas de trigo duro para lasaña
@@ -103583,7 +103583,7 @@ agribalyse_proxy_food_name:fr: Lasagnes ou canelloni aux légumes et au fromage 
 
 < en: Dumplings
 < en: Stuffed pastas
-en: pierogi
+en: Pierogi
 cs: pirohy
 hr: Pirogi
 pl: pierogi
@@ -103594,7 +103594,7 @@ wikidata:en: Q697800
 wikipedia:en: https://en.wikipedia.org/wiki/Pierogi
 
 < en: Frozen foods
-< en: pierogi
+< en: Pierogi
 en: Frozen pierogi
 fr: Pierogi surgelés
 
@@ -103690,7 +103690,7 @@ fr: Ravioli frais à la viande
 # I know one counter example of dry pasta stuffed with meat that is not refrigerated but putting a proxy since marginal
 
 < en: Pasta stuffed with meat
-< en: ravioli
+< en: Ravioli
 en: Meat ravioli
 bg: Равиоли с месо
 de: Fleischravioli
@@ -103730,7 +103730,7 @@ en: Frozen pelmeni
 fr: Pelmeni surgelés
 
 < en: Pasta stuffed with vegetables
-< en: ravioli
+< en: Ravioli
 en: Ravioli with vegetables, Vegetable ravioli, Ravioli filled with vegetables
 bg: Равиоли със зеленчуци
 de: Gemüseravioli, Gemüse-Ravioli
@@ -103764,7 +103764,7 @@ it: Ravioli di manzo, Ravioli con ripieno di manzo, Ravioli con ripieno di carne
 nl: Rundvleesraviolis
 
 < en: Pasta stuffed with meat
-< en: fresh pasta
+< en: Fresh pasta
 en: Fresh pasta stuffed with meat
 fr: Pâtes fraîches farcies à la viande
 agribalyse_food_code:en: 25157
@@ -103849,7 +103849,7 @@ ciqual_food_name:fr: Pâtes fraîches farcies (ex : raviolis), aux légumes, cui
 
 < en: Pasta stuffed with vegetables
 < en: Ravioli
-en: Mushroom ravioli, mushroom raviolis
+en: Mushroom ravioli, Mushroom raviolis
 de: Pilzravioli, Pilz-Ravioli
 es: Ravioli de champiñones
 fr: Ravioli aux champignons, Raviolis champignons, Raviolis aux champignons, Ravioli champignons
@@ -104385,7 +104385,7 @@ ciqual_food_name:en: Asian noodles, flavoured, cooked
 ciqual_food_name:fr: Nouilles asiatiques cuites, aromatisées
 
 < en: Chinese noodles
-en: Cooked unsalted plain Asian noodles, plain Asian noodles
+en: Cooked unsalted plain Asian noodles, Plain Asian noodles
 fr: Nouilles asiatiques cuites nature non salées, Nouilles asiatiques nature
 agribalyse_food_code:en: 9086
 ciqual_food_code:en: 9086
@@ -104478,7 +104478,7 @@ sv: Fullkornsvetenudlar
 
 < en: Legumes and their products
 < en: Noodles
-en: Soy vermicelli, soy noodles
+en: Soy vermicelli, Soy noodles
 de: Soja-Vermicelli
 es: Fideos de soja
 fr: Vermicelles de soja
@@ -104623,7 +104623,7 @@ de: Maultaschen, Maultasche
 wikidata:en: Q20055
 
 < en: Biscuits and cakes
-en: Pastries, pastry
+en: Pastries, Pastry
 ca: Pastisseria
 da: Bagværk
 de: Gebäck
@@ -105008,7 +105008,7 @@ en: Babas
 xx: Babas
 
 < en: Babas
-en: Rum babas, Rum baba, baba au rhum
+en: Rum babas, Rum baba, Baba au rhum
 fr: Babas au rhum, Baba au rhum
 hr: Rum baba
 it: Babà al rum
@@ -105135,7 +105135,7 @@ ciqual_food_name:fr: Kouign Amann
 wikidata:en: Q548319
 
 < en: Pastries
-en: Canelés, cannelés, Canelé cake
+en: Canelés, Cannelés, Canelé cake
 fr: Canelés, cannelés, canelés de Bordeaux, cannelés de Bordeaux, Canelé, cannelé
 hr: Canelés
 ja: カヌレ
@@ -105263,7 +105263,7 @@ ciqual_food_name:fr: Flan pâtissier aux oeufs ou à la parisienne
 wikidata:en: Q14747193
 
 < en: Pastries
-en: Meringues, meringue
+en: Meringues, Meringue
 de: Baisers
 fi: marengit
 fr: Meringues, meringue
@@ -105330,16 +105330,16 @@ wikidata:en: Q1886522
 
 < en: Desserts
 < en: Pastries
-en: Kadaif, tel kadayif, kadayif
+en: Kadaif, Tel kadayif, Kadayif
 fr: Kadayif, tel kadayif, Kadaifs
 
 < en: Pastries
-en: Kadaif pastas, kadayif pastas, kataifi pasta
+en: Kadaif pastas, Kadayif pastas, Kataifi pasta
 fr: Pâtes à Kadaïf, pâtes à kadayif, pâtes à kataifi
 
 < en: Frozen foods
 < en: Kadaif pastas
-en: Frozen Kadaif pastas, frozen kadayif pastas, frozen kataifi pasta
+en: Frozen Kadaif pastas, Frozen kadayif pastas, Frozen kataifi pasta
 fr: Pâtes à Kadaïf surgelées, pâtes à kadayif surgelées, pâtes à kataifi surgelées
 
 < en: Plant-based foods
@@ -105405,7 +105405,7 @@ wikidata:en: Q1142483
 # or under Bakery products
 # or under desserts
 
-en: Sweet pies, sweet pie
+en: Sweet pies, Sweet pie
 bg: Сладки пайове
 ca: Pastissos dolços
 de: Süße Kuchen
@@ -105622,7 +105622,7 @@ pt: Tartes de framboesa
 wikidata:en: Q47472036
 
 < en: Fruit tarts
-en: Blueberry pies, blueberry pie
+en: Blueberry pies, Blueberry pie
 fi: Mustikkapiirakat, mustikkapiirakka
 fr: Tartes aux myrtilles, Tartes à la myrtille, Tarte aux myrtilles, Tarte à la myrtille
 hr: Pite od borovnica
@@ -105820,7 +105820,7 @@ en: Frozen fruit tartlets
 fr: Tartelettes aux fruits surgelées
 
 < en: Specific products
-en: Products sold before year 2000, products sold before 2000
+en: Products sold before year 2000, Products sold before 2000
 de: Produkte die vor dem Jahr 2000 verkauft wurden, Produkte die vor 2000 verkauft wurden
 fi: tuotteet, joita myytiin ennen vuotta 2000
 fr: Produits vendus avant l’an 2000, Produits vendus avant 2000
@@ -105870,7 +105870,7 @@ it: Prodotti venduti negli anni '90
 nl: Producten verkocht i de jaren 90
 
 < en: Products for specific diets
-en: Products without gluten, gluten-free products, gluten free
+en: Products without gluten, Gluten-free products, Gluten free
 bg: Продукти без глутен
 cs: Bezlepkové potraviny
 da: Produkter uden gluten, Glutenfri produkter
@@ -106140,7 +106140,7 @@ ciqual_food_code:en: 25434
 ciqual_food_name:en: Sandwich made with panini bread, raw cured ham, mozzarella cheese and tomato
 
 < en: Sandwiches
-en: Raw vegetable sandwiches, vegetable sandwiches
+en: Raw vegetable sandwiches, Vegetable sandwiches
 de: Sandwiches mit rohem Gemüse
 fi: Raakakasvisvoileivät
 fr: Sandwichs aux crudités
@@ -107043,8 +107043,8 @@ wikidata:en: Q4304396
 en: Crisp sandwich
 wikidata:en: Q3002792
 
-< en: sandwiches
-en: melt sandwich
+< en: Sandwiches
+en: Melt sandwich
 wikidata:en: Q6813732
 
 < en: Sandwiches
@@ -107120,7 +107120,7 @@ fr: Wraps aux légumes
 en: Frozen vegetable wraps
 fr: Wraps aux légumes surgelés
 
-en: Seafood, sea foods
+en: Seafood, Sea foods
 bg: Морска храна
 ca: Marisc
 cs: Mořské plody
@@ -107349,7 +107349,7 @@ protected_name_file_number:en: PDO-IT-0357
 protected_name_type:en: pdo
 
 < en: Fishes
-en: Fatty fishes, blue fishes, fatty fish, blue fish, fat fishes, fat fish
+en: Fatty fishes, Blue fishes, Fatty fish, Blue fish, Fat fishes, Fat fish
 fr: Poissons gras, poissons bleus, poisson gras, poisson bleu
 hr: Masne ribe
 nl: Vette vissen, Vette vis
@@ -107358,7 +107358,7 @@ zh: 高脂鱼类
 food_groups:en: en:fatty-fish
 
 < en: Fishes
-en: Lean fishes, white fishes, lean fish, white fish
+en: Lean fishes, White fishes, Lean fish, White fish
 fr: Poissons maigres, poissons blancs, poisson maigre, poisson blanc
 food_groups:en: en:lean-fish
 
@@ -107420,7 +107420,7 @@ ciqual_food_name:en: Ling, cooked
 ciqual_food_name:fr: Julienne ou Lingue, cuite
 
 < en: Fishes
-en: ling
+en: Ling
 fr: Julienne, Lingue
 agribalyse_food_code:en: 26130
 ciqual_food_code:en: 26130
@@ -107552,7 +107552,7 @@ ciqual_food_name:en: Lemon sole, steamed
 ciqual_food_name:fr: Limande-sole, cuite à la vapeur
 
 < en: Fishes
-en: largehead hairtail
+en: Largehead hairtail
 fr: Sabre
 agribalyse_food_code:en: 26153
 ciqual_food_code:en: 26153
@@ -107560,7 +107560,7 @@ ciqual_food_name:en: Largehead hairtail, raw
 ciqual_food_name:fr: Sabre, cru
 
 < en: Fishes
-en: shark
+en: Shark
 bg: Акула
 fr: Requin
 hr: Morski pas
@@ -107603,7 +107603,7 @@ ciqual_food_name:en: Nursehound or lesser spotted dogfish, cooked
 ciqual_food_name:fr: Roussette ou petite roussette ou saumonette, cuite
 
 < en: Fishes
-en: nursehound, lesser spotted dogfish
+en: Nursehound, Lesser spotted dogfish
 fr: Roussette, Roussette crue, Petite roussette crue, Saumonette
 agribalyse_food_code:en: 26074
 ciqual_food_code:en: 26074
@@ -107817,7 +107817,7 @@ fr: Homard cuit surgelé
 
 < en: Frozen seafood
 < en: Lobsters
-en: Frozen lobsters, frozen lobster
+en: Frozen lobsters, Frozen lobster
 fr: Homard surgelé, homards surgelés
 # cooked is generaly similar to frozen in terms of Agribalyse
 agribalyse_proxy_food_code:en: 10009
@@ -107988,7 +107988,7 @@ storage_conditions:en: en:ambient
 
 < en: Sardine fillets
 < en: Sardines in olive oil
-en: Canned European pilchard in olive oil, canned sardine in olive oil
+en: Canned European pilchard in olive oil, Canned sardine in olive oil
 fr: Sardine à l'huile d'olive appertisée
 agribalyse_food_code:en: 26040
 ciqual_food_code:en: 26040
@@ -108176,7 +108176,7 @@ ciqual_food_name:en: Shrimp or prawn, cooked
 ciqual_food_name:fr: Crevette, cuite
 
 < en: Frozen seafood
-< en: shrimps
+< en: Shrimps
 en: Frozen shrimps
 fr: Crevettes surgelées
 hr: Smrznuti škampi
@@ -108193,7 +108193,7 @@ fr: Crevettes cuites surgelées
 # worst proxy is cooked (vs raw frozen)
 agribalyse_proxy_food_code:en: 10007
 
-< en: shrimps
+< en: Shrimps
 fr: Crevettes butterfly
 
 < en: Shrimps
@@ -108212,7 +108212,7 @@ ja: ウシエビ
 nl: Grote tijgergarnalen
 
 < en: Shrimps
-en: Brown shrimp, grey shrimp
+en: Brown shrimp, Grey shrimp
 ca: Gamba d'alguer
 da: Almindelig hestereje
 de: Nordseegarnele, Sandgarnele
@@ -108307,7 +108307,7 @@ nl: Kreeftensoep
 fr: Bisques de Langoustines
 
 < en: Crustaceans
-en: lobsters, lobster
+en: Lobsters, Lobster
 de: hummer
 fr: homard, homards
 hr: Jastozi
@@ -108376,7 +108376,7 @@ zh: 鱼类及其制品
 incompatible_with:en: categories:en:vegan-products, labels:en:vegan
 
 < en: Fishes and their products
-en: Fishes, fish
+en: Fishes, Fish
 bg: Риба
 ca: Peix
 cs: Ryby
@@ -108556,7 +108556,7 @@ fr: Anchoïades, Anchoiades
 wikidata:en: Anchoïade
 
 < en: Fish preparations
-en: Surimi, crab stick, crab sticks, mock crab, seafood sticks, seafood stick, fish stick, fish sticks, imitation crab, seafood extender, seafood extenders
+en: Surimi, Crab stick, Crab sticks, Mock crab, Seafood sticks, Seafood stick, Fish stick, Fish sticks, Imitation crab, Seafood extender, Seafood extenders
 bg: Рулца от раци
 de: Surimi, Krebsfleischimitat
 es: Surimi
@@ -108733,7 +108733,7 @@ ciqual_food_name:fr: Merlan, cuit à la vapeur
 
 < en: Canned seafood
 < en: Fishes
-en: Canned fishes, canned fish
+en: Canned fishes, Canned fish
 bg: Рибени консерви
 ca: Peix enllaunat
 de: Fischkonserve
@@ -108826,7 +108826,7 @@ ciqual_food_name:en: European pilchard or sardine, in oil, canned, drained
 wikidata:en: Q297296
 
 < en: Sardines in oil
-en: Sardines in olive oil, sardines in extra virgin olive oil
+en: Sardines in olive oil, Sardines in extra virgin olive oil
 bg: Сардини в маслиново масло
 de: Sardinen in Olivenöl
 es: Sardinas en aceite de oliva
@@ -108854,7 +108854,7 @@ pt: Sardinhasm em óleo de girassol
 ro: Sardine în ulei de floarea soarelui
 
 < en: Sardines in oil
-en: Sardines in oil and lemon, sardines with lemon
+en: Sardines in oil and lemon, Sardines with lemon
 bg: Сардини в олио и лимон
 fi: sardiinit öljyssä sitruunalla
 fr: Sardines à l’huile et au citron, Sardines au citron
@@ -109083,7 +109083,7 @@ agribalyse_proxy_food_name:en: Common anchovy, raw
 agribalyse_proxy_food_name:fr: Anchois commun, cru
 
 < en: Anchovy
-en: common anchovy
+en: Common anchovy
 fr: Anchois commun
 agribalyse_food_code:en: 26079
 ciqual_food_code:en: 26079
@@ -109102,11 +109102,11 @@ ciqual_food_code:en: 26177
 ciqual_food_name:en: Anchovy, in salt (semi-preserved)
 ciqual_food_name:fr: Anchois au sel (anchoité, semi-conserve)
 
-< en: fishes
-en: prepared fish
+< en: Fishes
+en: Prepared fish
 
-< en: prepared fish
-en: marinated fish
+< en: Prepared fish
+en: Marinated fish
 fr: poisson mariné
 foodex2_code:en: A0F0P
 foodex2_extended_name:en: Marinated / pickled fish
@@ -109116,7 +109116,7 @@ foodex2_scope_note:en: The group includes any type of Fish products marinated wi
 wikidata:en: Q66246606
 
 < en: Anchovy
-< en: marinated fish
+< en: Marinated fish
 en: Marinated common anchovy
 fr: Anchois commun mariné
 agribalyse_food_code:en: 26187
@@ -109246,7 +109246,7 @@ nl: Wijtingfilets
 
 < en: Fish fillets
 < en: Iridescent shark
-en: Iridescent shark fillets, pangasius fillets
+en: Iridescent shark fillets, Pangasius fillets
 de: Pangasiusfilets, Pangasiusfilet
 fr: Filets de pangas
 hr: Šareničasti fileti morskog psa
@@ -109299,7 +109299,7 @@ ciqual_food_code:en: 26247
 ciqual_food_name:en: Greenland halibut, steamed
 ciqual_food_name:fr: Flétan du Groënland ou flétan noir ou flétan commun, cuit à la vapeur
 
-< en: fishes
+< en: Fishes
 en: Atlantic halibut
 fr: Flétan de l'Atlantique cru, flétan blanc
 hr: Atlantski iverak
@@ -109445,7 +109445,7 @@ ciqual_food_name:en: Salmon, cooked (average)
 ciqual_food_name:fr: Saumon, cuit, sans précision (aliment moyen)
 
 < en: Cooked salmons
-en: grilled salmon, pan-fried salmon
+en: Grilled salmon, Pan-fried salmon
 fr: saumon grillé, saumon poêlé
 agribalyse_food_code:en: 26229
 ciqual_food_code:en: 26229
@@ -109638,7 +109638,7 @@ ciqual_food_name:fr: Églefin, cuit à la vapeur
 cooking_method:en: en:steamed
 
 < en: Fishes
-en: conger
+en: Conger
 fr: Congre
 hr: Morska jegulja
 ja: アナゴ属
@@ -109661,7 +109661,7 @@ cooking_method:en: en:raw
 wikidata:en: Q2176319
 
 < en: Fishes
-en: grenadier
+en: Grenadier
 fr: Hoki
 agribalyse_food_code:en: 26213
 ciqual_food_code:en: 26213
@@ -109698,7 +109698,7 @@ ciqual_food_name:fr: Empereur, filet, sans peau, cru
 cooking_method:en: en:raw
 
 < en: Fishes
-en: Smoked fishes, smoked fish
+en: Smoked fishes, Smoked fish
 bg: Пушена риба
 ca: Peix fumat
 da: Røget fisk, røgede fisk
@@ -109736,7 +109736,7 @@ foodex2_old_code:en: A.01.000877
 foodex2_scope_note:en: The group includes any type of Fish products preserved by effect of salt.
 
 < en: Fishes
-en: Surmullet, red mullet
+en: Surmullet, Red mullet
 fr: Rouget-barbet de roche
 hr: Barbun
 la: Mullus surmuletus
@@ -109746,7 +109746,7 @@ ciqual_food_name:en: Surmullet or red mullet, raw
 wikidata:en: Q7119
 
 < en: Surmullet
-en: Steamed surmullet, steamed red mullet
+en: Steamed surmullet, Steamed red mullet
 fr: Rouget-barbet de roche vapeur
 agribalyse_food_code:en: 26110
 ciqual_food_code:en: 26110
@@ -109905,7 +109905,7 @@ nl: Gerookte brasem
 
 < en: Breams
 < en: Smoked fishes
-en: Roasted Black seabream, baked black seabream
+en: Roasted Black seabream, Baked black seabream
 fr: Dorade grise rôtie, Dorade grise cuite au four
 agribalyse_food_code:en: 26222
 ciqual_food_code:en: 26222
@@ -110231,7 +110231,7 @@ ciqual_food_code:en: 27015
 ciqual_food_name:en: Rainbow trout, farmed, steamed
 
 < en: Cooked trouts
-en: Roasted trout, baked trout
+en: Roasted trout, Baked trout
 fr: Truite rôtie, truite cuite au four
 agribalyse_food_code:en: 27006
 ciqual_food_code:en: 27006
@@ -110303,7 +110303,7 @@ en: Frozen whole tunas
 fr: Thons entiers surgelés
 
 < en: Tunas
-en: Atlantic bluefin tunas, atlantic bluefin tuna, northern bluefin tunas, giant bluefin tunas
+en: Atlantic bluefin tunas, Atlantic bluefin tuna, Northern bluefin tunas, Giant bluefin tunas
 de: Roter Thun, Großer Thun, Nordatlantischer Thun, Blauflossen-Thunfische
 fr: thons rouges, thon rouge
 hr: Atlantske plavoperajne tune
@@ -110397,7 +110397,7 @@ agribalyse_proxy_food_name:en: Tuna, flaked, in oil, canned, drained
 agribalyse_proxy_food_name:fr: Miettes de thon à l'huile, appertisées
 
 < en: Canned tunas
-en: tuna flakes in tomato sauce, Canned tuna flakes in tomato sauce
+en: Tuna flakes in tomato sauce, Canned tuna flakes in tomato sauce
 bg: Парченца риба тон в доматен сос
 fr: Miettes de thon à la tomate, Miettes de thon à la tomate en conserve, Miettes de thon à la tomate appertisées
 hr: Pahuljice tune u umaku od rajčice
@@ -110407,7 +110407,7 @@ ciqual_food_name:en: Tuna, flaked, in tomato sauce, canned, drained
 ciqual_food_name:fr: Miettes de thon à la tomate, appertisées
 
 < en: Canned tunas
-en: tuna flakes in oil, Canned tuna flakes in oil
+en: Tuna flakes in oil, Canned tuna flakes in oil
 fr: Miettes de thon à l'huile, Miettes de thon à l'huile en conserve, Miettes de thon à l'huile appertisées
 agribalyse_food_code:en: 26245
 ciqual_food_code:en: 26245
@@ -110466,7 +110466,7 @@ nl: Tonijn op zonnebloemolie
 pt: Atuns em óleo de girassol
 
 < en: Tunas
-en: Tunas in brine, tuna in brine
+en: Tunas in brine, Tuna in brine
 bg: Риба тон в собствен сос
 de: Thunfische im eigenen Saft
 es: Atún al natural
@@ -110668,7 +110668,7 @@ ciqual_food_name:en: Mediterranean bass, raw, wild
 ciqual_food_name:fr: Bar commun ou loup (Méditerranée), cru, sauvage
 
 < en: Bass
-en: farmed Mediterranean bass
+en: Farmed Mediterranean bass
 fr: Bar commun d'élevage, Loup de Méditerranée d'élevage
 agribalyse_food_code:en: 26206
 ciqual_food_code:en: 26206
@@ -110705,7 +110705,7 @@ hr: Deverike
 nl: Brasem
 
 < en: Breams
-en: Seabreams, sea breams
+en: Seabreams, Sea breams
 fr: Brèmes de mer
 
 < en: Breams
@@ -110763,7 +110763,7 @@ hr: Fileti haringe
 it: Filetti di aringa
 
 < en: Herring
-< en: marinated fish
+< en: Marinated fish
 en: Pickled herring, Bismarck herring
 de: Bismarckhering, eingelegter Hering
 fi: suolasilli
@@ -110790,7 +110790,7 @@ ciqual_food_name:fr: Hareng mariné ou rollmops
 wikidata:en: Q1424531
 
 < en: Rollmops
-< en: marinated fish
+< en: Marinated fish
 en: Marinated Atlantic rollmops
 agribalyse_food_code:en: 26010
 ciqual_food_code:en: 26010
@@ -110952,7 +110952,7 @@ fr: Filets de maquereaux à l'huile de tournesol
 fr: Filets de maquereaux grillés
 
 < en: Mackerels
-en: mackerel
+en: Mackerel
 fr: Maquereau
 agribalyse_food_code:en: 26051
 ciqual_food_code:en: 26051
@@ -110968,7 +110968,7 @@ ciqual_food_name:en: Mackerel, fried
 ciqual_food_name:fr: Maquereau, frit
 
 < en: Mackerels
-en: Roasted mackerel, baked mackerel
+en: Roasted mackerel, Baked mackerel
 fr: Maquereau rôti, maquereau cuit au four
 agribalyse_food_code:en: 26019
 ciqual_food_code:en: 26019
@@ -110976,7 +110976,7 @@ ciqual_food_name:en: Mackerel, roasted/baked
 ciqual_food_name:fr: Maquereau, rôti/cuit au four
 
 < en: Mackerels
-< en: marinated fish
+< en: Marinated fish
 en: Marinated mackerel
 fr: Maquereau mariné
 agribalyse_food_code:en: 26186
@@ -111116,7 +111116,7 @@ ciqual_food_name:en: Turbot, raw, farmed
 ciqual_food_name:fr: Turbot d'élevage, cru
 
 < en: Fishes
-en: Catfish, black bullhead, black bullhead catfish
+en: Catfish, Black bullhead, Black bullhead catfish
 fr: Poisson-chat
 agribalyse_food_code:en: 27017
 ciqual_food_code:en: 27017
@@ -111133,7 +111133,7 @@ ciqual_food_name:fr: Pangasius ou Poisson-chat, cru
 
 < en: Fishes
 < en: Lean fishes
-en: Iridescent shark, pangasius
+en: Iridescent shark, Pangasius
 fr: Pangasius, Poisson-chat du Mékong, panga
 agribalyse_food_code:en: 27017
 ciqual_food_code:en: 27017
@@ -111142,7 +111142,7 @@ ciqual_food_name:fr: Pangasius ou Poisson-chat, cru
 
 < en: Frozen fishes
 < en: Iridescent shark
-en: Frozen iridescent shark, frozen pangasius
+en: Frozen iridescent shark, Frozen pangasius
 fr: Pangasius surgelé, panga surgelé
 
 < en: Iridescent shark fillets
@@ -111155,7 +111155,7 @@ ciqual_food_name:fr: Panga, Pangasius, ou poisson-chat du Mékong, filet, cuit
 
 < en: Frozen fishes
 < en: Iridescent shark fillets
-en: Frozen Pangasius fillets, frozen Iridescent shark fillets
+en: Frozen Pangasius fillets, Frozen Iridescent shark fillets
 fr: Filets de Panga surgelés
 
 < en: Bass
@@ -111376,7 +111376,7 @@ ciqual_food_name:en: Abalone or ormer or sea ear, raw
 ciqual_food_name:fr: Ormeau, cru
 
 < en: Mollusc
-en: Cooked abalone, cooked ormer, cooked sea ear
+en: Cooked abalone, Cooked ormer, Cooked sea ear
 fr: Ormeau cuit
 
 < en: Mollusc
@@ -112015,7 +112015,7 @@ en: Peri-Peri sauces, Peri-Peri sauce
 fr: Sauces Piri-Piri, Sauce Piri-Piri
 
 # "vegan bread spreads" added as a synonym to spreads as some producers send it, but we don't have a specific category for them (which would be too broad)
-en: Spreads, spreadable preparations, spreadable products, bread spreads, vegan bread spreads
+en: Spreads, Spreadable preparations, Spreadable products, Bread spreads, Vegan bread spreads
 bg: Крем за мазане
 ca: Productes per untar
 cs: pomazánka
@@ -112086,7 +112086,7 @@ wikidata:en: Q909729
 
 < en: Plant-based foods
 < en: Spreads
-en: Plant-based spreads, Vegetable spreads, vegetable pastes. Plant-based spread
+en: Plant-based spreads, Vegetable spreads, Vegetable pastes. Plant-based spread
 ca: Productes amb base vegetal per untar
 de: pflanzliche Brotaufstriche, pflanzlicher Brotaufstrich
 es: Untables vegetales
@@ -112289,7 +112289,7 @@ fr: Confits de bière
 
 < en: Plant-based spreads
 < en: Sweet spreads
-en: Flower preserves, flower jams
+en: Flower preserves, Flower jams
 es: Mermeladas y confituras de flores, Mermeladas de pétalos de flores
 fr: Confits de fleurs, confitures de fleurs
 hr: Cvjetne konzerve
@@ -112298,7 +112298,7 @@ nl: Bloemenjams
 wikidata:en: Q2992507
 
 < en: Flower preserves
-en: Rose petal preserves, rose petal jams, Rose jams
+en: Rose petal preserves, Rose petal jams, Rose jams
 bg: Конфитюр от рози, Сладко от рози
 es: Mermeladas y confituras de pétalos de rosas, Mermeladas y confituras de rosas, Mermeladas de pétalos de rosas, Mermeladas de rosas, Confituras de pétalos de rosas, Confituras de rosas
 fr: Confits de roses, Confiture de roses, Confitures de roses
@@ -112446,7 +112446,7 @@ description:en: Jams of multiple different fruits, vegetables, etc.
 #   remark: jelly = gelled mixture of sugars and the juice and/or aqueous
 #     extracts of one or more kinds of fruit.
 < en: Jams
-en: Extra jams, extra fruit jams, extra jam, extra fruit jam
+en: Extra jams, Extra fruit jams, Extra jam, Extra fruit jam
 bg: Конфитюр екстра качество
 cs: Džemem výběrovým, Extra Džemem
 da: Marmelade ekstra
@@ -112726,7 +112726,7 @@ pt: Doces de groselha
 expected_minimal_amount_specific_ingredients:en: en:fruit, 35, en:eu
 
 < en: Berry jams
-en: Gooseberries jams, gooseberry jams
+en: Gooseberries jams, Gooseberry jams
 de: Stachelbeere Konfitüren
 fr: Confitures de groseilles à maquereaux
 hr: Džemovi od ogrozda
@@ -112842,7 +112842,7 @@ sv: Druvasylter
 tr: Üzüm reçeli
 
 < en: Fruit jams
-en: Kiwifruit jams, Kiwi jams, kiwi jam
+en: Kiwifruit jams, Kiwi jams, Kiwi jam
 de: Kiwi Konfitüren
 es: Mermelada de kiwi
 fr: Confitures de kiwi, confiture de kiwi, confitures de kiwis
@@ -113045,7 +113045,7 @@ wikidata:en: Q89999895
 # in eu, rosehip jams/jellies should have specific
 # content of fruits: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L1438
 < en: Fruit jams
-en: Rosehip jams, rosehip jam
+en: Rosehip jams, Rosehip jam
 bg: Шипков мармалад
 de: Hagebutte Konfitüren
 fr: Confitures d'églantines, Confiture d'églantines, confitures de gratte-cul, confitures de cynorhodons
@@ -113077,7 +113077,7 @@ it: Confetture di peperoni dolci, Marmellate di peperoni dolci
 
 < en: Tomatoes and their products
 < en: Vegetable jams
-en: Tomato jams, tomate jams
+en: Tomato jams, Tomate jams
 es: Mermeladas y confituras de tomate, Mermeladas de tomate, Confituras de tomate
 fr: Confitures de tomates
 hr: Džemovi od rajčice
@@ -113186,7 +113186,7 @@ ja: スイカジャム
 wikidata:en: Q2992512
 
 < en: Jams
-en: wine jams
+en: Wine jams
 nl: Wijnjams
 
 < en: Jams
@@ -113336,7 +113336,7 @@ fr: Confitures de Yuzu
 # content of fruits: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L1438
 # same amount as jams
 < en: Fruit and vegetable preserves
-en: Fruit jellies, jellies, jelly
+en: Fruit jellies, Jellies, Jelly
 bg: Желе
 cs: Rosolem
 da: Gelé
@@ -113369,7 +113369,7 @@ ciqual_proxy_food_name:fr: Confiture de fraise (extra ou classique)
 # content of fruits: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L1438
 # same amount as extra-jams
 < en: Fruit and vegetable preserves
-en: extra fruit jellies, extra jellies, extra jelly
+en: Extra fruit jellies, Extra jellies, Extra jelly
 bg: желе екстра качество
 cs: rosolu výběrového, rosolu extra
 da: gelé ekstra
@@ -113529,7 +113529,7 @@ hr: Žele od krkavine
 expected_minimal_amount_specific_ingredients:en: en:fruit, 35, en:eu
 
 < en: Fruit jellies
-en: Wine jellies, wine gelees
+en: Wine jellies, Wine gelees
 fr: Gelées de vin
 hr: Vinski želei
 pt: Geleias de vinho
@@ -113583,7 +113583,7 @@ ciqual_food_name:fr: Crème de marrons vanillée, appertisée
 #################### Fruit and vegetable preserves (everything that is neither jam not marmalade not jelly) in alphebetical order for English ####################
 
 < en: Fruit and vegetable preserves
-en: bilberries spreads
+en: Bilberries spreads
 hr: namaz borovnica
 
 < en: Vegetables based foods
@@ -113605,7 +113605,7 @@ wikidata:en: Q1472481
 
 < en: Sweet spreads
 < fr: Pâtes à tartiner
-en: Almond spreads, almonds spreads
+en: Almond spreads, Almonds spreads
 de: Mandel-Crèmes, Crème de Noisettes
 es: Cremas a base de almendras
 fi: Mantelilevitteet
@@ -113656,7 +113656,7 @@ wikidata:en: Q1754566
 
 < en: Sweet spreads
 < fr: Pâtes à tartiner
-en: Hazelnut spreads, hazelnuts spread
+en: Hazelnut spreads, Hazelnuts spread
 ca: Crema d'avellanes
 de: Haselnusscremes
 es: Cremas a base de avellanas
@@ -113708,7 +113708,7 @@ hr: Speculoos širi
 nl: Speculoospasta
 
 < en: Spreads
-en: Salted spreads, salty spreads, savoury spreads
+en: Salted spreads, Salty spreads, Savoury spreads
 bg: Солен крем за мазане
 ca: Productes salats per untar
 de: Gesalzene Aufstriche, salzige Aufstriche
@@ -113882,7 +113882,7 @@ hr: Namazi od leće
 
 < en: Plant-based spreads
 < en: Salted spreads
-en: Bean spreads, bean dips
+en: Bean spreads, Bean dips
 fr: Tartinades de haricots, Houmous de haricots
 hr: Namazi od graha
 nl: Bonenspreads
@@ -113939,7 +113939,7 @@ storage_conditions:en: en:refrigerated
 wikidata:en: Q241987
 
 < en: Hummus
-en: Classic hummus, traditional hummus
+en: Classic hummus, Traditional hummus
 fr: Houmous classiques, Houmous natures
 sv: Original hummus, Hummus original
 
@@ -113953,7 +113953,7 @@ sv: Hummus mix
 
 < en: Dips
 < en: Salted spreads
-en: Ktipiti, tirokafteri
+en: Ktipiti, Tirokafteri
 fr: Ktipiti
 wikidata:en: Q7809258
 
@@ -114064,7 +114064,7 @@ wikidata:en: Q5339301
 
 < en: Cucurbitacea seeds
 < en: Pumpkin seeds and their products
-en: Pumpkin seeds, Squash seeds, raw pumpkin seeds, Dried pumpkin and squash seeds
+en: Pumpkin seeds, Squash seeds, Raw pumpkin seeds, Dried pumpkin and squash seeds
 ar: لب
 be: Насенне гарбуза
 bg: Тиквено семе
@@ -114208,7 +114208,7 @@ wikidata:en: Q171497
 
 < en: Seeds
 < en: Sunflower seeds and their products
-en: Sunflower seeds, Sunflower seed, raw sunflower seeds
+en: Sunflower seeds, Sunflower seed, Raw sunflower seeds
 bg: Слънчогледови семки, слънчогледово семе
 ca: Pipes de gira-sol, Llavors de gira-sol
 de: Sonnenblumenkerne
@@ -114436,7 +114436,7 @@ hr: Šećerna vuna šećeri
 nl: Suikers voor suikerspin
 
 < en: Sugars
-en: Beet sugars, beetroot sugars
+en: Beet sugars, Beetroot sugars
 da: Roesukre, Roesukker
 fr: Sucres de betterave, sucre de betterave
 hr: Šećeri od repe
@@ -114562,7 +114562,7 @@ sv: Kokossocker
 wikidata:en: Q5139861
 
 < en: Sugars
-en: Inverted sugar syrups, inverted sugar, inverted liquid sugar
+en: Inverted sugar syrups, Inverted sugar, Inverted liquid sugar
 es: Azúcar invertido
 fi: Inverttisokerisiirapit, Inverttisokeri
 fr: sucres invertis, sucres liquides invertis, sirops de sucre inverti
@@ -114595,8 +114595,8 @@ comment:en: has sugar grain size (0.35 mm) between powders and granulated
 
 # description:en:Granulated, familiar as table sugar, with a grain size about 0.5-0.6 mm across.
 # comment:en:"granulated sugar" is generally white sugar, but other sugars can be in granulated form too.
-< en: sugars
-en: granulated sugars
+< en: Sugars
+en: Granulated sugars
 bg: гранулирана захар, кристална захар
 de: Kristallzucker, Zucker mittelgross
 es: Azúcar cristalizado
@@ -114627,13 +114627,13 @@ ciqual_food_name:fr: Sucre blanc
 wikidata:en: Q15631442
 
 < en: Sugars
-en: Blond sugars, light brown sugars
+en: Blond sugars, Light brown sugars
 fr: Sucres blonds, Sucre blond
 comment:en: Sugars that are not sparkling white
 sales_format:en: weight, package
 
 < en: Sugars
-en: rock candies, rock sugars
+en: Rock candies, Rock sugars
 de: Kandis, Kandisfarin, Kluntjes, Kandiszucker, Zuckerlompen
 fr: sucres candi, sucre candi
 hr: Kamenčići
@@ -115159,7 +115159,7 @@ nl: Speltstropen
 
 < en: Coconuts and their products
 < en: Simple syrups
-en: Coconut blossom syrups, coconut flower syrups
+en: Coconut blossom syrups, Coconut flower syrups
 fr: Sirops de fleur de coco
 
 < en: Dates and their products
@@ -115348,7 +115348,7 @@ da: Ternede grøntsager
 fr: Brunoise de légumes
 
 < en: Vegetables
-en: Root vegetables, root vegetable
+en: Root vegetables, Root vegetable
 da: Rodfrugter
 fr: Légumes-racines, légume-racine
 wikidata:en: Q20136
@@ -115626,7 +115626,7 @@ ciqual_food_name:fr: Carotte, appertisée, égouttée
 
 < en: Canned vegetables
 < en: Cauliflowers
-en: Canned cauliflowers, canned cauliflower
+en: Canned cauliflowers, Canned cauliflower
 es: Coliflor en conserva
 fr: Choux-fleurs en conserve
 hr: Konzervirana cvjetača
@@ -115966,7 +115966,7 @@ ciqual_food_name:en: Gherkin, in sweet and sour sauce
 ciqual_food_name:fr: Cornichon, aigre-doux
 
 < en: Pickled gherkins
-en: dill pickles
+en: Dill pickles
 fr: Cornichons à l'aneth
 
 < en: Pickled gherkins
@@ -116060,35 +116060,35 @@ en: Pickled Mushrooms, Mushrooms in oil
 fr: Champignons marinés, Champignons à l'huile
 
 < en: Pickled Mushrooms
-en: Pickled cep mushrooms, cep mushrooms in oil
+en: Pickled cep mushrooms, Cep mushrooms in oil
 fr: Cèpes marinés, Cèpes à l'huile
 
 < en: Pickled Mushrooms
-en: Pickled chanterelles, chanterelles in oil, girolles in oil
+en: Pickled chanterelles, Chanterelles in oil, Girolles in oil
 fr: Chanterelles marinées, girolles à l'huile, chanterelles à l'huile
 
 < en: Vegetable pickles
-en: Pickled red cabbage, marinated red cabbage
+en: Pickled red cabbage, Marinated red cabbage
 fr: Chou rouge mariné, Choux rouges marinés
 
 < en: Vegetable pickles
-en: Pickled white cabbage, marinated white cabbage
+en: Pickled white cabbage, Marinated white cabbage
 fr: Chou blanc mariné, Choux blancs marinés
 
 < en: Vegetable pickles
-en: Celery stalks pickles, marinated celery stalks
+en: Celery stalks pickles, Marinated celery stalks
 fr: Céleri-branche mariné
 
 < en: Vegetable pickles
-en: Pumpkin pickles, marinated pumpkin
+en: Pumpkin pickles, Marinated pumpkin
 fr: Potiron mariné
 
 < en: Vegetable pickles
-en: Squash pickles, marinated squash
+en: Squash pickles, Marinated squash
 fr: Courge marinée
 
 < en: Vegetable pickles
-en: Pickled sweet corn, sweet corn pickles, marinated sweet corn
+en: Pickled sweet corn, Sweet corn pickles, Marinated sweet corn
 fr: Épis de maïs marinés, Maïs doux mariné
 
 < en: Vegetable pickles
@@ -116096,22 +116096,22 @@ en: Turnips pickles
 fr: Navets marinés
 
 < en: Vegetable pickles
-< en: bamboo shoots
-en: Bamboo shoots pickles, marinated bamboo shoots
+< en: Bamboo shoots
+en: Bamboo shoots pickles, Marinated bamboo shoots
 fr: Pousses de bambou marinées
 
 < en: Radishes
 < en: Vegetable pickles
-en: Radish pickles, marinated radishes
+en: Radish pickles, Marinated radishes
 fr: Radis marinés
 
 < en: Radish pickles
 < en: Red radishes
-en: Red radish pickles, marinated red radishes
+en: Red radish pickles, Marinated red radishes
 fr: Radis rouges marinés, Radis roses marinés
 
 < en: Vegetable pickles
-en: Pickled tomatoes, marinated tomatoes
+en: Pickled tomatoes, Marinated tomatoes
 fr: Tomates marinées
 
 < en: Vegetable pickles
@@ -116124,15 +116124,15 @@ en: Pickled fruits, Fruit pickles
 fr: Pickles de fruits, fruits marinés
 
 < en: Fruit pickles
-en: Pickled mangoes, marinated mangoes
+en: Pickled mangoes, Marinated mangoes
 fr: Pickles de mangues, mangues marinées
 
 < en: Fruit pickles
-en: Pickled plums, marinated plums
+en: Pickled plums, Marinated plums
 fr: Pickles de prunes, prunes marinées
 
 < en: Fruit pickles
-en: Pickled limes, marinated limes
+en: Pickled limes, Marinated limes
 fr: Pickles de citrons verts, citrons verts marinées
 
 < en: Fresh plant-based foods
@@ -116833,7 +116833,7 @@ en: Dried jackfruit
 fr: Jacquiers séchés, fruits du jacquier séchés
 
 < en: Vegetables
-en: Aubergines, Eggplants, aubergine, eggplant
+en: Aubergines, Eggplants, Aubergine, Eggplant
 bg: Патладжани
 de: Auberginen
 es: Berenjenas
@@ -117194,7 +117194,7 @@ de: Spitzkohl
 fr: Choux pointus, Chou pointu
 
 < en: Cabbages
-en: White cabbage, white cabbage
+en: White cabbage, White cabbage
 bg: Бяло зеле
 fr: Chou blanc
 hr: Bijeli kupus
@@ -117304,7 +117304,7 @@ ciqual_food_name:en: Kohlrabi, boiled/cooked in water
 ciqual_food_name:fr: Chou-rave, bouilli/cuit à l'eau
 
 < en: Cabbages
-en: Bok choy, pak choi, pok choi
+en: Bok choy, Pak choi, Pok choi
 de: Pak Choi, Pak Choy, Chinesischer Senfkohl
 es: Bok choy, Pak choi
 fr: Pak choï, pak-choi, pé-tsai
@@ -117319,7 +117319,7 @@ sales_format:en: weight, package
 wikipedia:en: https://en.wikipedia.org/wiki/Bok_choy
 
 < en: Cabbages
-en: Chinese cabbage, nappa cabbage
+en: Chinese cabbage, Nappa cabbage
 bg: Китайско зеле
 fr: Choux chinois, Choux pe-tsaï
 hr: Kineski kupus
@@ -117519,7 +117519,7 @@ hr: Svježe cvjetače
 season_in_country_fr:en: 1,2,3,9,10,11,12
 
 < en: Culinary plants
-en: Glasswort, Fresh glasswort, Fresh salicornia, salicornia
+en: Glasswort, Fresh glasswort, Fresh salicornia, Salicornia
 fr: Salicorne, Salicorne fraîche, Salicornia fraîche, salicornia
 agribalyse_food_code:en: 20283
 ciqual_food_code:en: 20283
@@ -117566,7 +117566,7 @@ protected_name_type:en: pgi
 sales_format:en: weight, package
 
 < en: Celery
-en: Celery stalk, celery stalk
+en: Celery stalk, Celery stalk
 fr: Céleris branche
 hr: Stabljika celera
 nl: Bleekselderij
@@ -118241,7 +118241,7 @@ protected_name_file_number:en: PGI-ES-0228
 protected_name_type:en: pgi
 
 < en: Garlics
-en: black garlic
+en: Black garlic
 de: schwarzer Knoflauch
 es: ajo negro
 fr: Ail noir
@@ -118311,7 +118311,7 @@ wikidata:en: Q57328617
 
 < en: Vegetable rods
 # <en:ingredient:en:vegetable
-en: Leeks, leek
+en: Leeks, Leek
 ar: كراث
 az: Kəvər soğanı
 bg: Праз
@@ -118447,7 +118447,7 @@ protected_name_file_number:en: PGI-FR-0198
 protected_name_type:en: pgi
 
 < en: Leaf vegetables
-en: Lettuces, lettuce
+en: Lettuces, Lettuce
 af: Blaarslaai
 am: ሰላጣ
 an: Ensalada
@@ -118579,7 +118579,7 @@ fr: Laitue fraîche
 season_in_country_fr:en: 5,6,7,8,9
 
 < en: Lettuces
-en: Romaine lettuce, cos, romaine lettuce
+en: Romaine lettuce, Cos, Romaine lettuce
 fr: Laitue romaine
 hr: Romaine salata
 ja: ロメインレタス, コスレタス
@@ -118631,7 +118631,7 @@ sv: Krispsallader, Krispsallad
 < en: Culinary plants
 < en: Onions and their products
 #<en:ingredient:en:vegetable
-en: Onions, onion
+en: Onions, Onion
 bg: Лук
 bn: পিঁয়াজ
 ca: ceba
@@ -118678,13 +118678,13 @@ storage_conditions:en: en:ambient
 wikidata:en: Q3406628
 wikipedia:en: https://en.wikipedia.org/wiki/Onion
 
-< en: onions
+< en: Oonions
 it: Cipolla bianca di Margherita
 origins:en: en:italy
 protected_name_file_number:en: PGI-IT-1231
 protected_name_type:en: pgi
 
-< en: onions
+< en: Onions
 it: Cipolla Rossa di Tropea Calabria
 origins:en: en:italy
 protected_name_file_number:en: PGI-IT-0369
@@ -118704,7 +118704,7 @@ sv: Färska lökar
 season_in_country_fr:en: 1,2,3,4,9,10,11,12
 
 < en: Onions
-en: Yellow onions, yellow onion
+en: Yellow onions, Yellow onion
 de: gelbe Zwiebel
 fi: Keltasipulit, keltasipuli, keltainen sipuli
 fr: Oignons jaunes, oignon jaune
@@ -118721,7 +118721,7 @@ expected_ingredients:en: en:yellow onion
 sales_format:en: weight, package
 
 < en: Onions
-en: White onions, white onion
+en: White onions, White onion
 bg: Бял лук
 de: Weiße Zwiebeln
 fr: Oignons blancs, oignon blanc
@@ -118741,7 +118741,7 @@ nl: Verse witte uien
 expected_ingredients:en: en:white onion
 
 < en: Onions
-en: Red onions, red onion, purple onions, Bombay onions
+en: Red onions, Red onion, Purple onions, Bombay onions
 bg: Червен лук
 de: Rote Zwiebeln
 fi: Punasipulit
@@ -119339,7 +119339,7 @@ fr: Pomme de terre gratin
 sales_format:en: weight, package
 
 < en: Potatoes
-en: Potatoes for hash browns, hashed brown potatoes, hashed browned potatoes
+en: Potatoes for hash browns, Hashed brown potatoes, Hashed browned potatoes
 fr: Pommes de terre pour pommes de terre rissolées
 
 < en: Potatoes
@@ -119667,7 +119667,7 @@ fr: Potiron frais
 season_in_country_fr:en: 1,9,10,11,12
 
 < en: Pumpkins
-en: Butternut squashes, Butternut squash, Butternut pumpkins, butternut squash, butternut pulp
+en: Butternut squashes, Butternut squash, Butternut pumpkins, Butternut squash, Butternut pulp
 es: Calabazas Butternut
 fr: Courges Butternut, Butternut, Doubeurre, Courge doubeurre, Pulpe de courge doubeurre crue, Pulpe de courge butternut crue
 hr: Butternut tikve
@@ -119707,7 +119707,7 @@ expected_ingredients:en: en:spaghetti squash
 ##############################
 
 < en: Vegetables
-en: Radishes, radish
+en: Radishes, Radish
 am: ፍጁል
 ar: فجل
 az: Qırmızı turp
@@ -119976,7 +119976,7 @@ wikidata:en: Q20767168
 wikipedia:en: https://en.wikipedia.org/wiki/Rhubarb
 
 < en: Rhubarb
-en: Fresh rhubarb, fresh rhubarbs
+en: Fresh rhubarb, Fresh rhubarbs
 fr: Rhubarbes fraîches
 hr: Svježe rabarbare
 nl: Verse rabarber
@@ -120004,7 +120004,7 @@ nl: Diepvriesrabarber
 expected_ingredients:en: en:rhubarb
 
 < en: Leaf vegetables
-en: Romanesco, Romanesco broccoli, Romanesque cauliflower, romanesco cauliflower
+en: Romanesco, Romanesco broccoli, Romanesque cauliflower, Romanesco cauliflower
 ar: بروكلى رومانسكى
 #arz:بروكلى رومانسكى
 ca: romanesco
@@ -120042,7 +120042,7 @@ wikidata:en: Q1775431
 
 < en: Vegetables
 # <en:onion
-en: scallions, green onion, spring onion, Spring onions, Green onions
+en: Scallions, Green onion, Spring onion, Spring onions, Green onions
 ar: البصل الاخضر
 da: Forårs-Løg
 de: Frühlingszwiebeln
@@ -120316,7 +120316,7 @@ agribalyse_proxy_food_name:fr: Patate douce, crue
 expected_ingredients:en: en:sweet-potatoes
 
 < en: Vegetables
-en: Turnip, turnips
+en: Turnip, Turnips
 af: Raap
 ar: لفت
 az: Şalğam
@@ -120742,7 +120742,7 @@ ciqual_food_name:fr: Courgette, pulpe et peau, surgelée, crue
 # Note: mixed vegetables / vegetable mixes refer to an assortment of different vegetables,
 # not vegetables that have been turned to puree with a mixer or blender
 < en: Vegetables
-en: Mixed vegetables, vegetable mixes
+en: Mixed vegetables, Vegetable mixes
 bg: Паприкаш
 de: Gemüse Mischung
 es: Mezclas de verduras y hortalizas
@@ -120760,7 +120760,7 @@ intake24_category_code:en: MXDV
 
 < en: Fresh vegetables
 < en: Mixed vegetables
-en: Fresh mixed vegetables, Mixed fresh vegetables, fresh vegetable mixes
+en: Fresh mixed vegetables, Mixed fresh vegetables, Fresh vegetable mixes
 de: Frische Gemüse Mischung
 es: Mezclas de verduras y hortalizas frescas
 fr: Mélanges de légumes frais
@@ -120871,7 +120871,7 @@ ciqual_food_name:fr: Crudité, sans assaisonnement (aliment moyen)
 
 # <en:vegetable
 < en: Leaf vegetables
-en: corn salad, common cornsalad, lamb's lettuce, fetticus, feldsalat, nut lettuce, field salad, rapunzel, doucette, raiponce
+en: Corn salad, Common cornsalad, Lamb's lettuce, Fetticus, Feldsalat, Nut lettuce, Field salad, Rapunzel, Doucette, Raiponce
 de: Feldsalat, Rapunzel, Rapunzelsalat
 es: Canónigos
 et: Põldkännak
@@ -120906,18 +120906,18 @@ sales_format:en: weight, package
 wikidata:en: Q158954
 wikipedia:en: https://en.wikipedia.org/wiki/Valerianella_locusta
 
-< en: corn salad
+< en: Corn salad
 fr: Mâche fraîche
 season_in_country_fr:en: 1,2,10,11,12
 
-< en: corn salad
+< en: Corn salad
 fr: Mâche nantaise
 origins:en: en:france
 protected_name_file_number:en: PGI-FR-0072
 protected_name_type:en: pgi
 
 < en: Leaf vegetables
-en: rocket, arugula, garden rocket, eruca, rucola, rucoli, rugula, colewort, roquette, salad rocket
+en: Rocket, Arugula, Garden rocket, Eruca, Rucola, Rucoli, Rugula, Colewort, Roquette, Salad rocket
 ar: جرجير
 az: Əkin indausu
 be: Індаў пасяўны
@@ -121080,7 +121080,7 @@ sales_format:en: weight, package
 wikidata:en: Q3082973
 
 < en: Leaf vegetables
-en: Watercress, watercress
+en: Watercress, Watercress
 de: Brunnenkresse
 es: Berros, Berros de agua, Mastuerzos de agua
 fr: Cresson, Cresson de fontaine, Cresson d’eau
@@ -121503,7 +121503,7 @@ fr: Haricots Bruns
 
 < en: Legumes
 < en: Vegetables
-en: Green peas, garden peas
+en: Green peas, Garden peas
 bg: Зелен грах
 de: Grüne Erbsen
 es: Guisantes verdes
@@ -121572,7 +121572,7 @@ ciqual_food_name:fr: Luzerne, graine
 wikidata:en: Q156106
 
 < en: Alfalfa seeds
-en: sprouted alfalfa seeds
+en: Sprouted alfalfa seeds
 fr: Graines de luzerne germées, Graines de luzerne cultivée
 agribalyse_food_code:en: 15029
 ciqual_food_code:en: 15029
@@ -122308,7 +122308,7 @@ pl: Łubin, fasolki łubinu
 wikidata:en: Q156811
 
 < en: Pulses
-en: lupin grains
+en: Lupin grains
 fr: Graines de lupin
 agribalyse_food_code:en: 20534
 ciqual_food_code:en: 20534
@@ -122432,7 +122432,7 @@ ciqual_food_name:en: Mung bean, sprouted or soy spouts, raw
 ciqual_food_name:fr: Haricot mungo germé ou pousse de ""soja"", cru
 
 < en: Pulses
-en: Tonka beans, tonka
+en: Tonka beans, Tonka
 ca: Favas tonco
 de: Tonkabohnen
 fr: Fèves de Tonka
@@ -122642,7 +122642,7 @@ nl: Vleugelbonen
 wikidata:en: Q1468260
 
 < en: Pulses
-en: snow peas
+en: Snow peas
 fr: Pois mange-tout, Pois gourmand
 agribalyse_food_code:en: 20173
 ciqual_food_code:en: 20173
@@ -123123,7 +123123,7 @@ pt: Manteigas de soja
 < en: Legumes and their products
 < en: Meat alternatives
 xx: Tofu
-en: Tofu, Tofus, bean curds
+en: Tofu, Tofus, Bean curds
 ar: توفو
 ba: Тофу
 be: Тофу
@@ -123294,7 +123294,7 @@ agribalyse_proxy_food_name:fr: Protéine de soja texturée
 wikidata:en: Q2120234
 
 < en: Textured vegetable protein
-en: Textured soy protein, Soy protein textured rehydrated from soy flour, soy granulates, soy chunks
+en: Textured soy protein, Soy protein textured rehydrated from soy flour, Soy granulates, Soy chunks
 de: Texturiertes Sojaprotein, Soja-Granulate
 es: Proteína de soja texturizada, Soja texturizada
 fr: Protéine de soja texturée
@@ -123475,7 +123475,7 @@ protected_name_type:en: pdo
 wikidata:en: Q37483505
 
 < en: Vinegars
-en: Cider vinegars, apple cider vinegars, Apple cider vinegar
+en: Cider vinegars, Apple cider vinegars, Apple cider vinegar
 bg: Ябълков оцет
 de: Apfelessige
 es: Vinagres de manzana, Vinagres de sidra y manzana, Vinagres de sidra
@@ -123666,7 +123666,7 @@ nl: Kruidenazijnen
 pl: Ocet aromatyzowany, ocet aromatyczny
 
 < en: Vinegars
-en: Alcohol vinegars, spirit vinegar
+en: Alcohol vinegars, Spirit vinegar
 bg: Алкохолен оцет
 de: Branntweinessig
 es: Vinagres de alcohol
@@ -123814,11 +123814,11 @@ nl: Honing gevulde wafels
 ro: Vafe umplute cu miere
 
 < en: Stroopwafels
-en: Caramel stuffed waffles, caramel stroopwafels
+en: Caramel stuffed waffles, Caramel stroopwafels
 fr: Gaufres fourrées au caramel
 
 < en: Biscuits
-en: Wafers, waffers, wafer biscuit
+en: Wafers, Waffers, Wafer biscuit
 bg: Вафли, вафла
 cs: oplatky
 de: Knusprige Waffeln
@@ -124242,7 +124242,7 @@ ciqual_food_name:fr: Olive noire, à l'huile (à la grecque)
 
 < en: Black olives
 < en: Chopped olives
-en: Black chopped olives, chopped black olives
+en: Black chopped olives, Chopped black olives
 es: Aceitunas negras troceadas, Aceitunas negras en rodajas
 hr: Crne nasjeckane masline
 nl: Gehakte zwarte olijven
@@ -124301,7 +124301,7 @@ protected_name_type:en: pdo
 
 < en: Chopped olives
 < en: Green olives
-en: Green chopped olives, chopped green olives
+en: Green chopped olives, Chopped green olives
 es: Aceitunas verdes troceadas, Aceitunas verdes en rodajas
 hr: Zelene nasjeckane masline
 it: Olive verdi tagliate
@@ -124309,7 +124309,7 @@ nl: Gehakte groene olijven
 
 < en: Cracked olives
 < en: Green olives
-en: Green cracked olives, cracked green olives
+en: Green cracked olives, Cracked green olives
 es: Aceitunas verdes partidas, Aceitunas verdes machacadas
 fr: Olives vertes cassées
 hr: Zelene napuknute masline
@@ -124329,7 +124329,7 @@ es: Aceitunas verdes partidas aliñadas a la gazpacha
 
 < en: Green olives
 < en: Pitted olives
-en: Green pitted olives, pitted green olives
+en: Green pitted olives, Pitted green olives
 bg: Зелени маслини без костилка
 da: Grønne oliven uden sten
 de: Grüne kernlose Oliven, Grüne entsteinte Oliven
@@ -124353,7 +124353,7 @@ nl: Ontpitte gemarineerde groene olijven
 
 < en: Green olives
 < en: Stuffed olives
-en: Green stuffed olives, stuffed green olives
+en: Green stuffed olives, Stuffed green olives
 de: Gefüllte Grüne Oliven
 es: Aceitunas verdes rellenas
 fi: täytetyt vihreät oliivit
@@ -124654,7 +124654,7 @@ hr: Konzervirane alge
 nl: Algen in blik/pot
 
 < en: Canned seaweeds
-en: Seaweed spreads, Seaweed spread, seaweed tartar, algae tartar
+en: Seaweed spreads, Seaweed spread, Seaweed tartar, Algae tartar
 fr: Tartares d'algues, Tartare d'algues
 hr: Namazi od morske trave
 nl: Zee-algenpasta
@@ -124722,11 +124722,11 @@ ciqual_food_name:en: Gracilaria seaweeds (Gracilaria verrucosa), dried or dehydr
 ciqual_food_name:fr: Gracilaire ou ogonori (Gracilaria verrucosa), séchée ou déshydratée
 
 < en: Seaweeds and their products
-en: Toothed wrack, bladder wrack, Fucus serratus, Fucus vesiculosus
+en: Toothed wrack, Bladder wrack, Fucus serratus, Fucus vesiculosus
 fr: Fucus vésiculeux, Fucus serratus, Fucus vesiculosus
 
 < en: Toothed wrack
-en: dried Toothed wrack, dried bladder wrack, dried Fucus serratus, dried Fucus vesiculosus, dehydrated Toothed wrack, dehydrated bladder wrack, dehydrated Fucus serratus, dehydrated Fucus vesiculosus
+en: Dried Toothed wrack, Dried bladder wrack, Dried Fucus serratus, Dried Fucus vesiculosus, Dehydrated Toothed wrack, Dehydrated bladder wrack, Dehydrated Fucus serratus, Dehydrated Fucus vesiculosus
 fr: Fucus vésiculeux séché, Fucus serratus séché, Fucus vesiculosus séché, Fucus vésiculeux déshydraté, Fucus serratus déshydraté, Fucus vesiculosus déshydraté
 agribalyse_food_code:en: 20994
 ciqual_food_code:en: 20994
@@ -125052,7 +125052,7 @@ ciqual_food_name:en: Wakame (Undaria pinnatifida), dried or dehydrate
 wikidata:en: Q864682
 
 < en: Wakame seaweeds
-en: Dried Atlantic wakame, dehydrated Atlantic wakame, dehydrated Alaria esculenta, Dried Alaria esculenta
+en: Dried Atlantic wakame, Dehydrated Atlantic wakame, Dehydrated Alaria esculenta, Dried Alaria esculenta
 fr: Algues wakame de l'Atlantique
 agribalyse_food_code:en: 20999
 ciqual_food_code:en: 20999
@@ -125387,7 +125387,7 @@ en: Frozen vegetables for paella
 es: Vegetales para paella congelados
 
 < en: Frozen plant-based foods mixes
-en: Breaded onion rings, onion rings
+en: Breaded onion rings, Onion rings
 es: Aros de cebolla empanados
 fr: Rondelles d'oignon panées, Onion rings panés, Onion rings
 hr: Pohani kolutići luka
@@ -125623,7 +125623,7 @@ ciqual_food_name:en: Cauliflower, frozen, cooked
 ciqual_food_name:fr: Chou-fleur, surgelé, cuit
 
 < en: Frozen cauliflower florets
-en: frozen cauliflowers
+en: Frozen cauliflowers
 fr: Choux-fleurs surgelés, Chou-fleur surgelé
 agribalyse_food_code:en: 20082
 ciqual_food_code:en: 20082
@@ -126429,7 +126429,7 @@ lt: Varškės sūreliai
 wikidata:en: Q2622681
 
 < en: Bars
-en: Cereal bars, Granola bars, Chewy Granola Bars, muesli bars
+en: Cereal bars, Granola bars, Chewy Granola Bars, Muesli bars
 ca: Barres de cereals, Barres de granola, Barres de musli
 cs: cereální tyčinka
 de: Getreideriegel, Müsliriegel
@@ -126556,7 +126556,7 @@ ciqual_food_name:en: Cereal bar with almonds or hazelnuts
 ciqual_food_name:fr: Barre céréalière aux amandes ou noisettes
 
 < en: Cereal bars with nuts
-en: Cereal bars with almonds, cereal bar with almonds
+en: Cereal bars with almonds, Cereal bar with almonds
 es: Barrita de cereales con almendras
 fr: Barre céréalière aux amandes, Barre de céréales aux amandes
 hr: Žitna pločica s bademima
@@ -126564,7 +126564,7 @@ it: Barrette di cereali con mandorle
 pt: Barras de cereais com amêndoas
 
 < en: Cereal bars with nuts
-en: Cereal bars with hazelnuts, cereal bar with hazelnuts
+en: Cereal bars with hazelnuts, Cereal bar with hazelnuts
 es: Barrita de cereales con avellanas
 fr: Barre céréalière aux noisettes, Barre de céréales aux noisettes
 hr: Žitna pločica s lješnjacima
@@ -126663,7 +126663,7 @@ gpc_category_name:en: Pies/Pastries - Sweet (Perishable)
 
 #This is a very french only category and impossible to translate
 < en: Sweet pastries and pies
-en: Viennoiseries, viennoiserie, Puff pastry
+en: Viennoiseries, Viennoiserie, Puff pastry
 ca: Brioixeria
 de: Viennoiseries, Blätterteige
 es: Viennoiseries
@@ -127271,7 +127271,7 @@ wikidata:en: Q283740
 
 # <en:compound
 < en: Crêpes and pancakes
-en: Crêpes, Crêpe, crepe, crepes
+en: Crêpes, Crêpe, Crepe, Crepes
 ar: بان كيك
 az: krep
 be: Крэпы
@@ -127507,7 +127507,7 @@ intake24_category_code:en: OFFL
 pnns_group_2:en: Offals
 
 < en: Offals
-en: guts
+en: Guts
 fr: boyau, boyaux
 
 < en: Offals
@@ -127515,7 +127515,7 @@ en: Ears
 fr: Oreilles, oreille
 
 < en: Offals
-en: Feet, foot
+en: Feet, Foot
 fr: Pieds, pied
 
 < en: Offals
@@ -127582,7 +127582,7 @@ hr: Pačji želudac
 nl: Eendenspiermaag
 
 < en: Duck gizzards
-en: preserved duck gizzards, Canned preserved duck gizzards
+en: Preserved duck gizzards, Canned preserved duck gizzards
 fr: Gésiers de canard confits, Gésiers de canard confits en conserve, Gésiers de canard confits appertisés
 ciqual_food_code:en: 40701
 ciqual_food_name:en: Preserved gizzards, duck, canned
@@ -127607,12 +127607,12 @@ hr: Jela od škembića
 nl: Pensproducten
 
 < en: Offals
-en: Tongues, tongue
+en: Tongues, Tongue
 fr: Langues, langue
 
 < en: Cooked offal
 < en: Tongues
-en: Cooked tongues, cooked tongue
+en: Cooked tongues, Cooked tongue
 fr: Langues cuites, langue cuite
 
 < en: Offals
@@ -127642,7 +127642,7 @@ wikidata:en: Q34807
 # Note the Agribalyse category 40121 "Liver, duck, raw" has a value that corresponds to chicken liver, it is not a good proxy for foie gras.
 
 < en: Geese
-en: Goose liver, goose liver
+en: Goose liver, Goose liver
 fr: Foie d'oie
 agribalyse_food_code:en: 40120
 ciqual_food_code:en: 40120
@@ -127660,7 +127660,7 @@ fr: Bloc de foie gras avec morceaux
 nl: Foie de gras blokken met stukjes
 
 < en: Foies gras
-en: Whole foies gras, whole fat livers
+en: Whole foies gras, Whole fat livers
 ca: Foies sencers, fetges de greix sencers
 de: Gänsestopflebern am Stück, Ganze Gänsestopflebern
 es: Foies gras entero
@@ -127675,7 +127675,7 @@ fr: Foies gras cuits, foies gras cuit, foie gras cuit
 nl: Gekookte foie gras
 
 < en: Foies gras
-en: Foies gras from ducks, fat liver from ducks, Block of duck foie gras
+en: Foies gras from ducks, Fat liver from ducks, Block of duck foie gras
 ca: Foie-gras d'ànec, Foie de fetge d'ànec
 de: Gänseleber, Gänseleberpastete, Fettleber von der Ente
 es: Foies gras de patos
@@ -127701,7 +127701,7 @@ ciqual_food_name:fr: Foie, canard, cru
 
 < en: Foies gras from ducks
 < en: Whole foies gras
-en: Whole foies gras from ducks, whole fat liver from ducks
+en: Whole foies gras from ducks, Whole fat liver from ducks
 de: Entenstopflebern am Stück, Ganze Entenstopflebern
 fi: Kokonaiset ankan rasvamaksat
 fr: Foies gras de canard entiers, Foie gras de canard entier
@@ -127747,7 +127747,7 @@ ciqual_food_name:en: Foie gras, duck's liver, 50% pieces
 ciqual_food_name:fr: Foie gras, canard, bloc, 50% de morceaux
 
 < en: Foies gras
-en: Foies gras from gooses, fat liver from gooses
+en: Foies gras from gooses, Fat liver from gooses
 fi: Hanhenmaksapateet
 fr: Foies gras d'oies, Foie gras d'oies
 hr: Foies gras od gusaka
@@ -127863,7 +127863,7 @@ en: Foie gras substitutes
 fr: Substituts du foie gras
 
 < en: Meat analogues
-en: Bacon substitutes, bacon substituts
+en: Bacon substitutes, Bacon substituts
 fr: Substituts du bacon
 
 < en: Meat analogues
@@ -127925,7 +127925,7 @@ ru: Вегетарианские кордоны бле
 
 < en: Breaded products
 < en: Meat analogues
-en: Vegetarian nuggets, veggie nuggets
+en: Vegetarian nuggets, Veggie nuggets
 da: Vegetariske nuggets
 de: Vegetarische Nuggets
 es: Nuggets vegetarianos
@@ -127955,7 +127955,7 @@ ciqual_food_name:fr: Nuggets soja et blé (convient aux véganes ou végétalien
 
 < en: Vegan products
 < en: Vegetarian nuggets
-en: Vegan nuggets, plant-based nuggets, plant based nuggets
+en: Vegan nuggets, Plant-based nuggets, Plant based nuggets
 da: Veganske nuggets
 fr: Nuggets végans, Nuggets végétaux
 hr: Veganski nuggets
@@ -128019,7 +128019,7 @@ fr: Hachés végétales surgelés
 
 #Patties are a very generic term for anything flat baked in a pan
 < en: Meat alternatives
-en: Vegetarian patties, Veggie patties, veggie burger patties, vegetarian cutlet, vegetarian steaks
+en: Vegetarian patties, Veggie patties, Veggie burger patties, Vegetarian cutlet, Vegetarian steaks
 de: Gemüsebratling, Vegetarische Burger
 es: Filetes vegetales para hamburguesas
 fi: kasvishampurilaispihvit
@@ -128047,7 +128047,7 @@ ciqual_food_name:fr: Galette ou pavé au blé et soja (convient aux véganes ou 
 
 < en: Vegan products
 < en: Vegetarian patties
-en: Vegan patties, vegan burger patties, Vegetable escalope, vegan cutlet, vegan steaks
+en: Vegan patties, Vegan burger patties, Vegetable escalope, Vegan cutlet, Vegan steaks
 fr: Galettes véganes, Steaks végétaux, steaks végétaux pour hamburgers
 hr: Veganske polpete
 pl: Kotlety wegańskie, Kotlety roślinne, Burgery wegańskie, Burgery roślinne
@@ -128090,7 +128090,7 @@ ciqual_food_name:fr: Galette de céréales aux légumes (sans soja), préemball�
 
 < en: Frozen plant-based foods
 < en: Vegetarian patties
-en: Frozen vegetarian patties, frozen vegetarian steaks
+en: Frozen vegetarian patties, Frozen vegetarian steaks
 fr: Galettes végétariennes surgelées, Steaks végétariens surgelés
 
 < en: Vegetarian patties
@@ -128417,7 +128417,7 @@ en: Shredded parmesan-style cheese substitutes
 fr: Substituts du fromage râpé saveur parmesan
 
 < en: Legumes and their products
-en: Puffed pulse cakes, pulse cakes, cakes of pulses
+en: Puffed pulse cakes, Pulse cakes, Cakes of pulses
 de: hülsenfruchtwaffeln
 es: tortitas de legumbres
 fr: galettes de légumineuses soufflées
@@ -129179,7 +129179,7 @@ ciqual_food_name:en: Pizza base, raw
 ciqual_food_name:fr: Pâte à pizza crue
 
 < en: Pizza dough
-en: thin-crust pizza shell, thin-crust pizza dough
+en: Thin-crust pizza shell, Thin-crust pizza dough
 fr: Pâte à pizza fine
 agribalyse_food_code:en: 23402
 ciqual_food_code:en: 23402
@@ -129293,7 +129293,7 @@ fr: Pousses de bambou séchées
 
 < en: Sprouts
 < en: Wheats
-en: sprouted wheat
+en: Sprouted wheat
 fr: Blé germé
 ciqual_food_code:en: 9011
 ciqual_food_name:en: Wheat sprouted, raw
@@ -129393,7 +129393,7 @@ ciqual_food_name:en: Potato, boiled/cooked in water
 ciqual_food_name:fr: Pomme de terre, bouillie/cuite à l'eau
 
 < en: Boiled or steamed potatoes
-en: Steamed potatoes, steamed cooked potatoes
+en: Steamed potatoes, Steamed cooked potatoes
 da: Dampkogte kartofler
 fr: Pommes de terre cuites à la vapeur, Pommes de terre à la vapeur
 agribalyse_proxy_food_code:en: 4014
@@ -129542,7 +129542,7 @@ ciqual_proxy_food_name:fr: Pomme de terre duchesse, surgelée, cuite
 wikidata:en: Q1148776
 
 < en: Potato preparations
-en: Hash Browns, hashed browns
+en: Hash Browns, Hashed browns
 ja: ハッシュポテト
 wikidata:en: Q152981
 
@@ -129731,7 +129731,7 @@ en: Frozen mashed vegetables
 fr: Purées de légumes surgelées
 
 < en: Meals
-en: Tabbouleh, tabouleh, tabouli, tabbouli
+en: Tabbouleh, Tabouleh, Tabouli, Tabbouli
 de: Taboulé, Tabouleh, Tabbouleh, Bulgursalat
 es: Tabulé, Tabbule, Tabbouleh
 fr: Taboulés, Taboulé, Salade de couscous, Salades de couscous
@@ -129860,7 +129860,7 @@ hr: Tabule sa svježim povrćem
 nl: Tabouleh met Groenten
 
 < en: Tabbouleh
-en: Tabbouleh with tomatoes, tomato tabouleh
+en: Tabbouleh with tomatoes, Tomato tabouleh
 de: Taboulé mit Tomaten
 fr: Taboulés aux tomates, Taboulé aux tomates
 hr: Tabule s rajčicama
@@ -130080,7 +130080,7 @@ nl: Eendterrine met morieljes
 < en: Duck terrines
 fr: Terrines de canard au muscat
 
-en: Dietary supplements, food supplements
+en: Dietary supplements, Food supplements
 af: Diëet aanvulling
 ar: مكمل غذائي
 bs: Prehrambeni suplement
@@ -130691,7 +130691,7 @@ wikidata:en: Q5503338
 
 < en: Friands
 < en: Sausage rolls
-en: Large sausage rolls, Sausage friands, Puff pastries with sausage, puff pastry with sausage
+en: Large sausage rolls, Sausage friands, Puff pastries with sausage, Puff pastry with sausage
 fr: Friands à la saucisse
 hr: Prijatelji kobasica
 nl: Worst friands
@@ -130843,7 +130843,7 @@ nl: Groentencakes
 
 < en: Cold starters
 < en: Prepared vegetables
-en: vegetables macedoines, Prepared vegetables macedoines
+en: Vegetables macedoines, Prepared vegetables macedoines
 es: Macedonia de verduras
 fr: Macédoines de légumes, Macédoines de légumes préparées
 hr: Povrće macedoines
@@ -130940,7 +130940,7 @@ sv: Frysta dumplingar med grönsaker
 
 < en: Chinese dumplings
 < en: Frozen dumplings
-en: Frozen Chinese dumplings, frozen Dim Sum
+en: Frozen Chinese dumplings, Frozen Dim Sum
 fr: Bouchées à la vapeur chinoises cuites surgelées, Bouchées à la vapeur surgelées, Dim Sum surgelés
 
 < en: Chinese dumplings
@@ -131024,7 +131024,7 @@ uk: Солодкі вареники, Вареники з вишнями
 
 < en: Frozen foods
 < xx: Varenyky
-en: Frozen varenyky, frozen vareniki
+en: Frozen varenyky, Frozen vareniki
 fr: Varenyky surgelés
 
 # TODO check the difference
@@ -131443,7 +131443,7 @@ hr: Lisnato pecivo od povrća
 nl: Soesjes met groente
 
 < en: Friands
-en: Puff pastries with ham and cheese, puff pastry with ham and cheese, Ham and cheese in puffed pastry
+en: Puff pastries with ham and cheese, Puff pastry with ham and cheese, Ham and cheese in puffed pastry
 fr: Feuilletés jambon fromage, Feuilleté jambon fromage
 hr: Lisnato pecivo sa šunkom i sirom
 nl: Ham-kaas-soesjes
@@ -131472,7 +131472,7 @@ ja: バインバオ
 wikidata:en: Q564271
 
 < en: Salty snacks
-en: Samosas, sambusa, samboksa, Samoosas
+en: Samosas, Sambusa, Samboksa, Samoosas
 de: Samosas
 es: Samosas
 fi: Samosat, Samoosat
@@ -131544,7 +131544,7 @@ intake24_category_code:en: 19VFRIT
 intake24_category_code:fr: 19VFRIT
 
 < en: Vegetable fritters
-en: Bhaji, baji, bhajee
+en: Bhaji, Baji, Bhajee
 xx: Bhaji, baji, bhajee
 wikidata:en: Q680242
 
@@ -131722,7 +131722,7 @@ ciqual_food_name:en: Apple crumble
 ciqual_food_name:fr: Crumble aux pommes
 
 < en: Cereals and their products
-en: stuffing
+en: Stuffing
 de: Füllung
 fr: farces
 hr: Punjenje
@@ -131735,11 +131735,11 @@ foodex2_old_code:en: A.01.000167
 foodex2_scope_note:en: The group includes any type of Bread stuffing, i.e. stuffings where bread plays a predominant role or is the main ingredient.
 
 < en: Frozen foods
-< en: stuffing
+< en: Stuffing
 en: Frozen stuffing
 fr: farces surgelées
 
-< en: insects
+< en: Insects
 en: Dried deffated black soldier fly protein
 fr: Insecte (Mouche Soldat Noir)
 hr: Sušeni deffated protein crne vojničke muhe
@@ -131780,7 +131780,7 @@ en: Frozen citrus juices
 fr: Jus d'agrumes surgelés
 
 < en: Unpasteurised cheeses
-< en: goat-cheeses
+< en: Goat-cheeses
 en: Cheese from goat's milk from raw milk
 fr: Fromage de chèvre lactique affiné au lait cru (type Crottin de Chavignol Picodon Rocamadour Sainte-Maure de Touraine)
 hr: Sir od kozjeg mlijeka od sirovog mlijeka
@@ -131790,7 +131790,7 @@ ciqual_food_code:en: 12801
 ciqual_food_name:en: Cheese, from goat's milk, from raw milk
 ciqual_food_name:fr: Fromage de chèvre lactique affiné, au lait cru (type Crottin de Chavignol, Picodon, Rocamadour, Sainte-Maure de Touraine)
 
-< en: goat-cheeses
+< en: Goat-cheeses
 en: Chevrot cheese from goat's milk
 fr: Chevrot (fromage de chèvre)
 hr: Chevrot sir od kozjeg mlijeka
@@ -131800,7 +131800,7 @@ ciqual_food_code:en: 12846
 ciqual_food_name:en: Chevrot cheese, from goat's milk
 ciqual_food_name:fr: Chevrot (fromage de chèvre)
 
-< en: strawberries
+< en: Strawberries
 en: Strawberry in-season raw
 fr: Fraise de saison crue
 hr: Jagoda u sezoni sirova
@@ -131810,7 +131810,7 @@ ciqual_food_code:en: 13014
 ciqual_food_name:en: Strawberry, in-season, raw
 ciqual_food_name:fr: Fraise de saison, crue
 
-< en: strawberries
+< en: Strawberries
 en: Strawberry off-season raw
 fr: Fraise hors saison crue
 hr: Jagoda izvan sezone sirova
@@ -131820,7 +131820,7 @@ ciqual_food_code:en: 13014
 ciqual_food_name:en: Strawberry, off-season, raw
 ciqual_food_name:fr: Fraise hors saison, crue
 
-< en: tomatoes
+< en: Tomatoes
 en: Tomato in season raw
 fr: Tomate de saison crue
 hr: Rajčica u sezoni sirova
@@ -131831,7 +131831,7 @@ ciqual_food_name:en: Tomato, in season, raw
 ciqual_food_name:fr: Tomate de saison, crue
 sales_format:en: weight, package
 
-< en: tomatoes
+< en: Tomatoes
 en: Tomato off season raw
 fr: Tomate hors saison crue
 hr: Rajčica izvan sezone sirova
@@ -131841,12 +131841,12 @@ ciqual_food_code:en: 20047
 ciqual_food_name:en: Tomato, off season, raw
 ciqual_food_name:fr: Tomate hors saison, crue
 
-< en: tomatoes
+< en: Tomatoes
 en: Heirloom tomatoe, Heritage tomatoe
 fr: Tomate ancienne, Tomate variété ancienne
 wikidata:en: Q3531003
 
-< en: legumes
+< en: Legumes
 en: Lima bean raw
 fr: Haricot de Lima cru
 hr: Lima grah sirov
@@ -131880,7 +131880,7 @@ ciqual_food_code:en: 24231
 ciqual_food_name:en: Biscuit (cookie), snack w chocolate filling
 ciqual_food_name:fr: Goûter sec fourré (sandwiché) parfum chocolat
 
-< en: cooked-chicken
+< en: Cooked chicken
 en: Poultry paupiette
 fr: Paupiette de volaille
 agribalyse_food_code:en: 25126
@@ -131888,7 +131888,7 @@ ciqual_food_code:en: 25126
 ciqual_food_name:en: Poultry paupiette
 ciqual_food_name:fr: Paupiette de volaille
 
-< en: meat-alternatives
+< en: Meat-alternatives
 en: Plant-based sausage with wheat or seitan
 fr: Saucisse végétale au blé ou seitan préemballé
 agribalyse_food_code:en: 25232
@@ -131896,7 +131896,7 @@ ciqual_food_code:en: 25232
 ciqual_food_name:en: Plant-based sausage with wheat or seitan
 ciqual_food_name:fr: Saucisse végétale au blé ou seitan, préemballé
 
-< en: meat-alternatives
+< en: Meat-alternatives
 en: Soy-based patty plain (vegetable steak) prepacked
 fr: Galette ou pavé au soja et légumes préemballé
 agribalyse_food_code:en: 25596
@@ -131904,7 +131904,7 @@ ciqual_food_code:en: 25596
 ciqual_food_name:en: Soy-based patty, plain (vegetable steak), prepacked
 ciqual_food_name:fr: Galette ou pavé au soja et légumes, préemballé
 
-< en: tunas
+< en: Tunas
 en: Skipjack tuna raw
 fr: Thon listao ou Bonite à ventre rayé cru
 agribalyse_food_code:en: 26068
@@ -131912,7 +131912,7 @@ ciqual_food_code:en: 26068
 ciqual_food_name:en: Skipjack tuna, raw
 ciqual_food_name:fr: Thon listao ou Bonite à ventre rayé, cru
 
-< en: pork-shoulders
+< en: Pork-shoulders
 en: Pork shoulder lower half without rind fat and bone raw
 fr: Porc hachage sans jarret sans bateau découenné dégraisssé désossé cru
 agribalyse_food_code:en: 28472
@@ -131920,7 +131920,7 @@ ciqual_food_code:en: 28472
 ciqual_food_name:en: Pork, shoulder lower half, without rind, fat and bone, raw
 ciqual_food_name:fr: Porc, hachage sans jarret, sans bateau, découenné, dégraisssé, désossé, cru
 
-< en: lardons
+< en: Lardons
 en: Lardoons cooked
 fr: Lardon nature cuit
 agribalyse_food_code:en: 28504
@@ -131928,7 +131928,7 @@ ciqual_food_code:en: 28504
 ciqual_food_name:en: Lardoons, cooked
 ciqual_food_name:fr: Lardon nature, cuit
 
-< en: lardons
+< en: Lardons
 en: Smoked lardoons cooked
 fr: Lardon fumé cuit
 agribalyse_food_code:en: 28725
@@ -131936,7 +131936,7 @@ ciqual_food_code:en: 28725
 ciqual_food_name:en: Smoked lardoons, cooked
 ciqual_food_name:fr: Lardon fumé, cuit
 
-< en: pork-shoulders
+< en: Pork-shoulders
 en: Cooked pork shoulder choice
 fr: Épaule de porc cuite choix découennée dégraissée
 agribalyse_food_code:en: 28911
@@ -131952,7 +131952,7 @@ ciqual_food_code:en: 28913
 ciqual_food_name:en: Cooked ham, choice, rind less and fatless
 ciqual_food_name:fr: Jambon cuit, choix, découenné dégraissé
 
-< en: chickens
+< en: Chickens
 en: Chicken leg meat and skin raw
 fr: Poulet cuisse viande et peau cru
 agribalyse_food_code:en: 36002
@@ -131965,7 +131965,7 @@ ciqual_food_name:fr: Poulet, cuisse, viande et peau, cru
 en: Frozen chicken leg meat and skin raw
 fr: Poulet cuisse viande et peau cru surgelée
 
-< en: cooked-chicken
+< en: Cooked chicken
 en: Chicken meat and skin roasted/baked
 fr: Poulet viande et peau rôti/cuit au four
 agribalyse_food_code:en: 36005
@@ -131973,7 +131973,7 @@ ciqual_food_code:en: 36005
 ciqual_food_name:en: Chicken, meat and skin, roasted/baked
 ciqual_food_name:fr: Poulet, viande et peau, rôti/cuit au four
 
-< en: chickens
+< en: Chickens
 en: Chicken white race meat and skin raw
 fr: Poulet (var. blanc) viande et peau cru
 agribalyse_food_code:en: 36007
@@ -131981,7 +131981,7 @@ ciqual_food_code:en: 36007
 ciqual_food_name:en: Chicken, white race, meat and skin, raw
 ciqual_food_name:fr: Poulet (var. blanc), viande et peau, cru
 
-< en: chickens
+< en: Chickens
 en: Chicken free-range meat and skin raw
 fr: Poulets fermiers, Poulet fermier viande et peau cru
 agribalyse_food_code:en: 36008
@@ -131989,7 +131989,7 @@ ciqual_food_code:en: 36008
 ciqual_food_name:en: Chicken, free-range, meat and skin, raw
 ciqual_food_name:fr: Poulet fermier, viande et peau, cru
 
-< en: chickens
+< en: Chickens
 en: Chicken stewing leg raw
 fr: Poule cuisse crue
 agribalyse_food_code:en: 36014
@@ -132002,7 +132002,7 @@ ciqual_food_name:fr: Poule, cuisse, crue
 en: Chicken stewing leg frozen
 fr: Poule cuisse surgelée
 
-< en: chickens
+< en: Chickens
 en: Chicken breast without skin raw
 fr: Poulet filet sans peau cru
 agribalyse_food_code:en: 36017
@@ -132015,7 +132015,7 @@ ciqual_food_name:fr: Poulet, filet, sans peau, cru
 en: Frozen chicken breast without skin raw
 fr: Poulet filet sans peau cru surgelé
 
-< en: chickens
+< en: Chickens
 en: Chicken high leg meat raw
 fr: Poulet haut de cuisse viande cru
 agribalyse_food_code:en: 36019
