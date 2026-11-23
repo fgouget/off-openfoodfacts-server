@@ -7832,7 +7832,7 @@ description:en: Rose hip soup ([…]) is a Swedish soup made from rose hips. It 
 wikidata:en: Q904185
 
 < en: Plant-based beverages
-en: Juices and nectars, fruit-juices-and-nectars
+en: Juices and nectars, Fruit juices and nectars
 bg: Сок и нектар
 ca: Sucs i nèctars
 cs: Džusy a nektary
