@@ -209,7 +209,8 @@ google_product_taxonomy_id:en: 784
 wikidata:en: Q571
 
 < en: Open Products Facts
-en: detergents
+en: Detergents
+fr: Détergents
 hr: deterdženti, deterdžent
 ja: 洗剤
 nl: Detergenten
@@ -4060,8 +4061,8 @@ foodex2_scope_note:en: The group includes any type of Unsweetened spirits and li
 wikidata:en: Q56139
 
 < en: Distilled beverages
-en: distilled anis
-fr: anis distillé
+en: Distilled anis
+fr: Anis distillé
 
 < en: Distilled anis
 en: Distilled anis from Cyprus, Cypriot distilled anis
