@@ -80831,7 +80831,7 @@ bg: маслини каламата
 de: Kalamata Oliven
 es: aceituna kalamata
 fi: kalamata-oliivi, kalamataoliivi
-fr: Olive de Kalamata
+fr: Olive de Kalamata, olives Kalamata
 hr: kalamata maslina
 it: olive Kalamata
 nl: kalamata olijf
@@ -83442,7 +83442,7 @@ sv: tångextrakt
 en: Lithothamnium calcareum
 de: Rotalge (Lithothamnium calcareum)
 es: lithothamnium calcareum, algas calcáreas
-fr: algue lithothamnium calcareum, algue marine lithothamnium calcareum
+fr: algue lithothamnium calcareum, algue marine lithothamnium calcareum, lithothamnium calcareum
 hr: lithothamnium calcareum
 it: Lithothamnium calcareum
 la: Lithothamnium calcareum
