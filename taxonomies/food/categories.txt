@@ -121558,7 +121558,7 @@ ru: Плоды бобовых
 zh: 豆类种子
 
 < en: Legume seeds
-en: Alfalfa seeds, alfalfa seeds
+en: Alfalfa seeds, Alfafa seeds
 es: Semillas de alfalfa
 fr: Graines de alfalfa
 hr: Sjeme lucerne
