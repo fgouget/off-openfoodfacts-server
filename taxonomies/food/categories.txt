@@ -58302,7 +58302,7 @@ pl: Migdały siekane
 ro: Migdale mǎrunțite
 
 < en: Blanched almonds
-en: Slivered almonds, lmonds(slivered)
+en: Slivered almonds, Almonds(slivered)
 de: Mandeln gestiftet
 fr: Amandes allumettes
 it: Mandorle a bastonino
