@@ -199,7 +199,7 @@ en: Books
 bg: книги
 da: bøger, bog
 de: Bücher
-fr: livres
+fr: Livres
 hr: knjige, knjiga
 ja: 本
 nl: Boeken
@@ -223,7 +223,7 @@ en: Cigarettes
 bg: Цигари
 de: Zigaretten
 fi: savukkeet
-fr: cigarettes
+fr: Cigarettes
 hr: cigarete, cigareta
 hu: cigaretta, cigi
 it: Biscotti a sigaretta
@@ -5604,7 +5604,7 @@ nl: Industriële rums
 < en: Rums
 en: Dld rums, Old rum
 de: Alter Rum
-fr: Rhums vieux, rhum vieux
+fr: Rhums vieux, Rhum vieux
 hr: Stari rumovi
 nl: Oude rums, Oude rum
 
@@ -90529,7 +90529,7 @@ ca: Aliments per microones
 de: Mikrowellengerichte
 es: Comidas para microondas
 fi: mikroaaltouuniateriat
-fr: plats préparés à réchauffer au micro-ondes, plats préparés au micro-onde, plat-préparé au micro-onde, plat au micro-onde, plats à réchauffer au micro-onde
+fr: Plats préparés à réchauffer au micro-ondes, plats préparés au micro-onde, plat-préparé au micro-onde, plat au micro-onde, plats à réchauffer au micro-onde
 he: מנות למיקרוגל, מנות מיקרוגל, מנות לחימום במיקרוגל, מנות מיקרו
 hr: Mikrovalna jela
 hu: Mikrohullámozható ételek, Előre elkészített ételek, Késszételek
@@ -95496,7 +95496,7 @@ protected_name_file_number:en: PGI-FR-0034
 protected_name_type:en: pgi
 
 < en: Duck breasts
-fr: aiguillettes de canard
+fr: Aiguillettes de canard
 
 < en: Ducks
 en: Peking duck
