@@ -733,7 +733,7 @@ es: trozo, troza, trozos, trozas, guarnición
 fr: morceaux, pièces de, en morceaux, morceaux de, morceaux d'
 hr: komadiča, komadići, komadići od, hrskavi komadići, hrskavi komadići od, komata, komadić, listići, posip
 hu: darabok, darabolt, darab, darabka
-it: pezzi, in pezzi, a pezzi, pezzi di, pezzi d'
+it: pezzi, in pezzi, a pezzi, pezzi di, pezzi d', pezzetti di
 nl: stukjes
 pl: kawałki, kawałki z, rozdrobniony, rozdrobnione, rozdrobniona
 pt: pedaço, pedaços
