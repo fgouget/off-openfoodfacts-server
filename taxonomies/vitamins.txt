@@ -248,7 +248,7 @@ wikidata:en: Q424976
 # description:en:Retinyl acetate (retinol acetate, vitamin A acetate) is a natural form of vitamin A which is the acetate ester of retinol.
 
 < en: vitamin A
-en: retinyl acetate, retinol acetate, vitamin A acetate
+en: retinyl acetate, retinol acetate, vitamin A acetate, vitamin A-acetate
 xx: 3a672a
 bg: ретинил ацетат
 ca: acetat de retinol
@@ -644,7 +644,7 @@ wikipedia:en: https://en.wikipedia.org/wiki/Cholecalciferol
 # description:en:VITAMIN E is a group of eight fat soluble compounds that include four tocopherols and four tocotrienols. In order to distinguish between the vitamin and antioxidant role, vitamin E is called tocopherol. The antioxidant is called Tocopherol-rich extract or E306.
 
 < en: vitamins
-en: Vitamin E, tocopherol
+en: Vitamin E, tocopherol, Vitamin E-Acetate
 xx: vitamin E, E vitamin
 af: Vitamien E
 ar: فيتامين إي
