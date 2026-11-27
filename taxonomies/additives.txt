@@ -19398,6 +19398,7 @@ et: E578, kaltsiumglükonaat
 fa: E578, کلسیم گلوکونات
 fi: E578, Kalsiumglukonaatti, Kalsiumglukonaattia
 fr: E578, Gluconate de calcium, Pentahydroxyéthanoate de calcium, Gluconate calcique
+hr: kalcij glukonat
 hu: E578, kalcium-glükonát
 it: E578, gluconato di calcio
 ja: E578, グルコン酸カルシウム, グルコン酸Ca, グルコン酸Ｃａ

@@ -6,7 +6,7 @@ stopwords:da: en, et, tilsat
 stopwords:fr: l, la, les, des, du, de, d, un, une, ajouté, ajoutés, ajoutée, ajoutées, pour, avec
 stopwords:es: de, del, la, las, los, una
 
-en: Acid, Acidifier, Acidulant, tartness, provides tartness, Food acid
+en: Acid, Acidifier, Acidulant, tartness, provides tartness, Food acid, acidifying, acidifying agent
 ar: محمضات
 bg: Киселина, киселини
 ca: Àcid, Acidulant

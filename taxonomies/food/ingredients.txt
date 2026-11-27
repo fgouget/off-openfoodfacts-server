@@ -25183,7 +25183,7 @@ wikidata:en: Q130768
 wikipedia:en: https://en.wikipedia.org/wiki/Smoking_(cooking)
 
 < en: smoke
-en: beech wood smoke, beechwood smoke, natural beechwood smoke
+en: beech wood smoke, beechwood smoke, natural beechwood smoke, smoke from beechwood, cold smoke from beechwood
 cs: kouř z bukového dřeva
 de: Buchenholzrauch, Buchenrauch
 es: humo de madera de haya, Madera de haya ahumada
@@ -28402,7 +28402,7 @@ sv: glutenfria havregryn
 
 < en: oat flakes
 < en: wholemeal oat
-en: whole grain oat flakes, wholegrain oat flakes, whole grain rolled oats, whole oat flakes
+en: whole grain oat flakes, wholegrain oat flakes, whole grain rolled oats, whole oat flakes, integral oat flakes
 ca: floca de civada integral, flocs de civada integral
 cs: celozrnné ovesné vločky
 da: fullkornshavregryn
@@ -37336,6 +37336,7 @@ sv: rapsprotein
 en: hydrolysed rapeseed protein, hydrolyzed rapeseed protein
 bg: хидролизиран рапичен протеин
 da: hydrolyseret rapsprotein
+de: hydrolysiertes Rapseiweiß
 hr: hidrolizirani protein uljane repice
 it: proteina di colza idrolizzata
 nl: gehydrolyseerd koolzaadeiwit
