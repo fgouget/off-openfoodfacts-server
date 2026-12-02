@@ -1431,7 +1431,7 @@ ar: عصية لبنية
 be: Малочнакіслыя бактэрыі
 bg: Lactobacillus, лактобацилус
 ca: Lactobacil
-da: Lactobacillus, Mælkesyrebakterie
+da: Lactobacillus, Mælkesyrebakterie, Mælkesyrebakterier
 el: Γαλακτοβάκιλλοι
 eo: Laktobacilo
 et: Laktobatsillus
@@ -1544,6 +1544,7 @@ wikipedia:en: https://en.wikipedia.org/wiki/Lactobacillus_reuteri
 < en: Lactobacillus
 en: Lactobacillus rhamnosus
 xx: Lactobacillus rhamnosus
+el: L.Rhamnosus
 hr: kultura lactobacillus rhamnosus
 it: Lactobacillus rhamnosus, L. rhamnosus
 ja: ラクトバチルスラムノーザス
@@ -10142,6 +10143,7 @@ de: salz unjodiert, Speisesalz unjodiert
 fr: sel non iodé
 hr: nejodirana sol
 pl: sól niejodowana
+ro: sare neiodată
 sl: nejodirana sol
 
 < en: non-iodised salt
@@ -10300,7 +10302,7 @@ en: reduced sodium sea salt, low sodium sea salt
 
 < en: salt
 en: reduced sodium salt, low sodium salt, reduced-sodium salt, low-sodium salt
-fr: sel réduit en sodium, sel pauvre en sodium
+fr: sel réduit en sodium, sel pauvre en sodium, sel à teneur réduite en sodium
 
 < en: salt
 en: processed salt
@@ -10491,6 +10493,7 @@ de: fleischklößchen, Frikadelle
 el: κεφτές
 eo: viandobulo
 es: albóndiga
+et: frikadellid
 eu: haragi-bola
 fa: کله‌گنجشکی
 fi: lihapulla, lihapullat, lihapyörykkä, lihapyörykät
@@ -10846,7 +10849,10 @@ pl: mięso wołowe gotowane
 fr: Viande bovine fraîche protégée sous vide
 
 < en: beef meat
-fr: viande-bovine-de-race-charolaise
+fr: viande bovine de race Charolaise, viande de bœuf de race Charolaise, viande de race Charolaise, viande de vache Charolaise
+
+< en: beef meat
+fr: viande bovine de race Limousine, viande de bœuf de race Limousine, viande de race Limousine, viande de vache Limousine
 
 < en: beef meat
 fr: viande bovine hachée
@@ -35293,8 +35299,8 @@ en: glucose-fructose syrup, fructose-glucose syrup, glucose and fructose syrup
 bg: глюкозо-фруктозен сироп, сироп от глюкоза и фруктоза, фруктозо-глюкозен сироп
 ca: Xarop de glucosa-fructosa, xarop de glicosa-fructosa, xarop de glucosa i fructosa
 cs: glukózo-fruktózový sirup, glukózový-fruktózový sirup, glukózovo-fruktózový sirup, fruktózo-glukózový sirup
-da: glukose-fruktosesirup, fruktose-glucosesirup, glukosefruktosesirup
-de: Glukose-Fruktose-Sirup, Glukose-Fruktosesirup, Glukose Fruktose sirup, Glucose-Fructose-Sirup, Fruktose-Glukose-Sirup
+da: glukose-fruktosesirup, glukose-fructosesirup, fruktose-glucosesirup, glukosefruktosesirup
+de: Glukose-Fruktose-Sirup, Glukose-Fruktosesirup, Glukose-Fructosesirup, Glukose Fruktose sirup, Glucose-Fructose-Sirup, Fruktose-Glukose-Sirup
 el: σιρόπι γλυκόζης-φρουκτόζης
 es: jarabe de glucosa y fructosa, jarabe de glucosa-fructosa, sirope de glucosa y fructosa, sirope de glucosa-fructosa
 et: glükoosi-fruktoosisiirup, glükoosifruktoosisiirup
@@ -55120,6 +55126,7 @@ nb: isbergsalat
 nl: ijsbergsla
 pl: sałata lodowa, sałaty lodowej
 pt: alface americana
+ro: salata iceberg
 sr: iceberg salata
 sv: isbergssallad, isbergssallat
 # zh-tw:皺葉萵苣
@@ -60223,7 +60230,7 @@ wikipedia:en: https://en.wikipedia.org/wiki/Garlic
 
 < en: garlic
 en: garlic clove
-fr: gousse d'ail
+fr: gousse d'ail, ail gousse
 # Reference edible portion of raw garlic: USDA FDC 169230, portion 84480, 1 clove = 3 g.
 # Also documented by the Canadian Nutrient File: https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2394
 average_weight_per_unit:en: 3

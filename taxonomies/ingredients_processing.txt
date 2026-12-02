@@ -326,6 +326,7 @@ de: mittelfein geschnittenen
 
 < en: cut
 en: finely cut
+da: fintsnittet
 es: cortado fino, cortada fina, cortados finos, cortadas finas
 hr: fino sjeckana
 hu: vékonyan vágott, vékony vágás
